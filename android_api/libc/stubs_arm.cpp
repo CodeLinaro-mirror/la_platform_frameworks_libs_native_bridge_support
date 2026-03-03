@@ -64,6 +64,8 @@ DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_aligned_alloc);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_calloc);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_exit);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_free);
+DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_free_sized);
+DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_free_aligned_sized);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_mallinfo);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_malloc);
 DEFINE_INTERCEPTABLE_STUB_FUNCTION(native_bridge_malloc_disable);
@@ -168,6 +170,8 @@ static void __attribute__((constructor(0))) init_stub_library() {
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_calloc);
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_exit);
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_free);
+  INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_free_sized);
+  INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_free_aligned_sized);
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_mallinfo);
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_malloc);
   INIT_INTERCEPTABLE_STUB_FUNCTION("libc.so", native_bridge_malloc_disable);
