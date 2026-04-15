@@ -1151,7 +1151,6 @@ const KnownTrampoline kKnownTrampolines[] = {
 {"com_android_graphics_libgui_flags_frametimestamps_previousrelease", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_out_of_process_rendering", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_remove_controlled_by_app", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
-{"com_android_graphics_libgui_flags_surface_texture_updateteximage_stop_early", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_unapplied_transaction_cleanup", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_wb_aaos", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_wb_biometrics", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
