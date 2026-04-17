@@ -57,10 +57,6 @@
 		{
 			"type" : "func com_android_graphics_libvulkan_flags_swapchain_mutable_format_ext"
 		},
-		"com_android_graphics_libvulkan_flags_swapchain_r8g8b8_format" : 
-		{
-			"type" : "func com_android_graphics_libvulkan_flags_swapchain_r8g8b8_format"
-		},
 		"com_android_graphics_libvulkan_flags_vk_khr_present_wait2" : 
 		{
 			"type" : "func com_android_graphics_libvulkan_flags_vk_khr_present_wait2"
@@ -1640,15 +1636,6 @@
 			"size" : 0
 		},
 		"func com_android_graphics_libvulkan_flags_swapchain_mutable_format_ext" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "bool",
-			"size" : 0
-		},
-		"func com_android_graphics_libvulkan_flags_swapchain_r8g8b8_format" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
