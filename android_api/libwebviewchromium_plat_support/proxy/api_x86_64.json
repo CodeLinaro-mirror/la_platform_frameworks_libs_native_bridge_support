@@ -1,10 +1,6 @@
 {
 	"symbols" : 
 	{
-		"JNI_OnLoad" : 
-		{
-			"type" : "func JNI_OnLoad"
-		},
 		"_ZN7android17GraphicBufferImpl11UnmapStaticEl" : 
 		{
 			"type" : "func _ZN7android17GraphicBufferImpl11UnmapStaticEl"
@@ -13740,19 +13736,6 @@
 			"kind" : "pointer",
 			"pointee_type" : "func #99",
 			"size" : 64
-		},
-		"func JNI_OnLoad" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct _JavaVM*",
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
 		},
 		"func _ZN7android17GraphicBufferImpl11UnmapStaticEl" : 
 		{
