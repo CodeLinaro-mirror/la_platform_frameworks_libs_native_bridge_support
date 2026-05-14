@@ -39,7 +39,6 @@ cc_library {
         "libutils",
         "libnative_bridge_guest_libandroid_runtime",
         "libnative_bridge_guest_libmediandk",
-        "libutils",
     ],
 }
 
