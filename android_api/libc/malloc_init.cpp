@@ -93,7 +93,7 @@ static void malloc_init_impl(libc_globals* globals) {
 
 // Initializes memory allocation framework.
 // This routine is called from __libc_init routines in libc_init_dynamic.cpp.
-void __libc_init_malloc(libc_globals* globals) {
+__LIBC_HIDDEN__ void __libc_init_malloc(libc_globals* globals) {
   malloc_init_impl(globals);
 }
 #endif  // !LIBC_STATIC
