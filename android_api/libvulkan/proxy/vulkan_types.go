@@ -78,6 +78,10 @@ var XcbWindowTType = cpp_types.AliasType("xcb_window_t", cpp_types.UInt32TType)
 
 var ZxHandleTType = cpp_types.AliasType("zx_handle_t", cpp_types.UInt32TType)
 
+var UbmDeviceType = cpp_types.OpaqueType("ubm_device")
+
+var UbmSurfaceType = cpp_types.OpaqueType("ubm_surface")
+
 func PlatformTypes() map[string]cpp_types.Type {
 	return map[string]cpp_types.Type{
 		"_screen_context":                      cpp_types.VoidType, // Treat as opaque type for now.
@@ -202,6 +206,8 @@ func PlatformTypes() map[string]cpp_types.Type {
 		"StdVideoVP9Profile":                           cpp_types.IntType,
 		"StdVideoVP9Level":                             cpp_types.IntType,
 	        "StdVideoDecodeVP9PictureInfo":                 cpp_types.IntType,
+		"ubm_device":                                   UbmDeviceType,
+		"ubm_surface":                                  UbmSurfaceType,
 		"uint8_t":                                      cpp_types.UInt8TType,
 		"uint16_t":                                     cpp_types.UInt16TType,
 		"uint32_t":                                     cpp_types.UInt32TType,

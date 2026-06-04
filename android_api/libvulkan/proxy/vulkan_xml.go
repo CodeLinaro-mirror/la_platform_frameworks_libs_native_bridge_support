@@ -76,6 +76,12 @@ type typeInfo struct {
 	Alias         string                 `xml:"alias,attr"`
 	Members       []structuralMemberInfo `xml:"member"`
 	StructExtends string                 `xml:"structextends,attr"`
+	Proto         struct {
+		Type    string `xml:"type,attr"`
+		RawXML  string `xml:",innerxml"`
+		Comment string `xml:"comment,attr"`
+	} `xml:"proto"`
+	Params        []structuralMemberInfo `xml:"param"`
 	RawXML        string                 `xml:",innerxml"`
 	Comment       string                 `xml:"comment,attr"`
 	Api           string                 `xml:"api,attr"`
@@ -203,7 +209,7 @@ var known_types = map[string]string{
 	"HWND":                                 "windows.h",
 	"IDirectFB":                            "directfb.h",
 	"IDirectFBSurface":                     "directfb.h",
-	"int":                                  "",
+	"int":                                  "vk_platform",
 	"int8_t":                               "vk_platform",
 	"int16_t":                              "vk_platform",
 	"int32_t":                              "vk_platform",
@@ -302,6 +308,8 @@ var known_types = map[string]string{
 	"StdVideoVP9Profile":                           "vk_video/vulkan_video_codec_vp9std.h",
 	"StdVideoVP9Level":                             "vk_video/vulkan_video_codec_vp9std.h",
 	"StdVideoDecodeVP9PictureInfo":                 "vk_video/vulkan_video_codec_vp9std_decode.h",
+	"ubm_device":                                   "ubm.h",
+	"ubm_surface":                                  "ubm.h",
 	"uint8_t":                                      "vk_platform",
 	"uint16_t":                                     "vk_platform",
 	"uint32_t":                                     "vk_platform",
@@ -458,13 +466,55 @@ func Unmarshal(data []byte) (*registry, error) {
 	for i := range registry.Types {
 		typе := &registry.Types[i]
 		if typе.Name == "" {
-			typе.Name, err = elementFromRawXML("name", typе.RawXML)
-			if err != nil {
-				return nil, err
+			if typе.Category == "funcpointer" {
+				rawXML := typе.Proto.RawXML
+				if rawXML == "" {
+					rawXML = typе.RawXML
+				}
+				typе.Name, err = elementFromRawXML("name", rawXML)
+				if err != nil {
+					return nil, err
+				}
+			} else {
+				typе.Name, err = elementFromRawXML("name", typе.RawXML)
+				if err != nil {
+					return nil, err
+				}
+			}
+		}
+		if typе.Category == "funcpointer" {
+			if typе.Proto.RawXML != "" {
+				if typе.Proto.Type == "" {
+					typе.Proto.Type, err = elementFromRawXML("type", typе.Proto.RawXML)
+					if err != nil {
+						return nil, err
+					}
+				}
+				for j := range typе.Params {
+					param := &typе.Params[j]
+					if param.Name == "" {
+						param.Name, err = elementFromRawXML("name", param.RawXML)
+						if err != nil {
+							return nil, err
+						}
+					}
+					if param.Type == "" {
+						param.Type, err = elementFromRawXML("type", param.RawXML)
+						if err != nil {
+							return nil, err
+						}
+					}
+					if param.Comment == "" && strings.Contains(param.RawXML, "<comment>") {
+						param.Comment, err = elementFromRawXML("comment", param.RawXML)
+						if err != nil {
+							return nil, err
+						}
+					}
+				}
 			}
 		}
 		if typе.Category == "" {
-			if requires, found := known_types[typе.Name]; !found || typе.Requires != requires {
+			if requires, found := known_types[typе.Name]; !found || (typе.Requires != "" && typе.Requires != requires) {
 				return nil, errors.New("Unknown type without category: \"" + typе.Name + "\"")
 			}
 			typе.Category = "vk_platform"
@@ -544,7 +594,28 @@ func Unmarshal(data []byte) (*registry, error) {
 	return &registry, nil
 }
 
-var forbiddenExtensionsList = []string{"VK_NV_cluster_acceleration_structure", "VK_NV_partitioned_acceleration_structure", "VK_EXT_device_generated_commands", "VK_VALVE_extension_612", "VK_ARM_data_graph", "VK_OHOS_surface", "VK_QCOM_data_graph_model", "VK_EXT_present_timing", "VK_OHOS_external_memory", "VK_OHOS_native_buffer", "VK_ARM_performance_counters_by_region"}
+var forbiddenExtensionsList = []string{
+	"VK_NV_cluster_acceleration_structure",
+	"VK_NV_partitioned_acceleration_structure",
+	"VK_EXT_device_generated_commands",
+	"VK_VALVE_extension_612",
+	"VK_ARM_data_graph",
+	"VK_ARM_data_graph_optical_flow",
+	"VK_ARM_data_graph_instruction_set_tosa",
+	"VK_OHOS_surface",
+	"VK_QCOM_data_graph_model",
+	"VK_EXT_present_timing",
+	"VK_OHOS_external_memory",
+	"VK_OHOS_native_buffer",
+	"VK_ARM_performance_counters_by_region",
+	"VK_AMD_gpa_interface",
+	"VK_EXT_descriptor_heap",
+	"VK_ARM_tensors",
+	"VK_EXT_descriptor_buffer",
+	"VK_NV_device_generated_commands",
+	"VK_FUCHSIA_buffer_collection",
+	"VK_FUCHSIA_imagepipe_surface",
+}
 
 func VulkanTypesfromXML(registry *registry) (sorted_type_names []string, types map[string]cpp_types.Type, sorted_command_names []string, commands map[string]cpp_types.Type, extensions map[string]int64, err error) {
 	types = vulkan_types.PlatformTypes()
@@ -559,15 +630,18 @@ func VulkanTypesfromXML(registry *registry) (sorted_type_names []string, types m
 	// Populate forbiddenElementsSet from extension requirements
 	for _, ext := range registry.Extensions {
 		if forbiddenExtensionsMap[ext.Name] {
+			fmt.Printf("Processing forbidden extension: %s\n", ext.Name)
 			for _, req := range ext.Requires {
 				for _, enumField := range req.EnumFields {
 					forbiddenElementsSet[enumField.Name] = true
 				}
 				for _, typeReq := range req.Types {
 					forbiddenElementsSet[typeReq.Name] = true
+					fmt.Printf("  Forbidding type: %s\n", typeReq.Name)
 				}
 				for _, cmdReq := range req.Commands {
 					forbiddenElementsSet[cmdReq.Name] = true
+					fmt.Printf("  Forbidding command: %s\n", cmdReq.Name)
 				}
 			}
 		}
@@ -577,7 +651,7 @@ func VulkanTypesfromXML(registry *registry) (sorted_type_names []string, types m
 	// [ab]uses "enum" to define non-integer constants and integers defined-as-C-expression, too.
 	// E.g. "VK_LOD_CLAMP_NONE" as "1000.0f" or VK_QUEUE_FAMILY_FOREIGN_EXT as "(~0U-2)".
 	// We return "raw" string value here and only parse them on as-needed basis.
-	enum_base_types, enum_values, enum_types, err := parseEnumValues(registry)
+	enum_base_types, enum_values, enum_types, err := parseEnumValues(registry, forbiddenExtensionsMap)
 	if err != nil {
 		return nil, nil, nil, nil, nil, err
 	}
@@ -642,7 +716,7 @@ func VulkanTypesfromXML(registry *registry) (sorted_type_names []string, types m
 			case "enum":
 				c_type, err = vulkanEnumTypeFromXML(xml_type, enum_base_types, enum_values, enum_types)
 			case "funcpointer":
-				c_type, err = vulkanFuncPoiterTypeFromXML(xml_type, types)
+				c_type, err = vulkanFuncPoiterTypeFromXML(xml_type, types, enum_values)
 			case "handle":
 				c_type, err = vulkanHandleTypeFromXML(xml_type, types)
 			case "include":
@@ -967,7 +1041,7 @@ func vulkanEnumTypeFromXML(typе *typeInfo, enum_base_types map[string]cpp_types
 	return cpp_types.EnumType(typе.Name, basetype, values), nil
 }
 
-func vulkanFuncPoiterTypeFromXML(typе *typeInfo, types map[string]cpp_types.Type) (cpp_types.Type, error) {
+func vulkanFuncPoiterTypeFromXML_Old(typе *typeInfo, types map[string]cpp_types.Type) (cpp_types.Type, error) {
 	definition := strings.TrimSpace(typе.RawXML)
 	if !strings.HasPrefix(definition, "typedef ") ||
 		!strings.HasSuffix(definition, ");") ||
@@ -1055,6 +1129,32 @@ func vulkanFuncPoiterTypeFromXML(typе *typeInfo, types map[string]cpp_types.Typ
 	return cpp_types.PointerType(cpp_types.FunctionType(return_type, parameter_types)), nil
 }
 
+func vulkanFuncPoiterTypeFromXML(typе *typeInfo, types map[string]cpp_types.Type, enum_values map[string]*enumFieldInfo) (cpp_types.Type, error) {
+	if typе.Proto.RawXML == "" {
+		return vulkanFuncPoiterTypeFromXML_Old(typе, types)
+	}
+	return_type_name := typе.Proto.Type
+	return_type, ok := types[return_type_name]
+	if !ok {
+		return nil, errors.New("Unknown return type \"" + return_type_name + "\" for " + typе.Name)
+	}
+	parts := strings.Split(typе.Proto.RawXML, "</type>")
+	if len(parts) < 2 {
+		return nil, errors.New("Invalid proto XML for " + typе.Name)
+	}
+	afterType := strings.TrimSpace(parts[1])
+	if strings.HasPrefix(afterType, "*") {
+		return_type = cpp_types.PointerType(return_type)
+	}
+
+	parameter_types, err := vulkanStructuralTypeMembersFromXML(typе.Name, typе.Params, types, enum_values)
+	if err != nil {
+		return nil, err
+	}
+
+	return cpp_types.PointerType(cpp_types.FunctionType(return_type, parameter_types)), nil
+}
+
 func vulkanHandleTypeFromXML(typе *typeInfo, types map[string]cpp_types.Type) (cpp_types.Type, error) {
 	if typе.RawXML == fmt.Sprintf("<type>VK_DEFINE_HANDLE</type>(<name>%s</name>)", typе.Name) {
 		return cpp_types.AliasType(typе.Name, cpp_types.PointerType(cpp_types.OpaqueType(fmt.Sprintf("struct %s_T", typе.Name)))), nil
@@ -1138,6 +1238,7 @@ func vulkanStructuralTypeMembersFromXML(name string, members []structuralMemberI
 				// If we only see "const" or nothing then that type is not opaque and is supposed to be declared somewhere below.
 				// Return unknownType if that happens.
 				if text_before_type_name == "" || text_before_type_name == "const" {
+					fmt.Printf("vulkanStructuralTypeMembersFromXML: %s has unknown type %s (ptr, text_before_type_name: %q)\n", name, member.Type, text_before_type_name)
 					return nil, unknownType
 				} else if text_before_type_name == "const struct" {
 					member_type = cpp_types.ConstType(member_type)
@@ -1156,6 +1257,7 @@ func vulkanStructuralTypeMembersFromXML(name string, members []structuralMemberI
 			}
 		} else {
 			if !raw_type_known {
+				fmt.Printf("vulkanStructuralTypeMembersFromXML: %s has unknown type %s (non-ptr)\n", name, member.Type)
 				return nil, unknownType
 			}
 			if text_before_type_name == "const" {
@@ -1322,7 +1424,7 @@ func elementFromRawXML(element_name string, raw_XML string) (string, error) {
 		raw_XML, opening_tag)[1], closing_tag)[0], nil
 }
 
-func parseEnumValues(registry *registry) (map[string]cpp_types.Type, map[string]*enumFieldInfo, map[string][]*enumFieldInfo, error) {
+func parseEnumValues(registry *registry, forbiddenExtensionsMap map[string]bool) (map[string]cpp_types.Type, map[string]*enumFieldInfo, map[string][]*enumFieldInfo, error) {
 	enum_base_types := make(map[string]cpp_types.Type)
 	enum_values := make(map[string]*enumFieldInfo)
 	enum_types := make(map[string][]*enumFieldInfo)
@@ -1364,6 +1466,9 @@ func parseEnumValues(registry *registry) (map[string]cpp_types.Type, map[string]
 	}
 	for extension_idx := range registry.Extensions {
 		extension := &registry.Extensions[extension_idx]
+		if forbiddenExtensionsMap[extension.Name] {
+			continue
+		}
 		for requires_idx := range extension.Requires {
 			requires := &extension.Requires[requires_idx]
 			for enum_field_idx := range requires.EnumFields {
@@ -1398,6 +1503,9 @@ func parseEnumValues(registry *registry) (map[string]cpp_types.Type, map[string]
 }
 
 func enumFieldValue(enum_field *enumFieldInfo, all_enum_fields map[string]*enumFieldInfo) (int64, error) {
+	if enum_field == nil {
+		return 0, errors.New("nil enum_field")
+	}
 	if enum_field.Value != "" {
 		if strings.HasPrefix(enum_field.Value, "0x") {
 			return strconv.ParseInt(enum_field.Value[2:], 16, 64)
@@ -1412,7 +1520,11 @@ func enumFieldValue(enum_field *enumFieldInfo, all_enum_fields map[string]*enumF
 		return 1 << result, nil
 	}
 	if enum_field.Alias != "" {
-		return enumFieldValue(all_enum_fields[enum_field.Alias], all_enum_fields)
+		target, ok := all_enum_fields[enum_field.Alias]
+		if !ok || target == nil {
+			return 0, fmt.Errorf("alias target %s not found for %s", enum_field.Alias, enum_field.Name)
+		}
+		return enumFieldValue(target, all_enum_fields)
 	}
 	var result = 1000000000 + (enum_field.ExtID-1)*1000 + enum_field.Offset
 	if enum_field.Dir == "" {
