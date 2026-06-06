@@ -135,7 +135,7 @@
 		},
 		"__free_hook" : 
 		{
-			"type" : "func #350* volatile"
+			"type" : "func #125* volatile"
 		},
 		"__fseterr" : 
 		{
@@ -263,11 +263,11 @@
 		},
 		"__malloc_hook" : 
 		{
-			"type" : "func #139* volatile"
+			"type" : "func #168* volatile"
 		},
 		"__memalign_hook" : 
 		{
-			"type" : "func #348* volatile"
+			"type" : "func #438* volatile"
 		},
 		"__memchr_chk" : 
 		{
@@ -407,7 +407,7 @@
 		},
 		"__realloc_hook" : 
 		{
-			"type" : "func #333* volatile"
+			"type" : "func #109* volatile"
 		},
 		"__recvfrom_chk" : 
 		{
@@ -989,10 +989,6 @@
 		{
 			"type" : "func c32rtomb"
 		},
-		"call_once" : 
-		{
-			"type" : "func call_once"
-		},
 		"calloc" : 
 		{
 			"type" : "func calloc"
@@ -1315,7 +1311,7 @@
 		},
 		"error_print_progname" : 
 		{
-			"type" : "func #346*"
+			"type" : "func #162*"
 		},
 		"errx" : 
 		{
@@ -1600,6 +1596,14 @@
 		"free" : 
 		{
 			"type" : "func free"
+		},
+		"free_aligned_sized" : 
+		{
+			"type" : "func free_aligned_sized"
+		},
+		"free_sized" : 
+		{
+			"type" : "func free_sized"
 		},
 		"freeaddrinfo" : 
 		{
@@ -3044,10 +3048,6 @@
 		"pause" : 
 		{
 			"type" : "func pause"
-		},
-		"pclose" : 
-		{
-			"type" : "func pclose"
 		},
 		"perror" : 
 		{
@@ -4653,10 +4653,6 @@
 		{
 			"type" : "func strtold"
 		},
-		"strtold_l" : 
-		{
-			"type" : "func strtold_l"
-		},
 		"strtoll" : 
 		{
 			"type" : "func strtoll"
@@ -5241,10 +5237,6 @@
 		{
 			"type" : "func wcslcpy"
 		},
-		"wcslen" : 
-		{
-			"type" : "func wcslen"
-		},
 		"wcsncasecmp" : 
 		{
 			"type" : "func wcsncasecmp"
@@ -5360,10 +5352,6 @@
 		"wcwidth" : 
 		{
 			"type" : "func wcwidth"
-		},
-		"wmemchr" : 
-		{
-			"type" : "func wmemchr"
 		},
 		"wmemcmp" : 
 		{
@@ -5485,44 +5473,6 @@
 			"pointee_type" : "float64",
 			"size" : 64
 		},
-		"func #1" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #1*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #1",
-			"size" : 64
-		},
-		"func #10" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #10*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #10",
-			"size" : 64
-		},
 		"func #100" : 
 		{
 			"has_variadic_args" : false,
@@ -5531,7 +5481,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -5550,9 +5500,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #101*" : 
@@ -5569,7 +5521,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -5588,11 +5540,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #103*" : 
@@ -5609,7 +5559,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -5628,9 +5578,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #105*" : 
@@ -5647,7 +5599,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -5666,37 +5618,16 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"struct _ftsent const**",
+				"struct _ftsent const**"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #107*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #107",
-			"size" : 64
-		},
-		"func #108" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #108*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #108",
 			"size" : 64
 		},
 		"func #109" : 
@@ -5706,9 +5637,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"unsigned int64",
+				"void const*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void*",
 			"size" : 0
 		},
 		"func #109*" : 
@@ -5717,278 +5650,10 @@
 			"pointee_type" : "func #109",
 			"size" : 64
 		},
-		"func #11" : 
+		"func #109* volatile" : 
 		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #11*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #11",
-			"size" : 64
-		},
-		"func #110" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #110*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #110",
-			"size" : 64
-		},
-		"func #111" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #111*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #111",
-			"size" : 64
-		},
-		"func #112" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #112*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #112",
-			"size" : 64
-		},
-		"func #113" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #113*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #113",
-			"size" : 64
-		},
-		"func #114" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #114*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #114",
-			"size" : 64
-		},
-		"func #115" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #115*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #115",
-			"size" : 64
-		},
-		"func #116" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #116*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #116",
-			"size" : 64
-		},
-		"func #117" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #117*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #117",
-			"size" : 64
-		},
-		"func #118" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #118*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #118",
-			"size" : 64
-		},
-		"func #119" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #119*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #119",
-			"size" : 64
-		},
-		"func #12" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #12*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #12",
-			"size" : 64
-		},
-		"func #120" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #120*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #120",
-			"size" : 64
-		},
-		"func #121" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #121*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #121",
+			"base_type" : "func #109*",
+			"kind" : "volatile",
 			"size" : 64
 		},
 		"func #122" : 
@@ -5998,9 +5663,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"unsigned char8*",
-				"int32"
+				"void const*",
+				"void const*",
+				"void*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -6019,10 +5684,11 @@
 			"params" : 
 			[
 				"void*",
-				"int64",
-				"int32"
+				"void*",
+				"unsigned int64",
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #123*" : 
@@ -6038,11 +5704,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #124*" : 
@@ -6058,9 +5722,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"void const*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #125*" : 
@@ -6069,24 +5734,10 @@
 			"pointee_type" : "func #125",
 			"size" : 64
 		},
-		"func #126" : 
+		"func #125* volatile" : 
 		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #126*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #126",
+			"base_type" : "func #125*",
+			"kind" : "volatile",
 			"size" : 64
 		},
 		"func #127" : 
@@ -6096,11 +5747,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
 				"int32"
 			],
-			"return_type" : "int64",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #127*" : 
@@ -6116,256 +5765,17 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
+				"int32",
+				"struct siginfo*",
+				"void*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #128*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #128",
-			"size" : 64
-		},
-		"func #129" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #129*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #129",
-			"size" : 64
-		},
-		"func #13" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #13*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #13",
-			"size" : 64
-		},
-		"func #130" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #130*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #130",
-			"size" : 64
-		},
-		"func #131" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #131*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #131",
-			"size" : 64
-		},
-		"func #132" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #132*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #132",
-			"size" : 64
-		},
-		"func #133" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #133*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #133",
-			"size" : 64
-		},
-		"func #134" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #134*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #134",
-			"size" : 64
-		},
-		"func #135" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #135*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #135",
-			"size" : 64
-		},
-		"func #136" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #136*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #136",
-			"size" : 64
-		},
-		"func #137" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #137*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #137",
-			"size" : 64
-		},
-		"func #138" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void*",
-				"unsigned int64",
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #138*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #138",
-			"size" : 64
-		},
-		"func #139" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned int64",
-				"void const*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
-		"func #139*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #139",
-			"size" : 64
-		},
-		"func #139* volatile" : 
-		{
-			"base_type" : "func #139*",
-			"kind" : "volatile",
 			"size" : 64
 		},
 		"func #14" : 
@@ -6375,8 +5785,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void const*",
-				"void const*"
+				"void*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -6387,7 +5796,7 @@
 			"pointee_type" : "func #14",
 			"size" : 64
 		},
-		"func #140" : 
+		"func #142" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6396,13 +5805,155 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func #140*" : 
+		"func #142*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #140",
+			"pointee_type" : "func #142",
 			"size" : 64
 		},
-		"func #141" : 
+		"func #144" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr const*",
+				"unsigned char8 const*",
+				"int32",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #144*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #144",
+			"size" : 64
+		},
+		"func #15" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"unsigned char8*",
+				"int32"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #15*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #15",
+			"size" : 64
+		},
+		"func #153" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #153*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #153",
+			"size" : 64
+		},
+		"func #154" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : [],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #154*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #154",
+			"size" : 64
+		},
+		"func #156" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr* const*",
+				"unsigned char8 const**",
+				"int32*",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #156*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #156",
+			"size" : 64
+		},
+		"func #157" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr const*",
+				"unsigned char8 const*",
+				"int32",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #157*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #157",
+			"size" : 64
+		},
+		"func #16" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"int64",
+				"int32"
+			],
+			"return_type" : "int64",
+			"size" : 0
+		},
+		"func #16*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #16",
+			"size" : 64
+		},
+		"func #160" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6414,71 +5965,13 @@
 			"return_type" : "bool",
 			"size" : 0
 		},
-		"func #141*" : 
+		"func #160*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #141",
+			"pointee_type" : "func #160",
 			"size" : 64
 		},
-		"func #142" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #142*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #142",
-			"size" : 64
-		},
-		"func #143" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #143*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #143",
-			"size" : 64
-		},
-		"func #144" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #144*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #144",
-			"size" : 64
-		},
-		"func #145" : 
+		"func #161" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6487,71 +5980,31 @@
 			[
 				"void*",
 				"unsigned char8 const*",
-				"int32"
+				"unsigned char8 const*",
+				"unsigned int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
-		"func #145*" : 
+		"func #161*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #145",
+			"pointee_type" : "func #161",
 			"size" : 64
 		},
-		"func #146" : 
+		"func #162" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
-		"func #146*" : 
+		"func #162*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #146",
-			"size" : 64
-		},
-		"func #147" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #147*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #147",
-			"size" : 64
-		},
-		"func #150" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #150*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #150",
+			"pointee_type" : "func #162",
 			"size" : 64
 		},
 		"func #163" : 
@@ -6561,9 +6014,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"int32"
+				"struct dirent const*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #163*" : 
@@ -6579,17 +6032,127 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"int32",
-				"struct siginfo*",
-				"void*"
+				"struct dirent const**",
+				"struct dirent const**"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #164*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #164",
+			"size" : 64
+		},
+		"func #165" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"int32",
+				"unsigned char8**",
+				"unsigned char8**"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #165*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #165",
+			"size" : 64
+		},
+		"func #166" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"int32",
+				"unsigned char8**",
+				"unsigned char8**"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #166*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #166",
+			"size" : 64
+		},
+		"func #166**" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #166*",
+			"size" : 64
+		},
+		"func #167" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : [],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #167*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #167",
+			"size" : 64
+		},
+		"func #167**" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #167*",
+			"size" : 64
+		},
+		"func #168" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned int64",
+				"void const*"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func #168*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #168",
+			"size" : 64
+		},
+		"func #168* volatile" : 
+		{
+			"base_type" : "func #168*",
+			"kind" : "volatile",
+			"size" : 64
+		},
+		"func #169" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned char8 const*",
+				"int32"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #169*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #169",
 			"size" : 64
 		},
 		"func #17" : 
@@ -6599,7 +6162,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"unsigned char8 const*",
+				"int32"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -6608,6 +6173,136 @@
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #17",
+			"size" : 64
+		},
+		"func #170" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #170*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #170",
+			"size" : 64
+		},
+		"func #171" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "struct dirent*",
+			"size" : 0
+		},
+		"func #171*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #171",
+			"size" : 64
+		},
+		"func #172" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned char8 const*"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func #172*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #172",
+			"size" : 64
+		},
+		"func #173" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned char8 const*",
+				"struct stat*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #173*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #173",
+			"size" : 64
+		},
+		"func #174" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #174*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #174",
+			"size" : 64
+		},
+		"func #176" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"int32"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #176*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #176",
+			"size" : 64
+		},
+		"func #177" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"int32",
+				"struct siginfo*",
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #177*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #177",
 			"size" : 64
 		},
 		"func #178" : 
@@ -6625,7 +6320,91 @@
 			"pointee_type" : "func #178",
 			"size" : 64
 		},
+		"func #179" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct prop_info const*",
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #179*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #179",
+			"size" : 64
+		},
 		"func #18" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr* const*",
+				"unsigned char8 const**",
+				"int32*",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #18*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #18",
+			"size" : 64
+		},
+		"func #180" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct android_fdtrack_event*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #180*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #180",
+			"size" : 64
+		},
+		"func #180**" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #180*",
+			"size" : 64
+		},
+		"func #19" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #19*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #19",
+			"size" : 64
+		},
+		"func #20" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6639,13 +6418,77 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func #18*" : 
+		"func #20*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #18",
+			"pointee_type" : "func #20",
 			"size" : 64
 		},
-		"func #19" : 
+		"func #203" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #203*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #203",
+			"size" : 64
+		},
+		"func #205" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr* const*",
+				"unsigned char8 const**",
+				"int32*",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #205*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #205",
+			"size" : 64
+		},
+		"func #206" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr const*",
+				"unsigned char8 const*",
+				"int32",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #206*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #206",
+			"size" : 64
+		},
+		"func #21" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6659,33 +6502,31 @@
 			"return_type" : "int64",
 			"size" : 0
 		},
-		"func #19*" : 
+		"func #21*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #19",
+			"pointee_type" : "func #21",
 			"size" : 64
 		},
-		"func #192" : 
+		"func #211" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
 			"params" : 
 			[
-				"void const*",
-				"unsigned int32",
-				"int32"
+				"union sigval"
 			],
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func #192*" : 
+		"func #211*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #192",
+			"pointee_type" : "func #211",
 			"size" : 64
 		},
-		"func #193" : 
+		"func #212" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6697,183 +6538,28 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func #193*" : 
+		"func #212*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #193",
+			"pointee_type" : "func #212",
 			"size" : 64
 		},
-		"func #194" : 
+		"func #215" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat64 const*",
-				"int32"
-			],
-			"return_type" : "int32",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
-		"func #194*" : 
+		"func #215*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #194",
+			"pointee_type" : "func #215",
 			"size" : 64
 		},
-		"func #196" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct sockaddr* const*",
-				"unsigned char8 const**",
-				"int32*",
-				"unsigned char8*",
-				"int32",
-				"int32*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #196*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #196",
-			"size" : 64
-		},
-		"func #197" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct sockaddr const*",
-				"unsigned char8 const*",
-				"int32",
-				"unsigned char8*",
-				"int32",
-				"int32*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #197*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #197",
-			"size" : 64
-		},
-		"func #2" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #2*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #2",
-			"size" : 64
-		},
-		"func #20" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #20*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #20",
-			"size" : 64
-		},
-		"func #206" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*",
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #206*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #206",
-			"size" : 64
-		},
-		"func #207" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat64 const*",
-				"int32",
-				"struct FTW*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #207*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #207",
-			"size" : 64
-		},
-		"func #208" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct sockaddr* const*",
-				"unsigned char8 const**",
-				"int32*",
-				"unsigned char8*",
-				"int32",
-				"int32*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #208*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #208",
-			"size" : 64
-		},
-		"func #209" : 
+		"func #216" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6886,93 +6572,25 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func #209*" : 
+		"func #216*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #209",
+			"pointee_type" : "func #216",
 			"size" : 64
 		},
-		"func #21" : 
+		"func #217" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
-		"func #21*" : 
+		"func #217*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #21",
-			"size" : 64
-		},
-		"func #210" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct _ftsent const**",
-				"struct _ftsent const**"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #210*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #210",
-			"size" : 64
-		},
-		"func #212" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct sockaddr* const*",
-				"unsigned char8 const**",
-				"int32*",
-				"unsigned char8*",
-				"int32",
-				"int32*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #212*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #212",
-			"size" : 64
-		},
-		"func #213" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct sockaddr const*",
-				"unsigned char8 const*",
-				"int32",
-				"unsigned char8*",
-				"int32",
-				"int32*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #213*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #213",
+			"pointee_type" : "func #217",
 			"size" : 64
 		},
 		"func #218" : 
@@ -6982,12 +6600,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
 				"unsigned char8 const*",
-				"unsigned char8 const*",
-				"unsigned int32"
+				"struct stat const*",
+				"int32"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #218*" : 
@@ -7001,20 +6618,19 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"unsigned char8 const*",
+				"struct stat64 const*",
+				"int32"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #219*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #219",
-			"size" : 64
-		},
-		"func #219**" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #219*",
 			"size" : 64
 		},
 		"func #22" : 
@@ -7025,7 +6641,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7044,11 +6660,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"int32",
-				"unsigned char8**",
-				"unsigned char8**"
+				"struct _Unwind_Context*",
+				"void*"
 			],
-			"return_type" : "int32",
+			"return_type" : "unsigned int32",
 			"size" : 0
 		},
 		"func #220*" : 
@@ -7062,12 +6677,7 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"int32",
-				"unsigned char8**",
-				"unsigned char8**"
-			],
+			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -7077,12 +6687,6 @@
 			"pointee_type" : "func #221",
 			"size" : 64
 		},
-		"func #221**" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #221*",
-			"size" : 64
-		},
 		"func #222" : 
 		{
 			"has_variadic_args" : false,
@@ -7090,10 +6694,12 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct prop_info const*",
-				"void*"
+				"unsigned char8 const*",
+				"struct stat64 const*",
+				"int32",
+				"struct FTW*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #222*" : 
@@ -7102,30 +6708,141 @@
 			"pointee_type" : "func #222",
 			"size" : 64
 		},
-		"func #224" : 
+		"func #223" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
 			"params" : 
 			[
-				"struct sockaddr const*",
-				"unsigned char8 const*",
-				"int32",
-				"unsigned char8*",
-				"int32",
-				"int32*"
+				"void*",
+				"void*"
 			],
-			"return_type" : "unsigned int32",
+			"return_type" : "void",
 			"size" : 0
 		},
-		"func #224*" : 
+		"func #223*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #224",
+			"pointee_type" : "func #223",
+			"size" : 64
+		},
+		"func #225" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #225*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #225",
+			"size" : 64
+		},
+		"func #226" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned int64",
+				"unsigned int64",
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #226*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #226",
+			"size" : 64
+		},
+		"func #227" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #227*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #227",
 			"size" : 64
 		},
 		"func #228" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"int64",
+				"int32"
+			],
+			"return_type" : "int64",
+			"size" : 0
+		},
+		"func #228*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #228",
+			"size" : 64
+		},
+		"func #229" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #229*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #229",
+			"size" : 64
+		},
+		"func #23" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #23*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #23",
+			"size" : 64
+		},
+		"func #232" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7142,13 +6859,13 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #228*" : 
+		"func #232*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #228",
+			"pointee_type" : "func #232",
 			"size" : 64
 		},
-		"func #229" : 
+		"func #233" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7165,104 +6882,10 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #229*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #229",
-			"size" : 64
-		},
-		"func #23" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"int64",
-				"int32"
-			],
-			"return_type" : "int64",
-			"size" : 0
-		},
-		"func #23*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #23",
-			"size" : 64
-		},
-		"func #232" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #232*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #232",
-			"size" : 64
-		},
-		"func #233" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func #233*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #233",
-			"size" : 64
-		},
-		"func #234" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #234*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #234",
-			"size" : 64
-		},
-		"func #235" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #235*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #235",
 			"size" : 64
 		},
 		"func #236" : 
@@ -7272,11 +6895,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #236*" : 
@@ -7292,8 +6913,6 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int64",
-				"unsigned int64",
 				"void*"
 			],
 			"return_type" : "void",
@@ -7312,21 +6931,16 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct android_fdtrack_event*"
+				"void const*",
+				"void const*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #238*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #238",
-			"size" : 64
-		},
-		"func #238**" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #238*",
 			"size" : 64
 		},
 		"func #24" : 
@@ -7337,7 +6951,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7356,9 +6970,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #25*" : 
@@ -7375,7 +6991,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7387,78 +7003,6 @@
 			"pointee_type" : "func #26",
 			"size" : 64
 		},
-		"func #261" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #261*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #261",
-			"size" : 64
-		},
-		"func #263" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"int32"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #263*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #263",
-			"size" : 64
-		},
-		"func #264" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"int32",
-				"struct siginfo*",
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #264*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #264",
-			"size" : 64
-		},
-		"func #265" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #265*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #265",
-			"size" : 64
-		},
 		"func #27" : 
 		{
 			"has_variadic_args" : false,
@@ -7466,11 +7010,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #27*" : 
@@ -7487,7 +7029,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7506,24 +7048,6 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #29*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #29",
-			"size" : 64
-		},
-		"func #3" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
 				"void*",
 				"int64",
 				"int32"
@@ -7531,10 +7055,10 @@
 			"return_type" : "int64",
 			"size" : 0
 		},
-		"func #3*" : 
+		"func #29*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #3",
+			"pointee_type" : "func #29",
 			"size" : 64
 		},
 		"func #30" : 
@@ -7545,7 +7069,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7564,11 +7088,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #31*" : 
@@ -7585,7 +7107,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7604,186 +7126,17 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #33*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #33",
-			"size" : 64
-		},
-		"func #331" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
-		"func #331*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #331",
-			"size" : 64
-		},
-		"func #332" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #332*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #332",
-			"size" : 64
-		},
-		"func #333" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned int64",
-				"void const*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
-		"func #333*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #333",
-			"size" : 64
-		},
-		"func #333* volatile" : 
-		{
-			"base_type" : "func #333*",
-			"kind" : "volatile",
-			"size" : 64
-		},
-		"func #334" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #334*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #334",
-			"size" : 64
-		},
-		"func #335" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #335*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #335",
-			"size" : 64
-		},
-		"func #336" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "struct dirent*",
-			"size" : 0
-		},
-		"func #336*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #336",
-			"size" : 64
-		},
-		"func #337" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
-		"func #337*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #337",
-			"size" : 64
-		},
-		"func #338" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #338*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #338",
-			"size" : 64
-		},
-		"func #339" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void*",
-				"struct __va_list"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #339*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #339",
 			"size" : 64
 		},
 		"func #34" : 
@@ -7794,7 +7147,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -7806,150 +7159,6 @@
 			"pointee_type" : "func #34",
 			"size" : 64
 		},
-		"func #340" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct _Unwind_Context*",
-				"void*"
-			],
-			"return_type" : "unsigned int32",
-			"size" : 0
-		},
-		"func #340*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #340",
-			"size" : 64
-		},
-		"func #341" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #341*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #341",
-			"size" : 64
-		},
-		"func #342" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #342*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #342",
-			"size" : 64
-		},
-		"func #345" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"union sigval"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #345*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #345",
-			"size" : 64
-		},
-		"func #346" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #346*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #346",
-			"size" : 64
-		},
-		"func #347" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat const*",
-				"int32",
-				"struct FTW*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #347*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #347",
-			"size" : 64
-		},
-		"func #348" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned int64",
-				"unsigned int64",
-				"void const*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
-		"func #348*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #348",
-			"size" : 64
-		},
-		"func #348* volatile" : 
-		{
-			"base_type" : "func #348*",
-			"kind" : "volatile",
-			"size" : 64
-		},
-		"func #349" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #349*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #349",
-			"size" : 64
-		},
 		"func #35" : 
 		{
 			"has_variadic_args" : false,
@@ -7957,61 +7166,15 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #35*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #35",
-			"size" : 64
-		},
-		"func #350" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void const*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #350*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #350",
-			"size" : 64
-		},
-		"func #350* volatile" : 
-		{
-			"base_type" : "func #350*",
-			"kind" : "volatile",
-			"size" : 64
-		},
-		"func #351" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #351*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #351",
 			"size" : 64
 		},
 		"func #36" : 
@@ -8022,7 +7185,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8041,9 +7204,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #37*" : 
@@ -8060,7 +7225,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8079,37 +7244,15 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #39*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #39",
-			"size" : 64
-		},
-		"func #4" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"unsigned char8 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #4*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #4",
 			"size" : 64
 		},
 		"func #40" : 
@@ -8120,7 +7263,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8139,9 +7282,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #41*" : 
@@ -8158,7 +7303,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8177,17 +7322,136 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #43*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #43",
+			"size" : 64
+		},
+		"func #434" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func #434*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #434",
+			"size" : 64
+		},
+		"func #435" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned char8 const*",
+				"struct stat const*",
+				"int32",
+				"struct FTW*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #435*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #435",
+			"size" : 64
+		},
+		"func #436" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"void*",
+				"struct __va_list"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #436*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #436",
+			"size" : 64
+		},
+		"func #437" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #437*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #437",
+			"size" : 64
+		},
+		"func #438" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned int64",
+				"unsigned int64",
+				"void const*"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func #438*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #438",
+			"size" : 64
+		},
+		"func #438* volatile" : 
+		{
+			"base_type" : "func #438*",
+			"kind" : "volatile",
+			"size" : 64
+		},
+		"func #439" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #439*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #439",
 			"size" : 64
 		},
 		"func #44" : 
@@ -8198,7 +7462,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8210,6 +7474,26 @@
 			"pointee_type" : "func #44",
 			"size" : 64
 		},
+		"func #440" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"unsigned int32",
+				"int32"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #440*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #440",
+			"size" : 64
+		},
 		"func #45" : 
 		{
 			"has_variadic_args" : false,
@@ -8217,9 +7501,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #45*" : 
@@ -8236,7 +7522,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8255,11 +7541,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #47*" : 
@@ -8276,7 +7560,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8295,33 +7579,17 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #49*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #49",
-			"size" : 64
-		},
-		"func #5" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #5*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #5",
 			"size" : 64
 		},
 		"func #50" : 
@@ -8332,7 +7600,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8351,11 +7619,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #51*" : 
@@ -8372,7 +7638,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8391,9 +7657,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #53*" : 
@@ -8410,7 +7678,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8429,11 +7697,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #55*" : 
@@ -8450,7 +7716,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8469,9 +7735,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #57*" : 
@@ -8488,7 +7756,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8507,35 +7775,15 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #59*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #59",
-			"size" : 64
-		},
-		"func #6" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #6*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #6",
 			"size" : 64
 		},
 		"func #60" : 
@@ -8546,7 +7794,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8565,9 +7813,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #61*" : 
@@ -8584,7 +7834,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8603,11 +7853,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #63*" : 
@@ -8624,7 +7872,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8643,9 +7891,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #65*" : 
@@ -8662,7 +7912,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8681,11 +7931,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #67*" : 
@@ -8702,7 +7950,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8721,33 +7969,17 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #69*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #69",
-			"size" : 64
-		},
-		"func #7" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct dirent const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #7*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #7",
 			"size" : 64
 		},
 		"func #70" : 
@@ -8758,7 +7990,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8777,11 +8009,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #71*" : 
@@ -8798,7 +8028,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8817,9 +8047,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #73*" : 
@@ -8836,7 +8068,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8855,11 +8087,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #75*" : 
@@ -8876,7 +8106,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8895,9 +8125,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #77*" : 
@@ -8914,7 +8146,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8933,36 +8165,15 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #79*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #79",
-			"size" : 64
-		},
-		"func #8" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct dirent const**",
-				"struct dirent const**"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #8*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #8",
 			"size" : 64
 		},
 		"func #80" : 
@@ -8973,7 +8184,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -8992,9 +8203,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #81*" : 
@@ -9011,7 +8224,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9030,11 +8243,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #83*" : 
@@ -9051,7 +8262,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9070,9 +8281,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #85*" : 
@@ -9089,7 +8302,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9108,11 +8321,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #87*" : 
@@ -9129,7 +8340,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9148,33 +8359,17 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #89*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #89",
-			"size" : 64
-		},
-		"func #9" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #9*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #9",
 			"size" : 64
 		},
 		"func #90" : 
@@ -9185,7 +8380,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9204,11 +8399,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #91*" : 
@@ -9225,7 +8418,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9244,9 +8437,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #93*" : 
@@ -9263,7 +8458,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9282,11 +8477,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #95*" : 
@@ -9303,7 +8496,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8 const*",
+				"unsigned char8*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9322,9 +8515,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"int64",
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "int64",
 			"size" : 0
 		},
 		"func #97*" : 
@@ -9341,7 +8536,7 @@
 			"params" : 
 			[
 				"void*",
-				"unsigned char8*",
+				"unsigned char8 const*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -9360,11 +8555,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"int64",
-				"int32"
+				"void*"
 			],
-			"return_type" : "int64",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #99*" : 
@@ -9401,7 +8594,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #340*",
+				"func #220*",
 				"void*"
 			],
 			"return_type" : "unsigned int32",
@@ -9548,7 +8741,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #193*",
+				"func #237*",
 				"void*",
 				"void*"
 			],
@@ -9574,7 +8767,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #6*",
+				"func #212*",
 				"void*",
 				"void*"
 			],
@@ -10106,8 +9299,8 @@
 			"params" : 
 			[
 				"void*",
-				"func #219*",
-				"func #220*",
+				"void*",
+				"func #165*",
 				"struct structors_array_t const* const"
 			],
 			"return_type" : "void",
@@ -10121,7 +9314,7 @@
 			"params" : 
 			[
 				"int32",
-				"func #138*",
+				"func #123*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -10134,8 +9327,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #351*",
-				"func #351*"
+				"func #223*",
+				"func #223*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -10147,7 +9340,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #341*"
+				"func #154*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -10509,7 +9702,7 @@
 			"params" : 
 			[
 				"struct __pthread_cleanup_t*",
-				"func #232*",
+				"func #153*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -10644,9 +9837,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #332*",
-				"func #332*",
-				"func #332*",
+				"func #215*",
+				"func #215*",
+				"func #215*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -10928,7 +10121,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #196*"
+				"func #18*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -10940,7 +10133,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #197*"
+				"func #144*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -11354,7 +10547,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #222*",
+				"func #179*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -11395,7 +10588,7 @@
 			"params" : 
 			[
 				"struct prop_info const*",
-				"func #218*",
+				"func #161*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -11947,8 +11140,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #238**",
-				"func #238*"
+				"func #180**",
+				"func #180*"
 			],
 			"return_type" : "bool",
 			"size" : 0
@@ -12169,7 +11362,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #141*",
+				"func #160*",
 				"void*"
 			],
 			"return_type" : "bool",
@@ -12253,8 +11446,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct tm const* restrict",
-				"unsigned char8* restrict"
+				"struct tm const*",
+				"unsigned char8*"
 			],
 			"return_type" : "unsigned char8*",
 			"size" : 0
@@ -12279,7 +11472,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #349*"
+				"func #221*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -12434,7 +11627,7 @@
 				"void const*",
 				"unsigned int64",
 				"unsigned int64",
-				"func #261*"
+				"func #229*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -12477,19 +11670,6 @@
 				"struct mbstate_t*"
 			],
 			"return_type" : "unsigned int64",
-			"size" : 0
-		},
-		"func call_once" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"int32*",
-				"func #140*"
-			],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func calloc" : 
@@ -12807,7 +11987,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #143*",
+				"func #439*",
 				"void*",
 				"int32",
 				"void*"
@@ -14330,6 +13510,33 @@
 			"return_type" : "void",
 			"size" : 0
 		},
+		"func free_aligned_sized" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"unsigned int64",
+				"unsigned int64"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func free_sized" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"unsigned int64"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
 		"func freeaddrinfo" : 
 		{
 			"has_variadic_args" : false,
@@ -14663,7 +13870,7 @@
 			[
 				"unsigned char8* const*",
 				"int32",
-				"func #210*"
+				"func #107*"
 			],
 			"return_type" : "struct FTS*",
 			"size" : 0
@@ -14702,7 +13909,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #142*",
+				"func #218*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -14716,7 +13923,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #194*",
+				"func #219*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -14742,10 +13949,10 @@
 			"params" : 
 			[
 				"void const*",
-				"func #144*",
-				"func #145*",
-				"func #146*",
-				"func #147*"
+				"func #24*",
+				"func #26*",
+				"func #25*",
+				"func #23*"
 			],
 			"return_type" : "struct __sFILE*",
 			"size" : 0
@@ -14758,10 +13965,10 @@
 			"params" : 
 			[
 				"void const*",
-				"func #2*",
-				"func #4*",
-				"func #236*",
-				"func #1*"
+				"func #15*",
+				"func #17*",
+				"func #228*",
+				"func #14*"
 			],
 			"return_type" : "struct __sFILE*",
 			"size" : 0
@@ -15914,7 +15121,7 @@
 			[
 				"unsigned char8 const* restrict",
 				"int32",
-				"func #334*",
+				"func #169*",
 				"struct glob_t* restrict"
 			],
 			"return_type" : "int32",
@@ -17076,7 +16283,7 @@
 				"void const*",
 				"unsigned int64*",
 				"unsigned int64",
-				"func #209*"
+				"func #238*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -17279,7 +16486,7 @@
 				"void*",
 				"unsigned int64*",
 				"unsigned int64",
-				"func #13*"
+				"func #225*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -17436,7 +16643,7 @@
 			[
 				"unsigned int64",
 				"unsigned int64",
-				"func #237*",
+				"func #226*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -17630,8 +16837,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void* restrict",
-				"void const* restrict",
+				"void*",
+				"void const*",
 				"int32",
 				"unsigned int64"
 			],
@@ -17699,8 +16906,13 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"void*",
+				"unsigned int64",
+				"unsigned char8*"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func mkdir" : 
@@ -18246,7 +17458,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #347*",
+				"func #435*",
 				"int32",
 				"int32"
 			],
@@ -18261,7 +17473,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #207*",
+				"func #222*",
 				"int32",
 				"int32"
 			],
@@ -18779,18 +17991,6 @@
 			"is_virtual_method" : false,
 			"kind" : "function",
 			"params" : [],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func pclose" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"struct __sFILE*"
-			],
 			"return_type" : "int32",
 			"size" : 0
 		},
@@ -19592,9 +18792,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #332*",
-				"func #332*",
-				"func #332*"
+				"func #215*",
+				"func #215*",
+				"func #215*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -20111,7 +19311,7 @@
 			[
 				"int64*",
 				"struct pthread_attr_t const*",
-				"func #331*",
+				"func #434*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -20267,7 +19467,7 @@
 			"params" : 
 			[
 				"int32*",
-				"func #233*"
+				"func #437*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -20508,7 +19708,7 @@
 			"params" : 
 			[
 				"int32*",
-				"func #342*"
+				"func #217*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -21184,7 +20384,7 @@
 				"void*",
 				"unsigned int64",
 				"unsigned int64",
-				"func #235*"
+				"func #216*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -21199,7 +20399,7 @@
 				"void*",
 				"unsigned int64",
 				"unsigned int64",
-				"func #206*",
+				"func #122*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -21721,8 +20921,8 @@
 			[
 				"unsigned char8 const*",
 				"struct dirent***",
-				"func #7*",
-				"func #8*"
+				"func #163*",
+				"func #164*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -21737,8 +20937,8 @@
 				"int32",
 				"unsigned char8 const*",
 				"struct dirent***",
-				"func #7*",
-				"func #8*"
+				"func #163*",
+				"func #164*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -22996,9 +22196,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #163*"
+				"func #127*"
 			],
-			"return_type" : "func #163*",
+			"return_type" : "func #127*",
 			"size" : 0
 		},
 		"func signalfd" : 
@@ -23127,9 +22327,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #263*"
+				"func #176*"
 			],
-			"return_type" : "func #263*",
+			"return_type" : "func #176*",
 			"size" : 0
 		},
 		"func sigsetjmp" : 
@@ -23580,10 +22780,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8*",
+				"unsigned char8* restrict",
 				"unsigned int64",
-				"unsigned char8 const*",
-				"struct tm const*"
+				"unsigned char8 const* restrict",
+				"struct tm const* restrict"
 			],
 			"return_type" : "unsigned int64",
 			"size" : 0
@@ -23611,8 +22811,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8* restrict",
-				"unsigned char8 const* restrict",
+				"unsigned char8*",
+				"unsigned char8 const*",
 				"unsigned int64"
 			],
 			"return_type" : "unsigned int64",
@@ -23625,8 +22825,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8* restrict",
-				"unsigned char8 const* restrict",
+				"unsigned char8*",
+				"unsigned char8 const*",
 				"unsigned int64"
 			],
 			"return_type" : "unsigned int64",
@@ -23883,20 +23083,6 @@
 			[
 				"unsigned char8 const*",
 				"unsigned char8**"
-			],
-			"return_type" : "float128",
-			"size" : 0
-		},
-		"func strtold_l" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"unsigned char8**",
-				"struct __locale_t*"
 			],
 			"return_type" : "float128",
 			"size" : 0
@@ -24295,7 +23481,7 @@
 			[
 				"void const*",
 				"void**",
-				"func #14*"
+				"func #174*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -24308,7 +23494,7 @@
 			"params" : 
 			[
 				"void*",
-				"func #5*"
+				"func #203*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -24356,7 +23542,7 @@
 			[
 				"void const*",
 				"void* const*",
-				"func #234*"
+				"func #227*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -24383,7 +23569,7 @@
 			"params" : 
 			[
 				"int64*",
-				"func #150*",
+				"func #236*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -24772,7 +23958,7 @@
 			[
 				"void const*",
 				"void**",
-				"func #14*"
+				"func #174*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -24785,7 +23971,7 @@
 			"params" : 
 			[
 				"int32*",
-				"func #137*"
+				"func #124*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -24861,7 +24047,7 @@
 			"params" : 
 			[
 				"void const*",
-				"func #192*"
+				"func #440*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -25147,7 +24333,7 @@
 			[
 				"int32",
 				"unsigned char8 const*",
-				"struct __va_list"
+				"struct std::__va_list"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -25161,7 +24347,7 @@
 			[
 				"int32",
 				"unsigned char8 const*",
-				"struct __va_list"
+				"struct std::__va_list"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -25360,7 +24546,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"struct __va_list"
+				"struct std::__va_list"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -25373,7 +24559,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"struct __va_list"
+				"struct std::__va_list"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -25683,18 +24869,6 @@
 				"unsigned int32* restrict",
 				"unsigned int32 const* restrict",
 				"unsigned int64"
-			],
-			"return_type" : "unsigned int64",
-			"size" : 0
-		},
-		"func wcslen" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned int32 const*"
 			],
 			"return_type" : "unsigned int64",
 			"size" : 0
@@ -26090,20 +25264,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func wmemchr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned int32 const*",
-				"unsigned int32",
-				"unsigned int64"
-			],
-			"return_type" : "unsigned int32 const*",
-			"size" : 0
-		},
 		"func wmemcmp" : 
 		{
 			"has_variadic_args" : false,
@@ -26125,8 +25285,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int64"
 			],
 			"return_type" : "unsigned int32*",
@@ -26153,8 +25313,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int64"
 			],
 			"return_type" : "unsigned int32*",
@@ -26438,7 +25598,7 @@
 				{
 					"name" : "fts_compar",
 					"offset" : 512,
-					"type" : "func #210*"
+					"type" : "func #107*"
 				},
 				{
 					"name" : "fts_options",
@@ -26534,41 +25694,6 @@
 			],
 			"inheritance" : [],
 			"kind" : "struct",
-			"size" : 64
-		},
-		"struct __hsearch" : 
-		{
-			"fields" : 
-			[
-				{
-					"name" : "offset_basis",
-					"offset" : 0,
-					"type" : "unsigned int64"
-				},
-				{
-					"name" : "index_mask",
-					"offset" : 64,
-					"type" : "unsigned int64"
-				},
-				{
-					"name" : "entries_used",
-					"offset" : 128,
-					"type" : "unsigned int64"
-				},
-				{
-					"name" : "entries",
-					"offset" : 192,
-					"type" : "struct entry*"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 256
-		},
-		"struct __hsearch*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "struct __hsearch",
 			"size" : 64
 		},
 		"struct __iconv_t" : 
@@ -26925,12 +26050,12 @@
 				{
 					"name" : "sigmask",
 					"offset" : 128,
-					"type" : "union __posix_spawnattr::#16"
+					"type" : "union __posix_spawnattr::#108"
 				},
 				{
 					"name" : "sigdefault",
 					"offset" : 192,
-					"type" : "union __posix_spawnattr::#16"
+					"type" : "union __posix_spawnattr::#108"
 				}
 			],
 			"inheritance" : [],
@@ -26973,7 +26098,7 @@
 				{
 					"name" : "__cleanup_routine",
 					"offset" : 64,
-					"type" : "func #232*"
+					"type" : "func #153*"
 				},
 				{
 					"name" : "__cleanup_arg",
@@ -27145,17 +26270,17 @@
 				{
 					"name" : "sort_list",
 					"offset" : 3360,
-					"type" : "struct __res_state::#227[10]"
+					"type" : "struct __res_state::#231[10]"
 				},
 				{
 					"name" : "qhook",
 					"offset" : 4032,
-					"type" : "func #228*"
+					"type" : "func #232*"
 				},
 				{
 					"name" : "rhook",
 					"offset" : 4096,
-					"type" : "func #229*"
+					"type" : "func #233*"
 				},
 				{
 					"name" : "res_h_errno",
@@ -27185,7 +26310,7 @@
 				{
 					"name" : "_u",
 					"offset" : 4352,
-					"type" : "union __res_state::#230"
+					"type" : "union __res_state::#234"
 				},
 				{
 					"name" : "rstatic",
@@ -27209,7 +26334,7 @@
 			"kind" : "const",
 			"size" : 64
 		},
-		"struct __res_state::#195" : 
+		"struct __res_state::#143" : 
 		{
 			"fields" : 
 			[
@@ -27228,13 +26353,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#195[10]" : 
+		"struct __res_state::#143[10]" : 
 		{
-			"element_type" : "struct __res_state::#195",
+			"element_type" : "struct __res_state::#143",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#198::#199" : 
+		"struct __res_state::#145::#146" : 
 		{
 			"fields" : 
 			[
@@ -27263,7 +26388,7 @@
 			"kind" : "struct",
 			"size" : 320
 		},
-		"struct __res_state::#211" : 
+		"struct __res_state::#155" : 
 		{
 			"fields" : 
 			[
@@ -27282,13 +26407,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#211[10]" : 
+		"struct __res_state::#155[10]" : 
 		{
-			"element_type" : "struct __res_state::#211",
+			"element_type" : "struct __res_state::#155",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#214::#215" : 
+		"struct __res_state::#158::#159" : 
 		{
 			"fields" : 
 			[
@@ -27317,7 +26442,7 @@
 			"kind" : "struct",
 			"size" : 320
 		},
-		"struct __res_state::#223" : 
+		"struct __res_state::#204" : 
 		{
 			"fields" : 
 			[
@@ -27336,13 +26461,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#223[10]" : 
+		"struct __res_state::#204[10]" : 
 		{
-			"element_type" : "struct __res_state::#223",
+			"element_type" : "struct __res_state::#204",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#225::#226" : 
+		"struct __res_state::#207::#208" : 
 		{
 			"fields" : 
 			[
@@ -27371,7 +26496,7 @@
 			"kind" : "struct",
 			"size" : 320
 		},
-		"struct __res_state::#227" : 
+		"struct __res_state::#231" : 
 		{
 			"fields" : 
 			[
@@ -27390,13 +26515,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#227[10]" : 
+		"struct __res_state::#231[10]" : 
 		{
-			"element_type" : "struct __res_state::#227",
+			"element_type" : "struct __res_state::#231",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#230::#231" : 
+		"struct __res_state::#234::#235" : 
 		{
 			"fields" : 
 			[
@@ -27537,22 +26662,22 @@
 				{
 					"name" : "_close",
 					"offset" : 448,
-					"type" : "func #73*"
+					"type" : "func #63*"
 				},
 				{
 					"name" : "_read",
 					"offset" : 512,
-					"type" : "func #74*"
+					"type" : "func #64*"
 				},
 				{
 					"name" : "_seek",
 					"offset" : 576,
-					"type" : "func #75*"
+					"type" : "func #65*"
 				},
 				{
 					"name" : "_write",
 					"offset" : 640,
-					"type" : "func #76*"
+					"type" : "func #66*"
 				},
 				{
 					"name" : "_ext",
@@ -27580,17 +26705,17 @@
 					"type" : "unsigned char8[1]"
 				},
 				{
-					"name" : "_lb",
+					"name" : "fgetln_buffer",
 					"offset" : 960,
 					"type" : "struct __sbuf"
 				},
 				{
-					"name" : "_blksize",
+					"name" : "_unused_0",
 					"offset" : 1088,
 					"type" : "int32"
 				},
 				{
-					"name" : "_unused_0",
+					"name" : "_unused_1",
 					"offset" : 1152,
 					"type" : "int64"
 				}
@@ -27636,7 +26761,50 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#167" : 
+		"struct __sifields::#12" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#13" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#131" : 
 		{
 			"fields" : 
 			[
@@ -27655,7 +26823,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#168" : 
+		"struct __sifields::#132" : 
 		{
 			"fields" : 
 			[
@@ -27684,7 +26852,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#169" : 
+		"struct __sifields::#133" : 
 		{
 			"fields" : 
 			[
@@ -27708,7 +26876,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#170" : 
+		"struct __sifields::#134" : 
 		{
 			"fields" : 
 			[
@@ -27742,7 +26910,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#171" : 
+		"struct __sifields::#135" : 
 		{
 			"fields" : 
 			[
@@ -27754,14 +26922,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#171::#172"
+					"type" : "union __sifields::#135::#136"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#171::#172::#173" : 
+		"struct __sifields::#135::#136::#137" : 
 		{
 			"fields" : 
 			[
@@ -27785,7 +26953,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#171::#172::#174" : 
+		"struct __sifields::#135::#136::#138" : 
 		{
 			"fields" : 
 			[
@@ -27804,7 +26972,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#171::#172::#175" : 
+		"struct __sifields::#135::#136::#139" : 
 		{
 			"fields" : 
 			[
@@ -27828,7 +26996,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#176" : 
+		"struct __sifields::#140" : 
 		{
 			"fields" : 
 			[
@@ -27847,7 +27015,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#177" : 
+		"struct __sifields::#141" : 
 		{
 			"fields" : 
 			[
@@ -27871,7 +27039,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#181" : 
+		"struct __sifields::#241" : 
 		{
 			"fields" : 
 			[
@@ -27890,7 +27058,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#182" : 
+		"struct __sifields::#242" : 
 		{
 			"fields" : 
 			[
@@ -27919,7 +27087,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#183" : 
+		"struct __sifields::#243" : 
 		{
 			"fields" : 
 			[
@@ -27943,7 +27111,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#184" : 
+		"struct __sifields::#244" : 
 		{
 			"fields" : 
 			[
@@ -27977,7 +27145,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#185" : 
+		"struct __sifields::#245" : 
 		{
 			"fields" : 
 			[
@@ -27989,14 +27157,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#185::#186"
+					"type" : "union __sifields::#245::#246"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#185::#186::#187" : 
+		"struct __sifields::#245::#246::#247" : 
 		{
 			"fields" : 
 			[
@@ -28020,7 +27188,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#185::#186::#188" : 
+		"struct __sifields::#245::#246::#248" : 
 		{
 			"fields" : 
 			[
@@ -28039,7 +27207,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#185::#186::#189" : 
+		"struct __sifields::#245::#246::#249" : 
 		{
 			"fields" : 
 			[
@@ -28063,7 +27231,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#190" : 
+		"struct __sifields::#250" : 
 		{
 			"fields" : 
 			[
@@ -28082,7 +27250,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#191" : 
+		"struct __sifields::#251" : 
 		{
 			"fields" : 
 			[
@@ -28105,31 +27273,266 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 128
+		},
+		"struct __sifields::#254" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#255" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#256" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#257" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#258" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#258::#259"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#258::#259::#260" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#258::#259::#261" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#258::#259::#262" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#263" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#264" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#267" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
 		},
 		"struct __sifields::#268" : 
 		{
 			"fields" : 
 			[
 				{
-					"name" : "_pid",
-					"offset" : 0,
-					"type" : "int32"
-				},
-				{
-					"name" : "_uid",
-					"offset" : 32,
-					"type" : "unsigned int32"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 64
-		},
-		"struct __sifields::#269" : 
-		{
-			"fields" : 
-			[
-				{
 					"name" : "_tid",
 					"offset" : 0,
 					"type" : "int32"
@@ -28153,6 +27556,30 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 192
+		},
+		"struct __sifields::#269" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
 		},
 		"struct __sifields::#270" : 
 		{
@@ -28169,30 +27596,6 @@
 					"type" : "unsigned int32"
 				},
 				{
-					"name" : "_sigval",
-					"offset" : 64,
-					"type" : "union sigval"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 128
-		},
-		"struct __sifields::#271" : 
-		{
-			"fields" : 
-			[
-				{
-					"name" : "_pid",
-					"offset" : 0,
-					"type" : "int32"
-				},
-				{
-					"name" : "_uid",
-					"offset" : 32,
-					"type" : "unsigned int32"
-				},
-				{
 					"name" : "_status",
 					"offset" : 64,
 					"type" : "int32"
@@ -28212,7 +27615,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#272" : 
+		"struct __sifields::#271" : 
 		{
 			"fields" : 
 			[
@@ -28224,14 +27627,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#272::#273"
+					"type" : "union __sifields::#271::#272"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#272::#273::#274" : 
+		"struct __sifields::#271::#272::#273" : 
 		{
 			"fields" : 
 			[
@@ -28255,7 +27658,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#272::#273::#275" : 
+		"struct __sifields::#271::#272::#274" : 
 		{
 			"fields" : 
 			[
@@ -28274,7 +27677,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#272::#273::#276" : 
+		"struct __sifields::#271::#272::#275" : 
 		{
 			"fields" : 
 			[
@@ -28298,7 +27701,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#277" : 
+		"struct __sifields::#276" : 
 		{
 			"fields" : 
 			[
@@ -28317,7 +27720,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#278" : 
+		"struct __sifields::#277" : 
 		{
 			"fields" : 
 			[
@@ -28341,7 +27744,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#281" : 
+		"struct __sifields::#280" : 
 		{
 			"fields" : 
 			[
@@ -28360,7 +27763,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#282" : 
+		"struct __sifields::#281" : 
 		{
 			"fields" : 
 			[
@@ -28388,6 +27791,30 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 192
+		},
+		"struct __sifields::#282" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
 		},
 		"struct __sifields::#283" : 
 		{
@@ -28404,30 +27831,6 @@
 					"type" : "unsigned int32"
 				},
 				{
-					"name" : "_sigval",
-					"offset" : 64,
-					"type" : "union sigval"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 128
-		},
-		"struct __sifields::#284" : 
-		{
-			"fields" : 
-			[
-				{
-					"name" : "_pid",
-					"offset" : 0,
-					"type" : "int32"
-				},
-				{
-					"name" : "_uid",
-					"offset" : 32,
-					"type" : "unsigned int32"
-				},
-				{
 					"name" : "_status",
 					"offset" : 64,
 					"type" : "int32"
@@ -28447,7 +27850,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#285" : 
+		"struct __sifields::#284" : 
 		{
 			"fields" : 
 			[
@@ -28459,14 +27862,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#285::#286"
+					"type" : "union __sifields::#284::#285"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#285::#286::#287" : 
+		"struct __sifields::#284::#285::#286" : 
 		{
 			"fields" : 
 			[
@@ -28490,7 +27893,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#285::#286::#288" : 
+		"struct __sifields::#284::#285::#287" : 
 		{
 			"fields" : 
 			[
@@ -28509,7 +27912,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#285::#286::#289" : 
+		"struct __sifields::#284::#285::#288" : 
 		{
 			"fields" : 
 			[
@@ -28533,7 +27936,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#290" : 
+		"struct __sifields::#289" : 
 		{
 			"fields" : 
 			[
@@ -28552,7 +27955,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#291" : 
+		"struct __sifields::#290" : 
 		{
 			"fields" : 
 			[
@@ -28576,7 +27979,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#294" : 
+		"struct __sifields::#293" : 
 		{
 			"fields" : 
 			[
@@ -28595,7 +27998,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#295" : 
+		"struct __sifields::#294" : 
 		{
 			"fields" : 
 			[
@@ -28623,6 +28026,30 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 192
+		},
+		"struct __sifields::#295" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
 		},
 		"struct __sifields::#296" : 
 		{
@@ -28639,30 +28066,6 @@
 					"type" : "unsigned int32"
 				},
 				{
-					"name" : "_sigval",
-					"offset" : 64,
-					"type" : "union sigval"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 128
-		},
-		"struct __sifields::#297" : 
-		{
-			"fields" : 
-			[
-				{
-					"name" : "_pid",
-					"offset" : 0,
-					"type" : "int32"
-				},
-				{
-					"name" : "_uid",
-					"offset" : 32,
-					"type" : "unsigned int32"
-				},
-				{
 					"name" : "_status",
 					"offset" : 64,
 					"type" : "int32"
@@ -28682,7 +28085,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#298" : 
+		"struct __sifields::#297" : 
 		{
 			"fields" : 
 			[
@@ -28694,14 +28097,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#298::#299"
+					"type" : "union __sifields::#297::#298"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#298::#299::#300" : 
+		"struct __sifields::#297::#298::#299" : 
 		{
 			"fields" : 
 			[
@@ -28725,7 +28128,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#298::#299::#301" : 
+		"struct __sifields::#297::#298::#300" : 
 		{
 			"fields" : 
 			[
@@ -28744,7 +28147,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#298::#299::#302" : 
+		"struct __sifields::#297::#298::#301" : 
 		{
 			"fields" : 
 			[
@@ -28768,7 +28171,26 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#303" : 
+		"struct __sifields::#3" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#302" : 
 		{
 			"fields" : 
 			[
@@ -28787,7 +28209,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#304" : 
+		"struct __sifields::#303" : 
 		{
 			"fields" : 
 			[
@@ -28811,7 +28233,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#307" : 
+		"struct __sifields::#306" : 
 		{
 			"fields" : 
 			[
@@ -28830,7 +28252,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#308" : 
+		"struct __sifields::#307" : 
 		{
 			"fields" : 
 			[
@@ -28858,6 +28280,30 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 192
+		},
+		"struct __sifields::#308" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
 		},
 		"struct __sifields::#309" : 
 		{
@@ -28874,30 +28320,6 @@
 					"type" : "unsigned int32"
 				},
 				{
-					"name" : "_sigval",
-					"offset" : 64,
-					"type" : "union sigval"
-				}
-			],
-			"inheritance" : [],
-			"kind" : "struct",
-			"size" : 128
-		},
-		"struct __sifields::#310" : 
-		{
-			"fields" : 
-			[
-				{
-					"name" : "_pid",
-					"offset" : 0,
-					"type" : "int32"
-				},
-				{
-					"name" : "_uid",
-					"offset" : 32,
-					"type" : "unsigned int32"
-				},
-				{
 					"name" : "_status",
 					"offset" : 64,
 					"type" : "int32"
@@ -28917,7 +28339,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#311" : 
+		"struct __sifields::#310" : 
 		{
 			"fields" : 
 			[
@@ -28929,14 +28351,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#311::#312"
+					"type" : "union __sifields::#310::#311"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#311::#312::#313" : 
+		"struct __sifields::#310::#311::#312" : 
 		{
 			"fields" : 
 			[
@@ -28960,7 +28382,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#311::#312::#314" : 
+		"struct __sifields::#310::#311::#313" : 
 		{
 			"fields" : 
 			[
@@ -28979,7 +28401,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#311::#312::#315" : 
+		"struct __sifields::#310::#311::#314" : 
 		{
 			"fields" : 
 			[
@@ -29003,7 +28425,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#316" : 
+		"struct __sifields::#315" : 
 		{
 			"fields" : 
 			[
@@ -29022,7 +28444,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#317" : 
+		"struct __sifields::#316" : 
 		{
 			"fields" : 
 			[
@@ -29046,7 +28468,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#320" : 
+		"struct __sifields::#319" : 
 		{
 			"fields" : 
 			[
@@ -29065,7 +28487,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __sifields::#321" : 
+		"struct __sifields::#320" : 
 		{
 			"fields" : 
 			[
@@ -29094,7 +28516,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#322" : 
+		"struct __sifields::#321" : 
 		{
 			"fields" : 
 			[
@@ -29118,7 +28540,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#323" : 
+		"struct __sifields::#322" : 
 		{
 			"fields" : 
 			[
@@ -29152,7 +28574,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#324" : 
+		"struct __sifields::#323" : 
 		{
 			"fields" : 
 			[
@@ -29164,14 +28586,14 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union __sifields::#324::#325"
+					"type" : "union __sifields::#323::#324"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __sifields::#324::#325::#326" : 
+		"struct __sifields::#323::#324::#325" : 
 		{
 			"fields" : 
 			[
@@ -29195,7 +28617,7 @@
 			"kind" : "struct",
 			"size" : 192
 		},
-		"struct __sifields::#324::#325::#327" : 
+		"struct __sifields::#323::#324::#326" : 
 		{
 			"fields" : 
 			[
@@ -29214,7 +28636,7 @@
 			"kind" : "struct",
 			"size" : 96
 		},
-		"struct __sifields::#324::#325::#328" : 
+		"struct __sifields::#323::#324::#327" : 
 		{
 			"fields" : 
 			[
@@ -29238,7 +28660,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#329" : 
+		"struct __sifields::#328" : 
 		{
 			"fields" : 
 			[
@@ -29257,7 +28679,7 @@
 			"kind" : "struct",
 			"size" : 128
 		},
-		"struct __sifields::#330" : 
+		"struct __sifields::#329" : 
 		{
 			"fields" : 
 			[
@@ -29280,6 +28702,2059 @@
 			"inheritance" : [],
 			"kind" : "struct",
 			"size" : 128
+		},
+		"struct __sifields::#332" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#333" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#334" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#335" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#336" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#336::#337"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#336::#337::#338" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#336::#337::#339" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#336::#337::#340" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#341" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#342" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#345" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#346" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#347" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#348" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#349" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#349::#350"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#349::#350::#351" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#349::#350::#352" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#349::#350::#353" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#354" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#355" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#358" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#359" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#360" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#361" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#362" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#362::#363"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#362::#363::#364" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#362::#363::#365" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#362::#363::#366" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#367" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#368" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#371" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#372" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#373" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#374" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#375" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#375::#376"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#375::#376::#377" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#375::#376::#378" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#375::#376::#379" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#380" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#381" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#384" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#385" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#386" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#387" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#388" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#388::#389"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#388::#389::#390" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#388::#389::#391" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#388::#389::#392" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#393" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#394" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#397" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#398" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#399" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#4" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#400" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#401" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#401::#402"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#401::#402::#403" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#401::#402::#404" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#401::#402::#405" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#406" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#407" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#410" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#411" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#412" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#413" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#414" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#414::#415"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#414::#415::#416" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#414::#415::#417" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#414::#415::#418" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#419" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#420" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#423" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 64
+		},
+		"struct __sifields::#424" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_tid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_overrun",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				},
+				{
+					"name" : "_sys_private",
+					"offset" : 128,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#425" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#426" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#427" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#427::#428"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#427::#428::#429" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
+		},
+		"struct __sifields::#427::#428::#430" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#427::#428::#431" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#432" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_band",
+					"offset" : 0,
+					"type" : "int64"
+				},
+				{
+					"name" : "_fd",
+					"offset" : 64,
+					"type" : "int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#433" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_call_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "_syscall",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_arch",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#5" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_sigval",
+					"offset" : 64,
+					"type" : "union sigval"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#6" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_pid",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_uid",
+					"offset" : 32,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_status",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_utime",
+					"offset" : 128,
+					"type" : "int64"
+				},
+				{
+					"name" : "_stime",
+					"offset" : 192,
+					"type" : "int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#7" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_addr",
+					"offset" : 0,
+					"type" : "void*"
+				},
+				{
+					"name" : "",
+					"offset" : 64,
+					"type" : "union __sifields::#7::#8"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 256
+		},
+		"struct __sifields::#7::#8::#10" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_pkey",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_pkey",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 96
+		},
+		"struct __sifields::#7::#8::#11" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_data",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "_type",
+					"offset" : 64,
+					"type" : "unsigned int32"
+				},
+				{
+					"name" : "_flags",
+					"offset" : 96,
+					"type" : "unsigned int32"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 128
+		},
+		"struct __sifields::#7::#8::#9" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_dummy_bnd",
+					"offset" : 0,
+					"type" : "unsigned char8[8]"
+				},
+				{
+					"name" : "_lower",
+					"offset" : 64,
+					"type" : "void*"
+				},
+				{
+					"name" : "_upper",
+					"offset" : 128,
+					"type" : "void*"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 192
 		},
 		"struct __va_list" : 
 		{
@@ -29544,7 +31019,7 @@
 				{
 					"name" : "data",
 					"offset" : 64,
-					"type" : "union android_fdtrack_event::#253"
+					"type" : "union android_fdtrack_event::#185"
 				}
 			],
 			"inheritance" : [],
@@ -29557,7 +31032,7 @@
 			"pointee_type" : "struct android_fdtrack_event",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#239::#240" : 
+		"struct android_fdtrack_event::#181::#182" : 
 		{
 			"fields" : 
 			[
@@ -29571,7 +31046,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#241::#242" : 
+		"struct android_fdtrack_event::#183::#184" : 
 		{
 			"fields" : 
 			[
@@ -29585,7 +31060,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#243::#244" : 
+		"struct android_fdtrack_event::#185::#186" : 
 		{
 			"fields" : 
 			[
@@ -29599,7 +31074,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#245::#246" : 
+		"struct android_fdtrack_event::#187::#188" : 
 		{
 			"fields" : 
 			[
@@ -29613,7 +31088,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#247::#248" : 
+		"struct android_fdtrack_event::#189::#190" : 
 		{
 			"fields" : 
 			[
@@ -29627,7 +31102,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#249::#250" : 
+		"struct android_fdtrack_event::#191::#192" : 
 		{
 			"fields" : 
 			[
@@ -29641,7 +31116,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#251::#252" : 
+		"struct android_fdtrack_event::#193::#194" : 
 		{
 			"fields" : 
 			[
@@ -29655,7 +31130,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#253::#254" : 
+		"struct android_fdtrack_event::#195::#196" : 
 		{
 			"fields" : 
 			[
@@ -29669,7 +31144,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#255::#256" : 
+		"struct android_fdtrack_event::#197::#198" : 
 		{
 			"fields" : 
 			[
@@ -29683,7 +31158,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#257::#258" : 
+		"struct android_fdtrack_event::#199::#200" : 
 		{
 			"fields" : 
 			[
@@ -29697,7 +31172,7 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct android_fdtrack_event::#259::#260" : 
+		"struct android_fdtrack_event::#201::#202" : 
 		{
 			"fields" : 
 			[
@@ -29748,7 +31223,7 @@
 				{
 					"name" : "qhook",
 					"offset" : 192,
-					"type" : "func #212*"
+					"type" : "func #232*"
 				}
 			],
 			"inheritance" : [],
@@ -30186,32 +31661,32 @@
 				{
 					"name" : "gl_errfunc",
 					"offset" : 320,
-					"type" : "func #334*"
+					"type" : "func #169*"
 				},
 				{
 					"name" : "gl_closedir",
 					"offset" : 384,
-					"type" : "func #335*"
+					"type" : "func #170*"
 				},
 				{
 					"name" : "gl_readdir",
 					"offset" : 448,
-					"type" : "func #336*"
+					"type" : "func #171*"
 				},
 				{
 					"name" : "gl_opendir",
 					"offset" : 512,
-					"type" : "func #337*"
+					"type" : "func #172*"
 				},
 				{
 					"name" : "gl_lstat",
 					"offset" : 576,
-					"type" : "func #338*"
+					"type" : "func #173*"
 				},
 				{
 					"name" : "gl_stat",
 					"offset" : 640,
-					"type" : "func #338*"
+					"type" : "func #173*"
 				}
 			],
 			"inheritance" : [],
@@ -30322,9 +31797,9 @@
 			"fields" : 
 			[
 				{
-					"name" : "__hsearch",
+					"name" : "__opaque",
 					"offset" : 0,
-					"type" : "struct __hsearch*"
+					"type" : "void*"
 				}
 			],
 			"inheritance" : [],
@@ -30394,7 +31869,7 @@
 				{
 					"name" : "ifa_ifu",
 					"offset" : 320,
-					"type" : "union ifaddrs::#15"
+					"type" : "union ifaddrs::#230"
 				},
 				{
 					"name" : "ifa_data",
@@ -30444,7 +31919,7 @@
 				{
 					"name" : "in6_u",
 					"offset" : 0,
-					"type" : "union in6_addr::#202"
+					"type" : "union in6_addr::#224"
 				}
 			],
 			"inheritance" : [],
@@ -31070,7 +32545,7 @@
 				{
 					"name" : "callback",
 					"offset" : 64,
-					"type" : "func #339*"
+					"type" : "func #436*"
 				},
 				{
 					"name" : "cb_data",
@@ -31264,7 +32739,7 @@
 				{
 					"name" : "",
 					"offset" : 32,
-					"type" : "union prop_info::#157"
+					"type" : "union prop_info::#112"
 				},
 				{
 					"name" : "name",
@@ -31294,7 +32769,7 @@
 			"pointee_type" : "struct prop_info",
 			"size" : 64
 		},
-		"struct prop_info::#148::#149" : 
+		"struct prop_info::#110::#111" : 
 		{
 			"fields" : 
 			[
@@ -31313,7 +32788,7 @@
 			"kind" : "struct",
 			"size" : 480
 		},
-		"struct prop_info::#151::#152" : 
+		"struct prop_info::#112::#113" : 
 		{
 			"fields" : 
 			[
@@ -31332,7 +32807,7 @@
 			"kind" : "struct",
 			"size" : 480
 		},
-		"struct prop_info::#153::#154" : 
+		"struct prop_info::#114::#115" : 
 		{
 			"fields" : 
 			[
@@ -31351,7 +32826,7 @@
 			"kind" : "struct",
 			"size" : 480
 		},
-		"struct prop_info::#155::#156" : 
+		"struct prop_info::#116::#117" : 
 		{
 			"fields" : 
 			[
@@ -31370,7 +32845,7 @@
 			"kind" : "struct",
 			"size" : 480
 		},
-		"struct prop_info::#157::#158" : 
+		"struct prop_info::#118::#119" : 
 		{
 			"fields" : 
 			[
@@ -31389,7 +32864,7 @@
 			"kind" : "struct",
 			"size" : 480
 		},
-		"struct prop_info::#159::#160" : 
+		"struct prop_info::#120::#121" : 
 		{
 			"fields" : 
 			[
@@ -32047,7 +33522,7 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union sigaction::#162"
+					"type" : "union sigaction::#126"
 				},
 				{
 					"name" : "sa_mask",
@@ -32057,7 +33532,7 @@
 				{
 					"name" : "sa_restorer",
 					"offset" : 192,
-					"type" : "func #178*"
+					"type" : "func #142*"
 				}
 			],
 			"inheritance" : [],
@@ -32094,7 +33569,7 @@
 				{
 					"name" : "",
 					"offset" : 64,
-					"type" : "union sigaction64::#262"
+					"type" : "union sigaction64::#175"
 				},
 				{
 					"name" : "sa_mask",
@@ -32104,7 +33579,7 @@
 				{
 					"name" : "sa_restorer",
 					"offset" : 192,
-					"type" : "func #265*"
+					"type" : "func #178*"
 				}
 			],
 			"inheritance" : [],
@@ -32193,7 +33668,7 @@
 				{
 					"name" : "_sigev_un",
 					"offset" : 128,
-					"type" : "union sigevent::#343"
+					"type" : "union sigevent::#209"
 				}
 			],
 			"inheritance" : [],
@@ -32206,14 +33681,14 @@
 			"pointee_type" : "struct sigevent",
 			"size" : 64
 		},
-		"struct sigevent::#343::#344" : 
+		"struct sigevent::#209::#210" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "_function",
 					"offset" : 0,
-					"type" : "func #345*"
+					"type" : "func #211*"
 				},
 				{
 					"name" : "_attribute",
@@ -32232,7 +33707,7 @@
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "union siginfo::#318"
+					"type" : "union siginfo::#369"
 				}
 			],
 			"inheritance" : [],
@@ -32257,7 +33732,7 @@
 			"pointee_type" : "struct siginfo",
 			"size" : 64
 		},
-		"struct siginfo::#165::#166" : 
+		"struct siginfo::#129::#130" : 
 		{
 			"fields" : 
 			[
@@ -32286,7 +33761,7 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#179::#180" : 
+		"struct siginfo::#1::#2" : 
 		{
 			"fields" : 
 			[
@@ -32315,7 +33790,7 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#266::#267" : 
+		"struct siginfo::#239::#240" : 
 		{
 			"fields" : 
 			[
@@ -32344,7 +33819,7 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#279::#280" : 
+		"struct siginfo::#252::#253" : 
 		{
 			"fields" : 
 			[
@@ -32373,7 +33848,7 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#292::#293" : 
+		"struct siginfo::#265::#266" : 
 		{
 			"fields" : 
 			[
@@ -32402,7 +33877,7 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#305::#306" : 
+		"struct siginfo::#278::#279" : 
 		{
 			"fields" : 
 			[
@@ -32431,7 +33906,297 @@
 			"kind" : "struct",
 			"size" : 384
 		},
-		"struct siginfo::#318::#319" : 
+		"struct siginfo::#291::#292" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#304::#305" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#317::#318" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#330::#331" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#343::#344" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#356::#357" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#369::#370" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#382::#383" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#395::#396" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#408::#409" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "si_signo",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_errno",
+					"offset" : 32,
+					"type" : "int32"
+				},
+				{
+					"name" : "si_code",
+					"offset" : 64,
+					"type" : "int32"
+				},
+				{
+					"name" : "_sifields",
+					"offset" : 128,
+					"type" : "union __sifields"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 384
+		},
+		"struct siginfo::#421::#422" : 
 		{
 			"fields" : 
 			[
@@ -32635,7 +34400,7 @@
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "union sockaddr_storage::#216"
+					"type" : "union sockaddr_storage::#213"
 				}
 			],
 			"inheritance" : [],
@@ -32648,7 +34413,7 @@
 			"pointee_type" : "struct sockaddr_storage",
 			"size" : 64
 		},
-		"struct sockaddr_storage::#216::#217" : 
+		"struct sockaddr_storage::#213::#214" : 
 		{
 			"fields" : 
 			[
@@ -32679,12 +34444,12 @@
 				{
 					"name" : "addr",
 					"offset" : 32,
-					"type" : "union sort_list::#205"
+					"type" : "union sort_list::#148"
 				},
 				{
 					"name" : "mask",
 					"offset" : 160,
-					"type" : "union sort_list::#205"
+					"type" : "union sort_list::#148"
 				}
 			],
 			"inheritance" : [],
@@ -33097,17 +34862,17 @@
 				{
 					"name" : "preinit_array",
 					"offset" : 0,
-					"type" : "func #221**"
+					"type" : "func #166**"
 				},
 				{
 					"name" : "init_array",
 					"offset" : 64,
-					"type" : "func #221**"
+					"type" : "func #166**"
 				},
 				{
 					"name" : "fini_array",
 					"offset" : 128,
-					"type" : "func #219**"
+					"type" : "func #167**"
 				},
 				{
 					"name" : "preinit_array_count",
@@ -33642,7 +35407,7 @@
 			"pointee_type" : "struct winsize",
 			"size" : 64
 		},
-		"union __posix_spawnattr::#16" : 
+		"union __posix_spawnattr::#108" : 
 		{
 			"fields" : 
 			[
@@ -33661,7 +35426,7 @@
 			"kind" : "union",
 			"size" : 64
 		},
-		"union __res_state::#198" : 
+		"union __res_state::#145" : 
 		{
 			"fields" : 
 			[
@@ -33673,14 +35438,14 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#198::#199"
+					"type" : "struct __res_state::#145::#146"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 320
 		},
-		"union __res_state::#214" : 
+		"union __res_state::#158" : 
 		{
 			"fields" : 
 			[
@@ -33692,14 +35457,14 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#214::#215"
+					"type" : "struct __res_state::#158::#159"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 320
 		},
-		"union __res_state::#225" : 
+		"union __res_state::#207" : 
 		{
 			"fields" : 
 			[
@@ -33711,14 +35476,14 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#225::#226"
+					"type" : "struct __res_state::#207::#208"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 320
 		},
-		"union __res_state::#230" : 
+		"union __res_state::#234" : 
 		{
 			"fields" : 
 			[
@@ -33730,7 +35495,7 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#230::#231"
+					"type" : "struct __res_state::#234::#235"
 				}
 			],
 			"inheritance" : [],
@@ -33744,44 +35509,44 @@
 				{
 					"name" : "_kill",
 					"offset" : 0,
-					"type" : "struct __sifields::#307"
+					"type" : "struct __sifields::#423"
 				},
 				{
 					"name" : "_timer",
 					"offset" : 0,
-					"type" : "struct __sifields::#308"
+					"type" : "struct __sifields::#424"
 				},
 				{
 					"name" : "_rt",
 					"offset" : 0,
-					"type" : "struct __sifields::#309"
+					"type" : "struct __sifields::#425"
 				},
 				{
 					"name" : "_sigchld",
 					"offset" : 0,
-					"type" : "struct __sifields::#310"
+					"type" : "struct __sifields::#426"
 				},
 				{
 					"name" : "_sigfault",
 					"offset" : 0,
-					"type" : "struct __sifields::#311"
+					"type" : "struct __sifields::#427"
 				},
 				{
 					"name" : "_sigpoll",
 					"offset" : 0,
-					"type" : "struct __sifields::#316"
+					"type" : "struct __sifields::#432"
 				},
 				{
 					"name" : "_sigsys",
 					"offset" : 0,
-					"type" : "struct __sifields::#317"
+					"type" : "struct __sifields::#433"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 256
 		},
-		"union __sifields::#171::#172" : 
+		"union __sifields::#135::#136" : 
 		{
 			"fields" : 
 			[
@@ -33798,24 +35563,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#171::#172::#173"
+					"type" : "struct __sifields::#135::#136::#137"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#171::#172::#174"
+					"type" : "struct __sifields::#135::#136::#138"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#171::#172::#175"
+					"type" : "struct __sifields::#135::#136::#139"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#185::#186" : 
+		"union __sifields::#245::#246" : 
 		{
 			"fields" : 
 			[
@@ -33832,24 +35597,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#185::#186::#187"
+					"type" : "struct __sifields::#245::#246::#247"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#185::#186::#188"
+					"type" : "struct __sifields::#245::#246::#248"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#185::#186::#189"
+					"type" : "struct __sifields::#245::#246::#249"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#272::#273" : 
+		"union __sifields::#258::#259" : 
 		{
 			"fields" : 
 			[
@@ -33866,24 +35631,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#272::#273::#274"
+					"type" : "struct __sifields::#258::#259::#260"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#272::#273::#275"
+					"type" : "struct __sifields::#258::#259::#261"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#272::#273::#276"
+					"type" : "struct __sifields::#258::#259::#262"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#285::#286" : 
+		"union __sifields::#271::#272" : 
 		{
 			"fields" : 
 			[
@@ -33900,24 +35665,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#285::#286::#287"
+					"type" : "struct __sifields::#271::#272::#273"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#285::#286::#288"
+					"type" : "struct __sifields::#271::#272::#274"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#285::#286::#289"
+					"type" : "struct __sifields::#271::#272::#275"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#298::#299" : 
+		"union __sifields::#284::#285" : 
 		{
 			"fields" : 
 			[
@@ -33934,24 +35699,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#298::#299::#300"
+					"type" : "struct __sifields::#284::#285::#286"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#298::#299::#301"
+					"type" : "struct __sifields::#284::#285::#287"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#298::#299::#302"
+					"type" : "struct __sifields::#284::#285::#288"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#311::#312" : 
+		"union __sifields::#297::#298" : 
 		{
 			"fields" : 
 			[
@@ -33968,24 +35733,24 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#311::#312::#313"
+					"type" : "struct __sifields::#297::#298::#299"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#311::#312::#314"
+					"type" : "struct __sifields::#297::#298::#300"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#311::#312::#315"
+					"type" : "struct __sifields::#297::#298::#301"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union __sifields::#324::#325" : 
+		"union __sifields::#310::#311" : 
 		{
 			"fields" : 
 			[
@@ -34002,178 +35767,518 @@
 				{
 					"name" : "_addr_bnd",
 					"offset" : 0,
-					"type" : "struct __sifields::#324::#325::#326"
+					"type" : "struct __sifields::#310::#311::#312"
 				},
 				{
 					"name" : "_addr_pkey",
 					"offset" : 0,
-					"type" : "struct __sifields::#324::#325::#327"
+					"type" : "struct __sifields::#310::#311::#313"
 				},
 				{
 					"name" : "_perf",
 					"offset" : 0,
-					"type" : "struct __sifields::#324::#325::#328"
+					"type" : "struct __sifields::#310::#311::#314"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 192
 		},
-		"union android_fdtrack_event::#239" : 
+		"union __sifields::#323::#324" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#323::#324::#325"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#323::#324::#326"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#323::#324::#327"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#336::#337" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#336::#337::#338"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#336::#337::#339"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#336::#337::#340"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#349::#350" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#349::#350::#351"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#349::#350::#352"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#349::#350::#353"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#362::#363" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#362::#363::#364"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#362::#363::#365"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#362::#363::#366"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#375::#376" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#375::#376::#377"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#375::#376::#378"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#375::#376::#379"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#388::#389" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#388::#389::#390"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#388::#389::#391"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#388::#389::#392"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#401::#402" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#401::#402::#403"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#401::#402::#404"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#401::#402::#405"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#414::#415" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#414::#415::#416"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#414::#415::#417"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#414::#415::#418"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#427::#428" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#427::#428::#429"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#427::#428::#430"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#427::#428::#431"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union __sifields::#7::#8" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "_trapno",
+					"offset" : 0,
+					"type" : "int32"
+				},
+				{
+					"name" : "_addr_lsb",
+					"offset" : 0,
+					"type" : "int16"
+				},
+				{
+					"name" : "_addr_bnd",
+					"offset" : 0,
+					"type" : "struct __sifields::#7::#8::#9"
+				},
+				{
+					"name" : "_addr_pkey",
+					"offset" : 0,
+					"type" : "struct __sifields::#7::#8::#10"
+				},
+				{
+					"name" : "_perf",
+					"offset" : 0,
+					"type" : "struct __sifields::#7::#8::#11"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 192
+		},
+		"union android_fdtrack_event::#181" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#239::#240"
+					"type" : "struct android_fdtrack_event::#181::#182"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#241" : 
+		"union android_fdtrack_event::#183" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#241::#242"
+					"type" : "struct android_fdtrack_event::#183::#184"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#243" : 
+		"union android_fdtrack_event::#185" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#243::#244"
+					"type" : "struct android_fdtrack_event::#185::#186"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#245" : 
+		"union android_fdtrack_event::#187" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#245::#246"
+					"type" : "struct android_fdtrack_event::#187::#188"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#247" : 
+		"union android_fdtrack_event::#189" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#247::#248"
+					"type" : "struct android_fdtrack_event::#189::#190"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#249" : 
+		"union android_fdtrack_event::#191" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#249::#250"
+					"type" : "struct android_fdtrack_event::#191::#192"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#251" : 
+		"union android_fdtrack_event::#193" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#251::#252"
+					"type" : "struct android_fdtrack_event::#193::#194"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#253" : 
+		"union android_fdtrack_event::#195" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#253::#254"
+					"type" : "struct android_fdtrack_event::#195::#196"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#255" : 
+		"union android_fdtrack_event::#197" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#255::#256"
+					"type" : "struct android_fdtrack_event::#197::#198"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#257" : 
+		"union android_fdtrack_event::#199" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#257::#258"
+					"type" : "struct android_fdtrack_event::#199::#200"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union android_fdtrack_event::#259" : 
+		"union android_fdtrack_event::#201" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#259::#260"
+					"type" : "struct android_fdtrack_event::#201::#202"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union ifaddrs::#15" : 
+		"union ifaddrs::#230" : 
 		{
 			"fields" : 
 			[
@@ -34192,7 +36297,7 @@
 			"kind" : "union",
 			"size" : 64
 		},
-		"union in6_addr::#161" : 
+		"union in6_addr::#147" : 
 		{
 			"fields" : 
 			[
@@ -34216,7 +36321,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union in6_addr::#200" : 
+		"union in6_addr::#149" : 
 		{
 			"fields" : 
 			[
@@ -34240,7 +36345,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union in6_addr::#202" : 
+		"union in6_addr::#151" : 
 		{
 			"fields" : 
 			[
@@ -34264,7 +36369,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union in6_addr::#204" : 
+		"union in6_addr::#224" : 
 		{
 			"fields" : 
 			[
@@ -34288,7 +36393,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union prop_info::#148" : 
+		"union prop_info::#110" : 
 		{
 			"fields" : 
 			[
@@ -34300,14 +36405,14 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#148::#149"
+					"type" : "struct prop_info::#110::#111"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 736
 		},
-		"union prop_info::#151" : 
+		"union prop_info::#112" : 
 		{
 			"fields" : 
 			[
@@ -34319,14 +36424,14 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#151::#152"
+					"type" : "struct prop_info::#112::#113"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 736
 		},
-		"union prop_info::#153" : 
+		"union prop_info::#114" : 
 		{
 			"fields" : 
 			[
@@ -34338,14 +36443,14 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#153::#154"
+					"type" : "struct prop_info::#114::#115"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 736
 		},
-		"union prop_info::#155" : 
+		"union prop_info::#116" : 
 		{
 			"fields" : 
 			[
@@ -34357,14 +36462,14 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#155::#156"
+					"type" : "struct prop_info::#116::#117"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 736
 		},
-		"union prop_info::#157" : 
+		"union prop_info::#118" : 
 		{
 			"fields" : 
 			[
@@ -34376,14 +36481,14 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#157::#158"
+					"type" : "struct prop_info::#118::#119"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 736
 		},
-		"union prop_info::#159" : 
+		"union prop_info::#120" : 
 		{
 			"fields" : 
 			[
@@ -34395,7 +36500,7 @@
 				{
 					"name" : "long_property",
 					"offset" : 0,
-					"type" : "struct prop_info::#159::#160"
+					"type" : "struct prop_info::#120::#121"
 				}
 			],
 			"inheritance" : [],
@@ -34437,45 +36542,45 @@
 			"kind" : "array",
 			"size" : 4096
 		},
-		"union sigaction64::#262" : 
+		"union sigaction64::#175" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "sa_handler",
 					"offset" : 0,
-					"type" : "func #263*"
+					"type" : "func #176*"
 				},
 				{
 					"name" : "sa_sigaction",
 					"offset" : 0,
-					"type" : "func #264*"
+					"type" : "func #177*"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union sigaction::#162" : 
+		"union sigaction::#126" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "sa_handler",
 					"offset" : 0,
-					"type" : "func #163*"
+					"type" : "func #127*"
 				},
 				{
 					"name" : "sa_sigaction",
 					"offset" : 0,
-					"type" : "func #164*"
+					"type" : "func #128*"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 64
 		},
-		"union sigevent::#343" : 
+		"union sigevent::#209" : 
 		{
 			"fields" : 
 			[
@@ -34492,21 +36597,21 @@
 				{
 					"name" : "_sigev_thread",
 					"offset" : 0,
-					"type" : "struct sigevent::#343::#344"
+					"type" : "struct sigevent::#209::#210"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 384
 		},
-		"union siginfo::#165" : 
+		"union siginfo::#1" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#165::#166"
+					"type" : "struct siginfo::#1::#2"
 				},
 				{
 					"name" : "_si_pad",
@@ -34518,14 +36623,14 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#179" : 
+		"union siginfo::#129" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#179::#180"
+					"type" : "struct siginfo::#129::#130"
 				},
 				{
 					"name" : "_si_pad",
@@ -34537,14 +36642,14 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#266" : 
+		"union siginfo::#239" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#266::#267"
+					"type" : "struct siginfo::#239::#240"
 				},
 				{
 					"name" : "_si_pad",
@@ -34556,14 +36661,14 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#279" : 
+		"union siginfo::#252" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#279::#280"
+					"type" : "struct siginfo::#252::#253"
 				},
 				{
 					"name" : "_si_pad",
@@ -34575,14 +36680,14 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#292" : 
+		"union siginfo::#265" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#292::#293"
+					"type" : "struct siginfo::#265::#266"
 				},
 				{
 					"name" : "_si_pad",
@@ -34594,14 +36699,14 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#305" : 
+		"union siginfo::#278" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#305::#306"
+					"type" : "struct siginfo::#278::#279"
 				},
 				{
 					"name" : "_si_pad",
@@ -34613,14 +36718,204 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union siginfo::#318" : 
+		"union siginfo::#291" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct siginfo::#318::#319"
+					"type" : "struct siginfo::#291::#292"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#304" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#304::#305"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#317" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#317::#318"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#330" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#330::#331"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#343" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#343::#344"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#356" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#356::#357"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#369" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#369::#370"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#382" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#382::#383"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#395" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#395::#396"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#408" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#408::#409"
+				},
+				{
+					"name" : "_si_pad",
+					"offset" : 0,
+					"type" : "int32[32]"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "union",
+			"size" : 1024
+		},
+		"union siginfo::#421" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "",
+					"offset" : 0,
+					"type" : "struct siginfo::#421::#422"
 				},
 				{
 					"name" : "_si_pad",
@@ -34657,14 +36952,14 @@
 			"kind" : "const",
 			"size" : 64
 		},
-		"union sockaddr_storage::#216" : 
+		"union sockaddr_storage::#213" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "struct sockaddr_storage::#216::#217"
+					"type" : "struct sockaddr_storage::#213::#214"
 				},
 				{
 					"name" : "__align",
@@ -34676,7 +36971,7 @@
 			"kind" : "union",
 			"size" : 1024
 		},
-		"union sort_list::#201" : 
+		"union sort_list::#148" : 
 		{
 			"fields" : 
 			[
@@ -34695,7 +36990,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union sort_list::#203" : 
+		"union sort_list::#150" : 
 		{
 			"fields" : 
 			[
@@ -34714,7 +37009,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union sort_list::#205" : 
+		"union sort_list::#152" : 
 		{
 			"fields" : 
 			[
@@ -35151,12 +37446,6 @@
 			"pointee_type" : "void const",
 			"size" : 64
 		},
-		"void const* restrict" : 
-		{
-			"base_type" : "void const*",
-			"kind" : "restrict",
-			"size" : 64
-		},
 		"void*" : 
 		{
 			"kind" : "pointer",
@@ -35173,12 +37462,6 @@
 		{
 			"kind" : "pointer",
 			"pointee_type" : "void* const",
-			"size" : 64
-		},
-		"void* restrict" : 
-		{
-			"base_type" : "void*",
-			"kind" : "restrict",
 			"size" : 64
 		},
 		"void**" : 

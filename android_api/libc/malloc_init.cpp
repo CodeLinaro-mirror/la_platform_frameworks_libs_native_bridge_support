@@ -24,12 +24,15 @@
 #if !defined(LIBC_STATIC)
 extern "C" void* native_bridge_calloc(size_t, size_t);
 extern "C" void native_bridge_free(void*);
+extern "C" void native_bridge_free_sized(void*, size_t);
+extern "C" void native_bridge_free_aligned_sized(void*, size_t, size_t);
 extern "C" struct mallinfo native_bridge_mallinfo();
 extern "C" void* native_bridge_malloc(size_t);
 extern "C" size_t native_bridge_malloc_usable_size(const void*);
 extern "C" void* native_bridge_memalign(size_t, size_t);
 extern "C" int native_bridge_posix_memalign(void**, size_t, size_t);
 extern "C" void* native_bridge_realloc(void*, size_t);
+extern "C" void* native_bridge_reallocarray(void*, size_t, size_t);
 extern "C" int native_bridge_malloc_iterate(uintptr_t, size_t, void (*)(uintptr_t, size_t, void*), void*);
 extern "C" void native_bridge_malloc_disable();
 extern "C" void native_bridge_malloc_enable();
@@ -58,26 +61,29 @@ static int native_bridge_malloc_info(int options, FILE* fp) {
 
 static void malloc_init_impl(libc_globals* globals) {
   static const MallocDispatch malloc_default_dispatch __attribute__((unused)) = {
-    native_bridge_calloc,
-    native_bridge_free,
-    native_bridge_mallinfo,
-    native_bridge_malloc,
-    native_bridge_malloc_usable_size,
-    native_bridge_memalign,
-    native_bridge_posix_memalign,
+      native_bridge_calloc,
+      native_bridge_free,
+      native_bridge_free_sized,
+      native_bridge_free_aligned_sized,
+      native_bridge_mallinfo,
+      native_bridge_malloc,
+      native_bridge_malloc_usable_size,
+      native_bridge_memalign,
+      native_bridge_posix_memalign,
 #if defined(HAVE_DEPRECATED_MALLOC_FUNCS)
-    native_bridge_pvalloc,
+      native_bridge_pvalloc,
 #endif
-    native_bridge_realloc,
+      native_bridge_realloc,
+      native_bridge_reallocarray,
 #if defined(HAVE_DEPRECATED_MALLOC_FUNCS)
-    native_bridge_valloc,
+      native_bridge_valloc,
 #endif
-    native_bridge_malloc_iterate,
-    native_bridge_malloc_disable,
-    native_bridge_malloc_enable,
-    native_bridge_mallopt,
-    native_bridge_aligned_alloc,
-    native_bridge_malloc_info,
+      native_bridge_malloc_iterate,
+      native_bridge_malloc_disable,
+      native_bridge_malloc_enable,
+      native_bridge_mallopt,
+      native_bridge_aligned_alloc,
+      native_bridge_malloc_info,
   };
 
   globals->malloc_dispatch_table = malloc_default_dispatch;

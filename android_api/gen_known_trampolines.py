@@ -170,6 +170,8 @@ def _generate_trampolines(output_file, guest_api):
   trampolines = set()
   items = []
   for symbol, descr in guest_api['symbols'].items():
+    # Allowing JNI_OnLoad in NDK libs is unreliable (see b/503127259 and b/505058020).
+    assert (symbol != 'JNI_OnLoad')
     if (descr['call_method'] == 'default'):
       if (descr['is_compatible']):
         try:
