@@ -479,7 +479,13 @@ func printEnums(w io.Writer, sorted_type_names []string, types map[string]cpp_ty
 		for i := uint(0); i < typе.NumField(cpp_types.FirstArch); i++ {
 			field := typе.Field(i, cpp_types.FirstArch).(cpp_types.EnumFieldInfo)
 			if field.Alias() == "" {
-				_, err = fmt.Fprintf(w, "  BERBERIS_%s = %d,\n", field.Name(), field.Value())
+				var valStr string
+				if typе.Elem(cpp_types.FirstArch).Bits(cpp_types.FirstArch) == 64 {
+					valStr = fmt.Sprintf("static_cast<std::int64_t>(0x%xULL)", uint64(field.Value()))
+				} else {
+					valStr = fmt.Sprintf("%d", field.Value())
+				}
+				_, err = fmt.Fprintf(w, "  BERBERIS_%s = %s,\n", field.Name(), valStr)
 				if err != nil {
 					return err
 				}
@@ -790,7 +796,7 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 	//
 	// We always have to handle all of them symmetrically because Layers require conversions
 	// in both directions.
-	for _, command := range commands {
+	for name, command := range commands {
 		for i := uint(0); i < command.NumField(cpp_types.FirstArch); i++ {
 			param_type := command.Field(i, cpp_types.FirstArch).Type()
 			if isPtrToAlias(param_type) {
@@ -805,7 +811,8 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 				if param_length == nil {
 					conversion[base_name].need_const_convertor = true
 				} else if isPtr(param_length.Type()) {
-					return nil, errors.New("Unsupported combination of types for command")
+					param_name := command.Field(i, cpp_types.FirstArch).Name()
+					return nil, fmt.Errorf("Unsupported combination of types for command %s, param %s, length is ptr", name, param_name)
 				} else {
 					if base_name == "VkDescriptorBufferBindingInfoEXT" {
 						// TODO(b/322902400): Make VkDescriptorBufferBindingInfoEXT work with berberis.
@@ -821,10 +828,8 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 					} else {
 						conversion[base_name].need_base_convertor = true
 					}
-				} else if isPtr(param_length.Type()) {
-					conversion[base_name].need_array_convertor = true
 				} else {
-					return nil, errors.New("Unsupported combination of types for command")
+					conversion[base_name].need_array_convertor = true
 				}
 			}
 		}
@@ -898,10 +903,10 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 							}
 						} else if conversion[name].need_base_convertor ||
 							conversion[name].need_array_convertor {
-							return nil, errors.New("Unsupported combination of types for struct")
+							return nil, fmt.Errorf("Unsupported combination of types for struct %s (member %s, pointer-to-const-struct, length == nil, need_base: %t, need_array: %t)", name, base_name, conversion[name].need_base_convertor, conversion[name].need_array_convertor)
 						}
 					} else if isPtr(field_length.Type()) {
-						return nil, errors.New("Unsupported combination of types for struct")
+						return nil, fmt.Errorf("Unsupported combination of types for struct %s (member %s, pointer-to-const-struct, length is ptr)", name, base_name)
 					} else {
 						if (conversion[name].need_const_convertor || conversion[name].need_const_array_convertor) &&
 							!conversion[base_name].need_const_array_convertor {
@@ -909,7 +914,7 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 							attributes_changed = true
 						} else if conversion[name].need_base_convertor ||
 							conversion[name].need_array_convertor {
-							return nil, errors.New("Unsupported combination of types for struct")
+							return nil, fmt.Errorf("Unsupported combination of types for struct %s (member %s, pointer-to-const-struct, length != nil, need_base: %t, need_array: %t)", name, base_name, conversion[name].need_base_convertor, conversion[name].need_array_convertor)
 						}
 					}
 				} else if isPtrToStruct(field_type) {
@@ -948,7 +953,7 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 							}
 						} else if conversion[name].need_const_convertor ||
 							conversion[name].need_const_array_convertor {
-							return nil, errors.New("Unsupported combination of types for struct")
+							return nil, fmt.Errorf("Unsupported combination of types for struct %s (member %s, pointer-to-struct, length == nil, need_const: %t, need_const_array: %t)", name, base_name, conversion[name].need_const_convertor, conversion[name].need_const_array_convertor)
 						}
 					} else {
 						// We don't even try to handle nested out structures (except one case above).
@@ -956,7 +961,7 @@ func getRequiredConversions(commands map[string]cpp_types.Type, types map[string
 							conversion[name].need_base_convertor ||
 							conversion[name].need_const_array_convertor ||
 							conversion[name].need_array_convertor {
-							return nil, errors.New("Unsupported combination of types for struct")
+							return nil, fmt.Errorf("Unsupported combination of types for struct %s (member %s, pointer-to-struct, length != nil, nested out struct)", name, base_name)
 						}
 					}
 				}
@@ -3544,14 +3549,24 @@ func printCustomTrampolies(w io.Writer, sorted_command_names []string, commands 
 							param_type.DeclareVar(param_name+"_host", cpp_types.FirstArch),
 							param_name))
 				} else {
+					length_arg := param_length.Name() + "_host"
+					if isPtrToConstStruct(param_type) {
+						if isPtr(param_length.Type()) {
+							length_arg = "*" + length_arg
+						}
+					} else {
+						if !isPtr(param_length.Type()) {
+							length_arg = "&" + length_arg
+						}
+					}
 					variable_declarations = append(
 						variable_declarations,
 						fmt.Sprintf("GuestType<%s>::HostArrayHolder %s_holder", param_type.Name(cpp_types.FirstArch), param_name),
 						fmt.Sprintf(
-							"%[1]s = ToHostType(%[2]s_guest, %[2]s_holder, %[3]s_host, out_of_memory)",
+							"%[1]s = ToHostType(%[2]s_guest, %[2]s_holder, %[3]s, out_of_memory)",
 							param_type.DeclareVar(param_name+"_host", cpp_types.FirstArch),
 							param_name,
-							param_length.Name()))
+							length_arg))
 				}
 			}
 		}
@@ -3615,14 +3630,24 @@ func printCustomGuestRunners(w io.Writer, sorted_command_names []string, command
 							param_type.Name(cpp_types.FirstArch),
 							param_name))
 				} else {
+					length_arg := param_length.Name() + "_host"
+					if isPtrToConstStruct(param_type) {
+						if isPtr(param_length.Type()) {
+							length_arg = "*" + length_arg
+						}
+					} else {
+						if !isPtr(param_length.Type()) {
+							length_arg = "&" + length_arg
+						}
+					}
 					variable_declarations = append(
 						variable_declarations,
 						fmt.Sprintf("GuestType<%s>::GuestArrayHolder %s_holder", param_type.Name(cpp_types.FirstArch), param_name),
 						fmt.Sprintf(
-							"%[2]s_guest = GuestType<%[1]s>(%[2]s_host, %[2]s_holder, %[3]s_host, out_of_memory)",
+							"%[2]s_guest = GuestType<%[1]s>(%[2]s_host, %[2]s_holder, %[3]s, out_of_memory)",
 							param_type.Name(cpp_types.FirstArch),
 							param_name,
-							param_length.Name()))
+							length_arg))
 				}
 			}
 		}
