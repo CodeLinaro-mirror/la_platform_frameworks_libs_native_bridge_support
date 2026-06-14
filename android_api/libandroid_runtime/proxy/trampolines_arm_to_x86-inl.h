@@ -1621,7 +1621,6 @@ const KnownTrampoline kKnownTrampolines[] = {
 {"com_android_graphics_libgui_flags_bq_extendedallocate", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_bq_gl_fence_cleanup", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_bq_producer_backpressure_control", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
-{"com_android_graphics_libgui_flags_composition_shaders", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_consumer_present_modes", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_debug_gpu_present_times", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"com_android_graphics_libgui_flags_default_scaling_mode_freeze", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
