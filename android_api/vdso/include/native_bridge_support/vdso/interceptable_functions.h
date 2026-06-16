@@ -47,17 +47,18 @@
 
 #if defined(__arm__)
 
-#define INTERCEPTABLE_STUB_ASM_FUNCTION(name)                                                      \
-  extern "C" void                                                                                  \
-      __attribute__((target("arm"), aligned(64), naked, __visibility__("hidden"))) name##_stub() { \
-    __asm__ __volatile__(                                                                          \
-        "ldr r3, =0\n"                                                                             \
-        "bx r3");                                                                                  \
-  }                                                                                                \
-                                                                                                   \
-  extern "C" __attribute__((target("arm"), aligned(64), naked)) void name() {                      \
-    __asm__ __volatile__("b " #name "_stub");                                                      \
-  }
+#define INTERCEPTABLE_STUB_ASM_FUNCTION(name)                                                  \
+  extern "C" void __attribute__((target("arm"), aligned(64), naked, __visibility__("hidden"))) \
+  name##_stub() {                                                                              \
+    __asm__ __volatile__(                                                                      \
+        "ldr r3, =0\n"                                                                         \
+        "bx r3");                                                                              \
+  }                                                                                            \
+                                                                                               \
+  extern "C" __attribute__((target("arm"), aligned(64), naked)) void name() {                  \
+    __asm__ __volatile__("b " #name "_stub");                                                  \
+  }                                                                                            \
+  extern "C" void name##_local() __attribute__((alias(#name), __visibility__("hidden")));
 
 #elif defined(__aarch64__)
 
@@ -71,7 +72,8 @@
                                                                                                 \
   extern "C" __attribute__((aligned(64), naked)) void name() {                                  \
     __asm__ __volatile__("b " #name "_stub");                                                   \
-  }
+  }                                                                                             \
+  extern "C" void name##_local() __attribute__((alias(#name), __visibility__("hidden")));
 
 #elif defined(__riscv)
 
@@ -82,7 +84,8 @@
                                                                                                 \
   extern "C" __attribute__((aligned(64), naked)) void name() {                                  \
     __asm__ __volatile__("j " #name "_stub");                                                   \
-  }
+  }                                                                                             \
+  extern "C" void name##_local() __attribute__((alias(#name), __visibility__("hidden")));
 
 #else
 
@@ -97,8 +100,11 @@
 
 #define DEFINE_INTERCEPTABLE_STUB_FUNCTION(name) INTERCEPTABLE_STUB_ASM_FUNCTION(name)
 
-#define INIT_INTERCEPTABLE_STUB_FUNCTION(library_name, name)                          \
-  native_bridge_intercept_symbol(reinterpret_cast<void*>(name), library_name, #name); \
+// The exported `name` symbol may be interposed, and refer to something that is
+// not inside the library. We use the `name##_local` symbol to access the
+// original symbol inside the library.
+#define INIT_INTERCEPTABLE_STUB_FUNCTION(library_name, name)                                  \
+  native_bridge_intercept_symbol(reinterpret_cast<void*>(name##_local), library_name, #name); \
   native_bridge_intercept_symbol(reinterpret_cast<void*>(name##_stub), library_name, #name)
 
 #endif  // NATIVE_BRIDGE_SUPPORT_VDSO_INTERCEPTABLE_FUNCTIONS_H_
