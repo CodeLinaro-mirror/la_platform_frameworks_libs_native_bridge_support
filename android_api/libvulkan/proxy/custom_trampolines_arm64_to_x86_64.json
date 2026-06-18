@@ -43,9 +43,6 @@
     "vkBindImageMemory2KHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkBindTensorMemoryARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkBindVideoSessionMemoryKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -169,9 +166,6 @@
     "vkCmdCopyMicromapToMemoryEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkCmdCopyTensorARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkCmdCuLaunchKernelNVX": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -214,9 +208,6 @@
     "vkCmdEndVideoCodingKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkCmdExecuteGeneratedCommandsNV": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkCmdInsertDebugUtilsLabelEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -236,9 +227,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkCmdPipelineBarrier2KHR": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkCmdPreprocessGeneratedCommandsNV": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkCmdPushConstants2": {
@@ -373,9 +361,6 @@
     "vkCreateBuffer": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkCreateBufferCollectionFUCHSIA": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkCreateBufferView": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -457,13 +442,7 @@
     "vkCreateImage": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkCreateImagePipeSurfaceFUCHSIA": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkCreateImageView": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkCreateIndirectCommandsLayoutNV": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkCreateInstance": {
@@ -547,12 +526,6 @@
     "vkCreateSwapchainKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkCreateTensorARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkCreateTensorViewARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkCreateValidationCacheEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -590,9 +563,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkDestroyBuffer": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkDestroyBufferCollectionFUCHSIA": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkDestroyBufferView": {
@@ -655,9 +625,6 @@
     "vkDestroyImageView": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkDestroyIndirectCommandsLayoutNV": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkDestroyInstance": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -718,12 +685,6 @@
     "vkDestroySwapchainKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkDestroyTensorARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkDestroyTensorViewARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkDestroyValidationCacheEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -763,13 +724,7 @@
     "vkGetAccelerationStructureMemoryRequirementsNV": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkGetAndroidHardwareBufferPropertiesANDROID": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetBufferCollectionPropertiesFUCHSIA": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetBufferDeviceAddress": {
@@ -793,9 +748,6 @@
     "vkGetBufferOpaqueCaptureAddressKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkGetBufferOpaqueCaptureDescriptorDataEXT": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkGetCalibratedTimestampsEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -803,9 +755,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetCommandPoolMemoryConsumption": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetDescriptorEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetDescriptorSetLayoutHostMappingInfoVALVE": {
@@ -868,9 +817,6 @@
     "vkGetDeviceQueue2": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkGetDeviceTensorMemoryRequirementsARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkGetDisplayModeProperties2KHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -907,9 +853,6 @@
     "vkGetFramebufferTilePropertiesQCOM": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkGetGeneratedCommandsMemoryRequirementsNV": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkGetImageDrmFormatModifierPropertiesEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -917,9 +860,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetImageMemoryRequirements2KHR": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetImageOpaqueCaptureDescriptorDataEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetImageSparseMemoryRequirements2": {
@@ -944,9 +884,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetImageViewHandleNVX": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetImageViewOpaqueCaptureDescriptorDataEXT": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetInstanceProcAddr": {
@@ -1028,9 +965,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetPhysicalDeviceExternalSemaphorePropertiesKHR": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetPhysicalDeviceExternalTensorPropertiesARM": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetPhysicalDeviceFeatures2": {
@@ -1156,9 +1090,6 @@
     "vkGetRenderingAreaGranularityKHR": {
       "call_method": "custom_trampoline_with_thunk"
     },
-    "vkGetSamplerOpaqueCaptureDescriptorDataEXT": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
     "vkGetScreenBufferPropertiesQNX": {
       "call_method": "custom_trampoline_with_thunk"
     },
@@ -1184,15 +1115,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetSwapchainGrallocUsage4ANDROID": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetTensorMemoryRequirementsARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetTensorOpaqueCaptureDescriptorDataARM": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkGetTensorViewOpaqueCaptureDescriptorDataARM": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkGetVideoSessionMemoryRequirementsKHR": {
@@ -1274,12 +1196,6 @@
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkReleaseSwapchainImagesKHR": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkSetBufferCollectionBufferConstraintsFUCHSIA": {
-      "call_method": "custom_trampoline_with_thunk"
-    },
-    "vkSetBufferCollectionImageConstraintsFUCHSIA": {
       "call_method": "custom_trampoline_with_thunk"
     },
     "vkSetDebugUtilsObjectNameEXT": {
