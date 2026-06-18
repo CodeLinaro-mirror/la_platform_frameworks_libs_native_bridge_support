@@ -62,6 +62,7 @@ NATIVE_BRIDGE_PRODUCT_PACKAGES := \
 #       frameworks/libs/binary_translation/Android.bp.
 NATIVE_BRIDGE_ORIG_GUEST_LIBS := \
     libandroidicu.bootstrap \
+    libandroid_native_denylist \
     libcompiler_rt \
     libcrypto \
     libcutils \
