@@ -130,14 +130,18 @@ def _get_function_type_str_from_signature(signature):
 def _get_default_trampoline(symbol, guest_api):
   symbol_call_method = guest_api['symbols'][symbol]['call_method']
   symbol_has_signature = 'signature' in guest_api['symbols'][symbol]
-  symbol_has_type = 'type' in guest_api['symbols'][symbol]
+  symbol_has_function_type = False
+  if 'type' in guest_api['symbols'][symbol]:
+    type_name = guest_api['symbols'][symbol]['type']
+    if guest_api['types'].get(type_name, {}).get('kind') == 'function':
+      symbol_has_function_type = True
 
   trampoline = 'GetTrampolineFunc<'
   if symbol_call_method == "custom_thunk" and symbol_has_signature:
     custom_signature = guest_api['symbols'][symbol].get('signature', None)
     assert custom_signature
     params_str = _get_function_type_str_from_signature(custom_signature)
-  elif symbol_has_type:
+  elif symbol_has_function_type:
     if symbol_has_signature and symbol_call_method == 'default':
       raise Exception(('Default symbol has both a defined type and a signature: %s') % symbol)
     type_name = guest_api['symbols'][symbol]['type']
@@ -219,6 +223,8 @@ def _generate_variables(output_file, guest_api):
         if 'type' in descr:
           type_name = descr['type']
           type = guest_api['types'][type_name]
+          assert type['kind'] not in ('function', 'label'), (
+              "Symbol '%s' is a %s but is treated as a variable." % (symbol, type['kind']))
           bit_size = int(type['size'])
           assert bit_size % 8 == 0
           size = bit_size / 8

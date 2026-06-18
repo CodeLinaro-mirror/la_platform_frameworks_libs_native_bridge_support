@@ -216,12 +216,9 @@
     "memset": {
       "call_method": "default",
       "comment": [
-        "performance optimization",
-        "memset is an ifunc, so there is no entry for this symbol in api json.",
-        "Therefore, we need to use a manual signature."
+        "performance optimization"
       ],
-      "is_compatible": true,
-      "signature": "ppiz"
+      "is_compatible": true
     },
     "memchr": {
       "call_method": "default",
@@ -231,17 +228,15 @@
     "memcpy": {
       "call_method": "default",
       "comment": [
-        "performance optimization",
-        "memcpy is an ifunc, so there is no entry for this symbol in api json.",
-        "Therefore, we need to use a manual signature."
+        "performance optimization"
       ],
-      "is_compatible": true,
-      "signature": "pppz"
+      "is_compatible": true
     },
     "memcmp": {
       "call_method": "default",
       "comment": "performance optimization",
-      "is_compatible": true
+      "is_compatible": true,
+      "signature": "ippz"
     },
     "native_bridge___cxa_thread_atexit_impl": {
       "call_method": "custom_trampoline",
