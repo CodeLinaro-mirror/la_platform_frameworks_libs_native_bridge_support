@@ -167,7 +167,7 @@
 		},
 		"__free_hook" : 
 		{
-			"type" : "func #398* volatile"
+			"type" : "func #399* volatile"
 		},
 		"__fseterr" : 
 		{
@@ -331,7 +331,7 @@
 		},
 		"__malloc_hook" : 
 		{
-			"type" : "func #408* volatile"
+			"type" : "func #409* volatile"
 		},
 		"__memalign_hook" : 
 		{
@@ -959,7 +959,7 @@
 		},
 		"_exit" : 
 		{
-			"type" : "func _exit"
+			"type" : "label _exit"
 		},
 		"_flushlbf" : 
 		{
@@ -1027,11 +1027,11 @@
 		},
 		"acct" : 
 		{
-			"type" : "func acct"
+			"type" : "label acct"
 		},
 		"adjtimex" : 
 		{
-			"type" : "func adjtimex"
+			"type" : "label adjtimex"
 		},
 		"alarm" : 
 		{
@@ -1263,7 +1263,7 @@
 		},
 		"bind" : 
 		{
-			"type" : "func bind"
+			"type" : "label bind"
 		},
 		"bindresvport" : 
 		{
@@ -1299,7 +1299,7 @@
 		},
 		"cacheflush" : 
 		{
-			"type" : "func cacheflush"
+			"type" : "label cacheflush"
 		},
 		"calloc" : 
 		{
@@ -1307,11 +1307,11 @@
 		},
 		"capget" : 
 		{
-			"type" : "func capget"
+			"type" : "label capget"
 		},
 		"capset" : 
 		{
-			"type" : "func capset"
+			"type" : "label capset"
 		},
 		"catclose" : 
 		{
@@ -1351,7 +1351,7 @@
 		},
 		"chdir" : 
 		{
-			"type" : "func chdir"
+			"type" : "label chdir"
 		},
 		"chmod" : 
 		{
@@ -1363,7 +1363,7 @@
 		},
 		"chroot" : 
 		{
-			"type" : "func chroot"
+			"type" : "label chroot"
 		},
 		"clearenv" : 
 		{
@@ -1383,7 +1383,7 @@
 		},
 		"clock_adjtime" : 
 		{
-			"type" : "func clock_adjtime"
+			"type" : "label clock_adjtime"
 		},
 		"clock_getcpuclockid" : 
 		{
@@ -1403,11 +1403,15 @@
 		},
 		"clock_settime" : 
 		{
-			"type" : "func clock_settime"
+			"type" : "label clock_settime"
 		},
 		"clone" : 
 		{
 			"type" : "func clone"
+		},
+		"clone3" : 
+		{
+			"type" : "func clone3"
 		},
 		"close" : 
 		{
@@ -1415,7 +1419,7 @@
 		},
 		"close_range" : 
 		{
-			"type" : "func close_range"
+			"type" : "label close_range"
 		},
 		"closedir" : 
 		{
@@ -1455,7 +1459,7 @@
 		},
 		"copy_file_range" : 
 		{
-			"type" : "func copy_file_range"
+			"type" : "label copy_file_range"
 		},
 		"creat" : 
 		{
@@ -1491,7 +1495,7 @@
 		},
 		"delete_module" : 
 		{
-			"type" : "func delete_module"
+			"type" : "label delete_module"
 		},
 		"difftime" : 
 		{
@@ -1603,7 +1607,7 @@
 		},
 		"epoll_ctl" : 
 		{
-			"type" : "func epoll_ctl"
+			"type" : "label epoll_ctl"
 		},
 		"epoll_pwait" : 
 		{
@@ -1651,7 +1655,7 @@
 		},
 		"error_print_progname" : 
 		{
-			"type" : "func #403*"
+			"type" : "func #404*"
 		},
 		"errx" : 
 		{
@@ -1727,11 +1731,11 @@
 		},
 		"fallocate64" : 
 		{
-			"type" : "func fallocate64"
+			"type" : "label fallocate64"
 		},
 		"fchdir" : 
 		{
-			"type" : "func fchdir"
+			"type" : "label fchdir"
 		},
 		"fchmod" : 
 		{
@@ -1743,11 +1747,11 @@
 		},
 		"fchown" : 
 		{
-			"type" : "func fchown"
+			"type" : "label fchown"
 		},
 		"fchownat" : 
 		{
-			"type" : "func fchownat"
+			"type" : "label fchownat"
 		},
 		"fclose" : 
 		{
@@ -1759,7 +1763,7 @@
 		},
 		"fdatasync" : 
 		{
-			"type" : "func fdatasync"
+			"type" : "label fdatasync"
 		},
 		"fdopen" : 
 		{
@@ -1867,7 +1871,7 @@
 		},
 		"flock" : 
 		{
-			"type" : "func flock"
+			"type" : "label flock"
 		},
 		"flockfile" : 
 		{
@@ -1967,7 +1971,7 @@
 		},
 		"fremovexattr" : 
 		{
-			"type" : "func fremovexattr"
+			"type" : "label fremovexattr"
 		},
 		"freopen" : 
 		{
@@ -1999,7 +2003,7 @@
 		},
 		"fstat64" : 
 		{
-			"type" : "func fstat64"
+			"type" : "label fstat64"
 		},
 		"fstatat" : 
 		{
@@ -2007,7 +2011,7 @@
 		},
 		"fstatat64" : 
 		{
-			"type" : "func fstatat64"
+			"type" : "label fstatat64"
 		},
 		"fstatfs" : 
 		{
@@ -2019,7 +2023,7 @@
 		},
 		"fsync" : 
 		{
-			"type" : "func fsync"
+			"type" : "label fsync"
 		},
 		"ftello" : 
 		{
@@ -2191,7 +2195,7 @@
 		},
 		"getegid" : 
 		{
-			"type" : "func getegid"
+			"type" : "label getegid"
 		},
 		"getentropy" : 
 		{
@@ -2203,11 +2207,11 @@
 		},
 		"geteuid" : 
 		{
-			"type" : "func geteuid"
+			"type" : "label geteuid"
 		},
 		"getgid" : 
 		{
-			"type" : "func getgid"
+			"type" : "label getgid"
 		},
 		"getgrent" : 
 		{
@@ -2235,7 +2239,7 @@
 		},
 		"getgroups" : 
 		{
-			"type" : "func getgroups"
+			"type" : "label getgroups"
 		},
 		"gethostbyaddr" : 
 		{
@@ -2275,7 +2279,7 @@
 		},
 		"getitimer" : 
 		{
-			"type" : "func getitimer"
+			"type" : "label getitimer"
 		},
 		"getline" : 
 		{
@@ -2335,7 +2339,7 @@
 		},
 		"getpeername" : 
 		{
-			"type" : "func getpeername"
+			"type" : "label getpeername"
 		},
 		"getpgid" : 
 		{
@@ -2351,7 +2355,7 @@
 		},
 		"getppid" : 
 		{
-			"type" : "func getppid"
+			"type" : "label getppid"
 		},
 		"getpriority" : 
 		{
@@ -2399,19 +2403,19 @@
 		},
 		"getrandom" : 
 		{
-			"type" : "func getrandom"
+			"type" : "label getrandom"
 		},
 		"getresgid" : 
 		{
-			"type" : "func getresgid"
+			"type" : "label getresgid"
 		},
 		"getresuid" : 
 		{
-			"type" : "func getresuid"
+			"type" : "label getresuid"
 		},
 		"getrlimit" : 
 		{
-			"type" : "func getrlimit"
+			"type" : "label getrlimit"
 		},
 		"getrlimit64" : 
 		{
@@ -2419,7 +2423,7 @@
 		},
 		"getrusage" : 
 		{
-			"type" : "func getrusage"
+			"type" : "label getrusage"
 		},
 		"gets" : 
 		{
@@ -2439,15 +2443,15 @@
 		},
 		"getsid" : 
 		{
-			"type" : "func getsid"
+			"type" : "label getsid"
 		},
 		"getsockname" : 
 		{
-			"type" : "func getsockname"
+			"type" : "label getsockname"
 		},
 		"getsockopt" : 
 		{
-			"type" : "func getsockopt"
+			"type" : "label getsockopt"
 		},
 		"getsubopt" : 
 		{
@@ -2463,7 +2467,7 @@
 		},
 		"getuid" : 
 		{
-			"type" : "func getuid"
+			"type" : "label getuid"
 		},
 		"getutent" : 
 		{
@@ -2479,7 +2483,7 @@
 		},
 		"getxattr" : 
 		{
-			"type" : "func getxattr"
+			"type" : "label getxattr"
 		},
 		"glob" : 
 		{
@@ -2647,7 +2651,7 @@
 		},
 		"init_module" : 
 		{
-			"type" : "func init_module"
+			"type" : "label init_module"
 		},
 		"initgroups" : 
 		{
@@ -2659,7 +2663,7 @@
 		},
 		"inotify_add_watch" : 
 		{
-			"type" : "func inotify_add_watch"
+			"type" : "label inotify_add_watch"
 		},
 		"inotify_init" : 
 		{
@@ -2671,7 +2675,7 @@
 		},
 		"inotify_rm_watch" : 
 		{
-			"type" : "func inotify_rm_watch"
+			"type" : "label inotify_rm_watch"
 		},
 		"insque" : 
 		{
@@ -2855,7 +2859,7 @@
 		},
 		"klogctl" : 
 		{
-			"type" : "func klogctl"
+			"type" : "label klogctl"
 		},
 		"labs" : 
 		{
@@ -2887,7 +2891,7 @@
 		},
 		"lgetxattr" : 
 		{
-			"type" : "func lgetxattr"
+			"type" : "label lgetxattr"
 		},
 		"link" : 
 		{
@@ -2895,15 +2899,15 @@
 		},
 		"linkat" : 
 		{
-			"type" : "func linkat"
+			"type" : "label linkat"
 		},
 		"listen" : 
 		{
-			"type" : "func listen"
+			"type" : "label listen"
 		},
 		"listxattr" : 
 		{
-			"type" : "func listxattr"
+			"type" : "label listxattr"
 		},
 		"llabs" : 
 		{
@@ -2915,7 +2919,7 @@
 		},
 		"llistxattr" : 
 		{
-			"type" : "func llistxattr"
+			"type" : "label llistxattr"
 		},
 		"localeconv" : 
 		{
@@ -2959,7 +2963,7 @@
 		},
 		"lremovexattr" : 
 		{
-			"type" : "func lremovexattr"
+			"type" : "label lremovexattr"
 		},
 		"lsearch" : 
 		{
@@ -2967,7 +2971,7 @@
 		},
 		"lseek" : 
 		{
-			"type" : "func lseek"
+			"type" : "label lseek"
 		},
 		"lseek64" : 
 		{
@@ -2975,7 +2979,7 @@
 		},
 		"lsetxattr" : 
 		{
-			"type" : "func lsetxattr"
+			"type" : "label lsetxattr"
 		},
 		"lstat" : 
 		{
@@ -2987,7 +2991,7 @@
 		},
 		"madvise" : 
 		{
-			"type" : "func madvise"
+			"type" : "label madvise"
 		},
 		"mallinfo" : 
 		{
@@ -3079,15 +3083,23 @@
 		},
 		"memcmp" : 
 		{
-			"type" : "func memcmp"
+			"type" : "label memcmp"
+		},
+		"memcpy" : 
+		{
+			"type" : "func memcpy"
 		},
 		"memfd_create" : 
 		{
-			"type" : "func memfd_create"
+			"type" : "label memfd_create"
 		},
 		"memmem" : 
 		{
 			"type" : "func memmem"
+		},
+		"memmove" : 
+		{
+			"type" : "func memmove"
 		},
 		"mempcpy" : 
 		{
@@ -3096,6 +3108,10 @@
 		"memrchr" : 
 		{
 			"type" : "func memrchr"
+		},
+		"memset" : 
+		{
+			"type" : "func memset"
 		},
 		"memset_explicit" : 
 		{
@@ -3107,7 +3123,7 @@
 		},
 		"mincore" : 
 		{
-			"type" : "func mincore"
+			"type" : "label mincore"
 		},
 		"mkdir" : 
 		{
@@ -3187,15 +3203,15 @@
 		},
 		"mlock" : 
 		{
-			"type" : "func mlock"
+			"type" : "label mlock"
 		},
 		"mlock2" : 
 		{
-			"type" : "func mlock2"
+			"type" : "label mlock2"
 		},
 		"mlockall" : 
 		{
-			"type" : "func mlockall"
+			"type" : "label mlockall"
 		},
 		"mmap" : 
 		{
@@ -3207,11 +3223,11 @@
 		},
 		"mount" : 
 		{
-			"type" : "func mount"
+			"type" : "label mount"
 		},
 		"mprotect" : 
 		{
-			"type" : "func mprotect"
+			"type" : "label mprotect"
 		},
 		"mrand48" : 
 		{
@@ -3243,7 +3259,7 @@
 		},
 		"msync" : 
 		{
-			"type" : "func msync"
+			"type" : "label msync"
 		},
 		"mtx_destroy" : 
 		{
@@ -3271,11 +3287,11 @@
 		},
 		"munlock" : 
 		{
-			"type" : "func munlock"
+			"type" : "label munlock"
 		},
 		"munlockall" : 
 		{
-			"type" : "func munlockall"
+			"type" : "label munlockall"
 		},
 		"munmap" : 
 		{
@@ -3283,7 +3299,7 @@
 		},
 		"nanosleep" : 
 		{
-			"type" : "func nanosleep"
+			"type" : "label nanosleep"
 		},
 		"newlocale" : 
 		{
@@ -3383,7 +3399,7 @@
 		},
 		"personality" : 
 		{
-			"type" : "func personality"
+			"type" : "label personality"
 		},
 		"pidfd_getfd" : 
 		{
@@ -3395,7 +3411,7 @@
 		},
 		"pidfd_send_signal" : 
 		{
-			"type" : "func pidfd_send_signal"
+			"type" : "label pidfd_send_signal"
 		},
 		"pipe" : 
 		{
@@ -3559,7 +3575,7 @@
 		},
 		"prctl" : 
 		{
-			"type" : "func prctl"
+			"type" : "label prctl"
 		},
 		"pread" : 
 		{
@@ -3599,15 +3615,15 @@
 		},
 		"process_madvise" : 
 		{
-			"type" : "func process_madvise"
+			"type" : "label process_madvise"
 		},
 		"process_vm_readv" : 
 		{
-			"type" : "func process_vm_readv"
+			"type" : "label process_vm_readv"
 		},
 		"process_vm_writev" : 
 		{
-			"type" : "func process_vm_writev"
+			"type" : "label process_vm_writev"
 		},
 		"pselect" : 
 		{
@@ -4163,7 +4179,7 @@
 		},
 		"quotactl" : 
 		{
-			"type" : "func quotactl"
+			"type" : "label quotactl"
 		},
 		"raise" : 
 		{
@@ -4187,7 +4203,7 @@
 		},
 		"readahead" : 
 		{
-			"type" : "func readahead"
+			"type" : "label readahead"
 		},
 		"readdir" : 
 		{
@@ -4207,7 +4223,7 @@
 		},
 		"readv" : 
 		{
-			"type" : "func readv"
+			"type" : "label readv"
 		},
 		"realloc" : 
 		{
@@ -4263,7 +4279,7 @@
 		},
 		"removexattr" : 
 		{
-			"type" : "func removexattr"
+			"type" : "label removexattr"
 		},
 		"remque" : 
 		{
@@ -4279,7 +4295,7 @@
 		},
 		"renameat2" : 
 		{
-			"type" : "func renameat2"
+			"type" : "label renameat2"
 		},
 		"res_init" : 
 		{
@@ -4327,11 +4343,11 @@
 		},
 		"sched_get_priority_max" : 
 		{
-			"type" : "func sched_get_priority_max"
+			"type" : "label sched_get_priority_max"
 		},
 		"sched_get_priority_min" : 
 		{
-			"type" : "func sched_get_priority_min"
+			"type" : "label sched_get_priority_min"
 		},
 		"sched_getaffinity" : 
 		{
@@ -4339,7 +4355,7 @@
 		},
 		"sched_getattr" : 
 		{
-			"type" : "func sched_getattr"
+			"type" : "label sched_getattr"
 		},
 		"sched_getcpu" : 
 		{
@@ -4347,31 +4363,31 @@
 		},
 		"sched_getparam" : 
 		{
-			"type" : "func sched_getparam"
+			"type" : "label sched_getparam"
 		},
 		"sched_getscheduler" : 
 		{
-			"type" : "func sched_getscheduler"
+			"type" : "label sched_getscheduler"
 		},
 		"sched_rr_get_interval" : 
 		{
-			"type" : "func sched_rr_get_interval"
+			"type" : "label sched_rr_get_interval"
 		},
 		"sched_setaffinity" : 
 		{
-			"type" : "func sched_setaffinity"
+			"type" : "label sched_setaffinity"
 		},
 		"sched_setattr" : 
 		{
-			"type" : "func sched_setattr"
+			"type" : "label sched_setattr"
 		},
 		"sched_setparam" : 
 		{
-			"type" : "func sched_setparam"
+			"type" : "label sched_setparam"
 		},
 		"sched_setscheduler" : 
 		{
-			"type" : "func sched_setscheduler"
+			"type" : "label sched_setscheduler"
 		},
 		"sched_yield" : 
 		{
@@ -4459,11 +4475,11 @@
 		},
 		"sendfile" : 
 		{
-			"type" : "func sendfile"
+			"type" : "label sendfile"
 		},
 		"sendfile64" : 
 		{
-			"type" : "func sendfile64"
+			"type" : "label sendfile64"
 		},
 		"sendmmsg" : 
 		{
@@ -4487,7 +4503,7 @@
 		},
 		"setdomainname" : 
 		{
-			"type" : "func setdomainname"
+			"type" : "label setdomainname"
 		},
 		"setegid" : 
 		{
@@ -4503,15 +4519,15 @@
 		},
 		"setfsgid" : 
 		{
-			"type" : "func setfsgid"
+			"type" : "label setfsgid"
 		},
 		"setfsuid" : 
 		{
-			"type" : "func setfsuid"
+			"type" : "label setfsuid"
 		},
 		"setgid" : 
 		{
-			"type" : "func setgid"
+			"type" : "label setgid"
 		},
 		"setgrent" : 
 		{
@@ -4519,7 +4535,7 @@
 		},
 		"setgroups" : 
 		{
-			"type" : "func setgroups"
+			"type" : "label setgroups"
 		},
 		"sethostent" : 
 		{
@@ -4527,15 +4543,15 @@
 		},
 		"sethostname" : 
 		{
-			"type" : "func sethostname"
+			"type" : "label sethostname"
 		},
 		"setitimer" : 
 		{
-			"type" : "func setitimer"
+			"type" : "label setitimer"
 		},
 		"setjmp" : 
 		{
-			"type" : "func setjmp"
+			"type" : "label setjmp"
 		},
 		"setlinebuf" : 
 		{
@@ -4559,7 +4575,7 @@
 		},
 		"setns" : 
 		{
-			"type" : "func setns"
+			"type" : "label setns"
 		},
 		"setpgid" : 
 		{
@@ -4571,7 +4587,7 @@
 		},
 		"setpriority" : 
 		{
-			"type" : "func setpriority"
+			"type" : "label setpriority"
 		},
 		"setprogname" : 
 		{
@@ -4587,7 +4603,7 @@
 		},
 		"setregid" : 
 		{
-			"type" : "func setregid"
+			"type" : "label setregid"
 		},
 		"setresgid" : 
 		{
@@ -4599,11 +4615,11 @@
 		},
 		"setreuid" : 
 		{
-			"type" : "func setreuid"
+			"type" : "label setreuid"
 		},
 		"setrlimit" : 
 		{
-			"type" : "func setrlimit"
+			"type" : "label setrlimit"
 		},
 		"setrlimit64" : 
 		{
@@ -4615,11 +4631,11 @@
 		},
 		"setsid" : 
 		{
-			"type" : "func setsid"
+			"type" : "label setsid"
 		},
 		"setsockopt" : 
 		{
-			"type" : "func setsockopt"
+			"type" : "label setsockopt"
 		},
 		"setstate" : 
 		{
@@ -4627,11 +4643,11 @@
 		},
 		"settimeofday" : 
 		{
-			"type" : "func settimeofday"
+			"type" : "label settimeofday"
 		},
 		"setuid" : 
 		{
-			"type" : "func setuid"
+			"type" : "label setuid"
 		},
 		"setutent" : 
 		{
@@ -4643,7 +4659,7 @@
 		},
 		"setxattr" : 
 		{
-			"type" : "func setxattr"
+			"type" : "label setxattr"
 		},
 		"shmat" : 
 		{
@@ -4663,7 +4679,7 @@
 		},
 		"shutdown" : 
 		{
-			"type" : "func shutdown"
+			"type" : "label shutdown"
 		},
 		"sig2str" : 
 		{
@@ -4687,7 +4703,7 @@
 		},
 		"sigaltstack" : 
 		{
-			"type" : "func sigaltstack"
+			"type" : "label sigaltstack"
 		},
 		"sigblock" : 
 		{
@@ -4739,7 +4755,7 @@
 		},
 		"siglongjmp" : 
 		{
-			"type" : "func siglongjmp"
+			"type" : "label siglongjmp"
 		},
 		"signal" : 
 		{
@@ -4787,7 +4803,7 @@
 		},
 		"sigsetjmp" : 
 		{
-			"type" : "func sigsetjmp"
+			"type" : "label sigsetjmp"
 		},
 		"sigsetmask" : 
 		{
@@ -4843,7 +4859,7 @@
 		},
 		"splice" : 
 		{
-			"type" : "func splice"
+			"type" : "label splice"
 		},
 		"sprintf" : 
 		{
@@ -4879,7 +4895,7 @@
 		},
 		"statx" : 
 		{
-			"type" : "func statx"
+			"type" : "label statx"
 		},
 		"stderr" : 
 		{
@@ -4892,6 +4908,10 @@
 		"stdout" : 
 		{
 			"type" : "struct __sFILE*"
+		},
+		"stpcpy" : 
+		{
+			"type" : "label stpcpy"
 		},
 		"stpncpy" : 
 		{
@@ -4909,6 +4929,10 @@
 		{
 			"type" : "func strcasestr"
 		},
+		"strcat" : 
+		{
+			"type" : "label strcat"
+		},
 		"strchr" : 
 		{
 			"type" : "func strchr"
@@ -4917,9 +4941,17 @@
 		{
 			"type" : "func strchrnul"
 		},
+		"strcmp" : 
+		{
+			"type" : "func strcmp"
+		},
 		"strcoll" : 
 		{
 			"type" : "func strcoll"
+		},
+		"strcpy" : 
+		{
+			"type" : "label strcpy"
 		},
 		"strcspn" : 
 		{
@@ -4956,6 +4988,10 @@
 		"strlcpy" : 
 		{
 			"type" : "func strlcpy"
+		},
+		"strlen" : 
+		{
+			"type" : "label strlen"
 		},
 		"strncasecmp" : 
 		{
@@ -5083,11 +5119,11 @@
 		},
 		"swapoff" : 
 		{
-			"type" : "func swapoff"
+			"type" : "label swapoff"
 		},
 		"swapon" : 
 		{
-			"type" : "func swapon"
+			"type" : "label swapon"
 		},
 		"swprintf" : 
 		{
@@ -5107,7 +5143,7 @@
 		},
 		"sync" : 
 		{
-			"type" : "func sync"
+			"type" : "label sync"
 		},
 		"sync_file_range" : 
 		{
@@ -5115,7 +5151,7 @@
 		},
 		"syncfs" : 
 		{
-			"type" : "func syncfs"
+			"type" : "label syncfs"
 		},
 		"sys_siglist" : 
 		{
@@ -5135,7 +5171,7 @@
 		},
 		"sysinfo" : 
 		{
-			"type" : "func sysinfo"
+			"type" : "label sysinfo"
 		},
 		"syslog" : 
 		{
@@ -5203,7 +5239,7 @@
 		},
 		"tee" : 
 		{
-			"type" : "func tee"
+			"type" : "label tee"
 		},
 		"telldir" : 
 		{
@@ -5219,7 +5255,7 @@
 		},
 		"tgkill" : 
 		{
-			"type" : "func tgkill"
+			"type" : "label tgkill"
 		},
 		"thrd_create" : 
 		{
@@ -5295,19 +5331,19 @@
 		},
 		"timerfd_create" : 
 		{
-			"type" : "func timerfd_create"
+			"type" : "label timerfd_create"
 		},
 		"timerfd_gettime" : 
 		{
-			"type" : "func timerfd_gettime"
+			"type" : "label timerfd_gettime"
 		},
 		"timerfd_settime" : 
 		{
-			"type" : "func timerfd_settime"
+			"type" : "label timerfd_settime"
 		},
 		"times" : 
 		{
-			"type" : "func times"
+			"type" : "label times"
 		},
 		"timespec_get" : 
 		{
@@ -5367,11 +5403,11 @@
 		},
 		"truncate" : 
 		{
-			"type" : "func truncate"
+			"type" : "label truncate"
 		},
 		"truncate64" : 
 		{
-			"type" : "func truncate64"
+			"type" : "label truncate64"
 		},
 		"tsearch" : 
 		{
@@ -5435,7 +5471,7 @@
 		},
 		"uname" : 
 		{
-			"type" : "func uname"
+			"type" : "label uname"
 		},
 		"ungetc" : 
 		{
@@ -5463,7 +5499,7 @@
 		},
 		"unshare" : 
 		{
-			"type" : "func unshare"
+			"type" : "label unshare"
 		},
 		"uselocale" : 
 		{
@@ -5515,7 +5551,7 @@
 		},
 		"vfork" : 
 		{
-			"type" : "func vfork"
+			"type" : "label vfork"
 		},
 		"vfprintf" : 
 		{
@@ -5535,7 +5571,7 @@
 		},
 		"vmsplice" : 
 		{
-			"type" : "func vmsplice"
+			"type" : "label vmsplice"
 		},
 		"vprintf" : 
 		{
@@ -5827,7 +5863,7 @@
 		},
 		"writev" : 
 		{
-			"type" : "func writev"
+			"type" : "label writev"
 		},
 		"wscanf" : 
 		{
@@ -5965,7 +6001,7 @@
 				{
 					"name" : "start_routine",
 					"offset" : 384,
-					"type" : "func #431*"
+					"type" : "func #443*"
 				},
 				{
 					"name" : "start_routine_arg",
@@ -6818,12 +6854,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"void*",
-				"unsigned int32",
 				"void*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #334*" : 
@@ -6832,7 +6865,28 @@
 			"pointee_type" : "func #334",
 			"size" : 32
 		},
-		"func #336" : 
+		"func #335" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"void*",
+				"unsigned int32",
+				"void*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #335*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #335",
+			"size" : 32
+		},
+		"func #337" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6849,13 +6903,13 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #336*" : 
+		"func #337*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #336",
+			"pointee_type" : "func #337",
 			"size" : 32
 		},
-		"func #337" : 
+		"func #338" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6872,10 +6926,10 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #337*" : 
+		"func #338*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #337",
+			"pointee_type" : "func #338",
 			"size" : 32
 		},
 		"func #34" : 
@@ -6898,7 +6952,7 @@
 			"pointee_type" : "func #34",
 			"size" : 32
 		},
-		"func #341" : 
+		"func #342" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6915,13 +6969,13 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #341*" : 
+		"func #342*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #341",
+			"pointee_type" : "func #342",
 			"size" : 32
 		},
-		"func #342" : 
+		"func #343" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -6938,28 +6992,10 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #342*" : 
+		"func #343*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #342",
-			"size" : 32
-		},
-		"func #345" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func #345*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #345",
+			"pointee_type" : "func #343",
 			"size" : 32
 		},
 		"func #346" : 
@@ -6969,14 +7005,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct sockaddr* const*",
-				"unsigned char8 const**",
-				"int32*",
-				"unsigned char8*",
-				"int32",
-				"int32*"
+				"void*"
 			],
-			"return_type" : "unsigned int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #346*" : 
@@ -6992,25 +7023,6 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
-		"func #347*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #347",
-			"size" : 32
-		},
-		"func #349" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
 				"struct sockaddr* const*",
 				"unsigned char8 const**",
 				"int32*",
@@ -7021,10 +7033,29 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #349*" : 
+		"func #347*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #349",
+			"pointee_type" : "func #347",
+			"size" : 32
+		},
+		"func #348" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func #348*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #348",
 			"size" : 32
 		},
 		"func #35" : 
@@ -7054,9 +7085,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct sockaddr const*",
-				"unsigned char8 const*",
-				"int32",
+				"struct sockaddr* const*",
+				"unsigned char8 const**",
+				"int32*",
 				"unsigned char8*",
 				"int32",
 				"int32*"
@@ -7070,7 +7101,30 @@
 			"pointee_type" : "func #350",
 			"size" : 32
 		},
-		"func #353" : 
+		"func #351" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct sockaddr const*",
+				"unsigned char8 const*",
+				"int32",
+				"unsigned char8*",
+				"int32",
+				"int32*"
+			],
+			"return_type" : "unsigned int32",
+			"size" : 0
+		},
+		"func #351*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #351",
+			"size" : 32
+		},
+		"func #354" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7084,24 +7138,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func #353*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #353",
-			"size" : 32
-		},
-		"func #354" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void*"
-			],
-			"return_type" : "void*",
-			"size" : 0
-		},
 		"func #354*" : 
 		{
 			"kind" : "pointer",
@@ -7113,8 +7149,11 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "void*",
 			"size" : 0
 		},
 		"func #355*" : 
@@ -7128,11 +7167,7 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void*"
-			],
+			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -7142,22 +7177,23 @@
 			"pointee_type" : "func #356",
 			"size" : 32
 		},
-		"func #359" : 
+		"func #357" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
 			"params" : 
 			[
-				"union sigval"
+				"void*",
+				"void*"
 			],
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func #359*" : 
+		"func #357*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #359",
+			"pointee_type" : "func #357",
 			"size" : 32
 		},
 		"func #36" : 
@@ -7185,7 +7221,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"int32"
+				"union sigval"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -7196,7 +7232,25 @@
 			"pointee_type" : "func #360",
 			"size" : 32
 		},
-		"func #362" : 
+		"func #361" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"int32"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #361*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #361",
+			"size" : 32
+		},
+		"func #363" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7213,25 +7267,6 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func #362*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #362",
-			"size" : 32
-		},
-		"func #363" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
 		"func #363*" : 
 		{
 			"kind" : "pointer",
@@ -7245,12 +7280,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*",
-				"void*",
-				"unsigned int32",
-				"void*"
+				"void const*",
+				"void const*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #364*" : 
@@ -7266,11 +7299,12 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void const*",
-				"void const*",
+				"void*",
+				"void*",
+				"unsigned int32",
 				"void*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #365*" : 
@@ -7286,9 +7320,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"int32"
+				"void const*",
+				"void const*",
+				"void*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #366*" : 
@@ -7304,10 +7340,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void const*",
-				"void const*"
+				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #367*" : 
@@ -7324,10 +7359,9 @@
 			"params" : 
 			[
 				"void const*",
-				"unsigned int32",
-				"int32"
+				"void const*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #368*" : 
@@ -7343,10 +7377,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8 const*",
+				"void const*",
+				"unsigned int32",
 				"int32"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #369*" : 
@@ -7382,9 +7417,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"unsigned char8 const*",
+				"int32"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #370*" : 
@@ -7402,7 +7438,7 @@
 			[
 				"void*"
 			],
-			"return_type" : "struct dirent*",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #371*" : 
@@ -7418,9 +7454,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8 const*"
+				"void*"
 			],
-			"return_type" : "void*",
+			"return_type" : "struct dirent*",
 			"size" : 0
 		},
 		"func #372*" : 
@@ -7436,10 +7472,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned char8 const*",
-				"struct stat*"
+				"unsigned char8 const*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void*",
 			"size" : 0
 		},
 		"func #373*" : 
@@ -7455,9 +7490,10 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct android_fdtrack_event*"
+				"unsigned char8 const*",
+				"struct stat*"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #374*" : 
@@ -7466,10 +7502,28 @@
 			"pointee_type" : "func #374",
 			"size" : 32
 		},
-		"func #374**" : 
+		"func #375" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct android_fdtrack_event*"
+			],
+			"return_type" : "void",
+			"size" : 0
+		},
+		"func #375*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #374*",
+			"pointee_type" : "func #375",
+			"size" : 32
+		},
+		"func #375**" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #375*",
 			"size" : 32
 		},
 		"func #38" : 
@@ -7512,7 +7566,7 @@
 			"pointee_type" : "func #39",
 			"size" : 32
 		},
-		"func #397" : 
+		"func #398" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7527,13 +7581,13 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func #397*" : 
+		"func #398*" : 
 		{
 			"kind" : "pointer",
-			"pointee_type" : "func #397",
+			"pointee_type" : "func #398",
 			"size" : 32
 		},
-		"func #398" : 
+		"func #399" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7546,36 +7600,16 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func #398*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #398",
-			"size" : 32
-		},
-		"func #398* volatile" : 
-		{
-			"base_type" : "func #398*",
-			"kind" : "volatile",
-			"size" : 32
-		},
-		"func #399" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"unsigned char8 const*",
-				"struct stat64 const*",
-				"int32"
-			],
-			"return_type" : "int32",
-			"size" : 0
-		},
 		"func #399*" : 
 		{
 			"kind" : "pointer",
 			"pointee_type" : "func #399",
+			"size" : 32
+		},
+		"func #399* volatile" : 
+		{
+			"base_type" : "func #399*",
+			"kind" : "volatile",
 			"size" : 32
 		},
 		"func #40" : 
@@ -7603,10 +7637,11 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"struct prop_info const*",
-				"void*"
+				"unsigned char8 const*",
+				"struct stat64 const*",
+				"int32"
 			],
-			"return_type" : "void",
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #400*" : 
@@ -7622,8 +7657,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32",
-				"unsigned int32",
+				"struct prop_info const*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -7642,9 +7676,11 @@
 			"kind" : "function",
 			"params" : 
 			[
+				"unsigned int32",
+				"unsigned int32",
 				"void*"
 			],
-			"return_type" : "int32",
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #402*" : 
@@ -7658,8 +7694,11 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"void*"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #403*" : 
@@ -7688,11 +7727,8 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"struct __sFILE*"
-			],
-			"return_type" : "int32",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #405*" : 
@@ -7706,8 +7742,11 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"struct __sFILE*"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #406*" : 
@@ -7736,12 +7775,8 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"unsigned int32",
-				"void const*"
-			],
-			"return_type" : "void*",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #408*" : 
@@ -7750,9 +7785,28 @@
 			"pointee_type" : "func #408",
 			"size" : 32
 		},
-		"func #408* volatile" : 
+		"func #409" : 
 		{
-			"base_type" : "func #408*",
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned int32",
+				"void const*"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func #409*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "func #409",
+			"size" : 32
+		},
+		"func #409* volatile" : 
+		{
+			"base_type" : "func #409*",
 			"kind" : "volatile",
 			"size" : 32
 		},
@@ -7776,7 +7830,7 @@
 			"pointee_type" : "func #41",
 			"size" : 32
 		},
-		"func #410" : 
+		"func #411" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -7786,25 +7840,6 @@
 				"void*"
 			],
 			"return_type" : "bool",
-			"size" : 0
-		},
-		"func #410*" : 
-		{
-			"kind" : "pointer",
-			"pointee_type" : "func #410",
-			"size" : 32
-		},
-		"func #411" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : 
-			[
-				"void const*",
-				"void const*"
-			],
-			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #411*" : 
@@ -7818,8 +7853,12 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"void const*",
+				"void const*"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func #412*" : 
@@ -7833,13 +7872,8 @@
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : 
-			[
-				"void*",
-				"void*",
-				"struct __va_list"
-			],
-			"return_type" : "int32",
+			"params" : [],
+			"return_type" : "void",
 			"size" : 0
 		},
 		"func #413*" : 
@@ -7855,7 +7889,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"void*"
+				"void*",
+				"void*",
+				"struct __va_list"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -10669,7 +10705,7 @@
 			"params" : 
 			[
 				"int32",
-				"func #334*",
+				"func #335*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -10682,8 +10718,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #356*",
-				"func #356*"
+				"func #357*",
+				"func #357*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -10695,7 +10731,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #407*"
+				"func #408*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -11566,9 +11602,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #412*",
-				"func #412*",
-				"func #412*",
+				"func #413*",
+				"func #413*",
+				"func #413*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -11862,7 +11898,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #362*"
+				"func #363*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -12431,7 +12467,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #400*",
+				"func #401*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -12683,15 +12719,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func _exit" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func _flushlbf" : 
 		{
 			"has_variadic_args" : false,
@@ -12708,7 +12735,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #405*"
+				"func #406*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -12862,24 +12889,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func acct" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func adjtimex" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func alarm" : 
@@ -13088,8 +13097,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #374**",
-				"func #374*"
+				"func #375**",
+				"func #375*"
 			],
 			"return_type" : "bool",
 			"size" : 0
@@ -13310,7 +13319,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #410*",
+				"func #411*",
 				"void*"
 			],
 			"return_type" : "bool",
@@ -13467,7 +13476,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #406*"
+				"func #407*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -13479,7 +13488,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #404*"
+				"func #405*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -13612,15 +13621,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func bind" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func bindresvport" : 
 		{
 			"has_variadic_args" : false,
@@ -13654,9 +13654,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #366*"
+				"func #367*"
 			],
-			"return_type" : "func #366*",
+			"return_type" : "func #367*",
 			"size" : 0
 		},
 		"func bsearch" : 
@@ -13728,15 +13728,6 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func cacheflush" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func calloc" : 
 		{
 			"has_variadic_args" : false,
@@ -13748,24 +13739,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "void*",
-			"size" : 0
-		},
-		"func capget" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func capset" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func catclose" : 
@@ -13883,15 +13856,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func chdir" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func chmod" : 
 		{
 			"has_variadic_args" : false,
@@ -13917,15 +13881,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func chroot" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func clearenv" : 
@@ -13968,15 +13923,6 @@
 			"kind" : "function",
 			"params" : [],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func clock_adjtime" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func clock_getcpuclockid" : 
@@ -14033,15 +13979,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func clock_settime" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func clone" : 
 		{
 			"has_variadic_args" : true,
@@ -14049,9 +13986,24 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #414*",
+				"func #334*",
 				"void*",
 				"int32",
+				"void*"
+			],
+			"return_type" : "int32",
+			"size" : 0
+		},
+		"func clone3" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"struct clone_args*",
+				"unsigned int32",
+				"func #334*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -14067,15 +14019,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func close_range" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func closedir" : 
@@ -14188,15 +14131,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func copy_file_range" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func creat" : 
 		{
 			"has_variadic_args" : false,
@@ -14285,15 +14219,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func delete_module" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func difftime" : 
 		{
 			"has_variadic_args" : false,
@@ -14377,7 +14302,7 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #364*",
+				"func #365*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -14593,15 +14518,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func epoll_ctl" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func epoll_pwait" : 
@@ -14975,24 +14891,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func fallocate64" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func fchdir" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func fchmod" : 
 		{
 			"has_variadic_args" : false,
@@ -15021,24 +14919,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func fchown" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func fchownat" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func fclose" : 
 		{
 			"has_variadic_args" : false,
@@ -15062,15 +14942,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func fdatasync" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func fdopen" : 
@@ -15403,15 +15274,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func flock" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func flockfile" : 
 		{
 			"has_variadic_args" : false,
@@ -15722,15 +15584,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func fremovexattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func freopen" : 
 		{
 			"has_variadic_args" : false,
@@ -15828,15 +15681,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func fstat64" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func fstatat" : 
 		{
 			"has_variadic_args" : false,
@@ -15850,15 +15694,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func fstatat64" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func fstatfs" : 
@@ -15885,15 +15720,6 @@
 				"struct statvfs*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func fsync" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func ftello" : 
@@ -16056,7 +15882,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #353*",
+				"func #354*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -16070,7 +15896,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #399*",
+				"func #400*",
 				"int32"
 			],
 			"return_type" : "int32",
@@ -16426,15 +16252,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func getegid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func getentropy" : 
 		{
 			"has_variadic_args" : false,
@@ -16458,24 +16275,6 @@
 				"unsigned char8 const*"
 			],
 			"return_type" : "unsigned char8*",
-			"size" : 0
-		},
-		"func geteuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getgid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func getgrent" : 
@@ -16556,15 +16355,6 @@
 				"int32*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func getgroups" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func gethostbyaddr" : 
@@ -16692,15 +16482,6 @@
 				"struct ifaddrs**"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func getitimer" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func getline" : 
@@ -16886,15 +16667,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func getpeername" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func getpgid" : 
 		{
 			"has_variadic_args" : false,
@@ -16923,15 +16695,6 @@
 			"kind" : "function",
 			"params" : [],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func getppid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func getpriority" : 
@@ -17063,42 +16826,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func getrandom" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getresgid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getresuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getrlimit" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func getrlimit64" : 
 		{
 			"has_variadic_args" : false,
@@ -17110,15 +16837,6 @@
 				"struct rlimit64*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func getrusage" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func gets" : 
@@ -17168,33 +16886,6 @@
 			"return_type" : "struct servent*",
 			"size" : 0
 		},
-		"func getsid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getsockname" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func getsockopt" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func getsubopt" : 
 		{
 			"has_variadic_args" : false,
@@ -17231,15 +16922,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func getuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func getutent" : 
 		{
 			"has_variadic_args" : false,
@@ -17270,15 +16952,6 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func getxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func glob" : 
 		{
 			"has_variadic_args" : false,
@@ -17288,7 +16961,7 @@
 			[
 				"unsigned char8 const* restrict",
 				"int32",
-				"func #369*",
+				"func #370*",
 				"struct glob_t* restrict"
 			],
 			"return_type" : "int32",
@@ -17771,15 +17444,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func init_module" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func initgroups" : 
 		{
 			"has_variadic_args" : false,
@@ -17807,15 +17471,6 @@
 			"return_type" : "unsigned char8*",
 			"size" : 0
 		},
-		"func inotify_add_watch" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func inotify_init" : 
 		{
 			"has_variadic_args" : false,
@@ -17835,15 +17490,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func inotify_rm_watch" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func insque" : 
@@ -18400,15 +18046,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func klogctl" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func labs" : 
 		{
 			"has_variadic_args" : false,
@@ -18497,18 +18134,9 @@
 				"void const*",
 				"unsigned int32*",
 				"unsigned int32",
-				"func #411*"
+				"func #412*"
 			],
 			"return_type" : "void*",
-			"size" : 0
-		},
-		"func lgetxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func link" : 
@@ -18522,33 +18150,6 @@
 				"unsigned char8 const*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func linkat" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func listen" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func listxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func llabs" : 
@@ -18574,15 +18175,6 @@
 				"int64"
 			],
 			"return_type" : "struct lldiv_t",
-			"size" : 0
-		},
-		"func llistxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func localeconv" : 
@@ -18707,15 +18299,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func lremovexattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func lsearch" : 
 		{
 			"has_variadic_args" : false,
@@ -18727,18 +18310,9 @@
 				"void*",
 				"unsigned int32*",
 				"unsigned int32",
-				"func #367*"
+				"func #368*"
 			],
 			"return_type" : "void*",
-			"size" : 0
-		},
-		"func lseek" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func lseek64" : 
@@ -18753,15 +18327,6 @@
 				"int32"
 			],
 			"return_type" : "int64",
-			"size" : 0
-		},
-		"func lsetxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func lstat" : 
@@ -18788,15 +18353,6 @@
 				"struct timeval const*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func madvise" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func mallinfo" : 
@@ -18874,7 +18430,7 @@
 			[
 				"unsigned int32",
 				"unsigned int32",
-				"func #401*",
+				"func #402*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -19090,22 +18646,18 @@
 			"return_type" : "void*",
 			"size" : 0
 		},
-		"func memcmp" : 
+		"func memcpy" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
 			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func memfd_create" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"params" : 
+			[
+				"void*",
+				"void const*",
+				"unsigned int32"
+			],
+			"return_type" : "void*",
 			"size" : 0
 		},
 		"func memmem" : 
@@ -19117,6 +18669,20 @@
 			[
 				"void const*",
 				"unsigned int32",
+				"void const*",
+				"unsigned int32"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
+		"func memmove" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
 				"void const*",
 				"unsigned int32"
 			],
@@ -19151,6 +18717,20 @@
 			"return_type" : "void*",
 			"size" : 0
 		},
+		"func memset" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"void*",
+				"int32",
+				"unsigned int32"
+			],
+			"return_type" : "void*",
+			"size" : 0
+		},
 		"func memset_explicit" : 
 		{
 			"has_variadic_args" : false,
@@ -19176,15 +18756,6 @@
 				"void*",
 				"unsigned int32"
 			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func mincore" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -19436,33 +19007,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func mlock" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func mlock2" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func mlockall" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func mmap" : 
 		{
 			"has_variadic_args" : false,
@@ -19495,24 +19039,6 @@
 				"int64"
 			],
 			"return_type" : "void*",
-			"size" : 0
-		},
-		"func mount" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func mprotect" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func mrand48" : 
@@ -19611,15 +19137,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func msync" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func mtx_destroy" : 
 		{
 			"has_variadic_args" : false,
@@ -19694,24 +19211,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func munlock" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func munlockall" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func munmap" : 
 		{
 			"has_variadic_args" : false,
@@ -19723,15 +19222,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func nanosleep" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func newlocale" : 
@@ -19756,7 +19246,7 @@
 			"params" : 
 			[
 				"unsigned char8 const*",
-				"func #397*",
+				"func #398*",
 				"int32",
 				"int32"
 			],
@@ -19983,15 +19473,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func personality" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func pidfd_getfd" : 
 		{
 			"has_variadic_args" : false,
@@ -20017,15 +19498,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func pidfd_send_signal" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func pipe" : 
@@ -20567,15 +20039,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func prctl" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func pread" : 
 		{
 			"has_variadic_args" : false,
@@ -20710,33 +20173,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func process_madvise" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func process_vm_readv" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func process_vm_writev" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func pselect" : 
 		{
 			"has_variadic_args" : false,
@@ -20804,9 +20240,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"func #412*",
-				"func #412*",
-				"func #412*"
+				"func #413*",
+				"func #413*",
+				"func #413*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -21391,7 +20827,7 @@
 			[
 				"int32*",
 				"struct pthread_attr_t const*",
-				"func #354*",
+				"func #355*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -21801,7 +21237,7 @@
 			"params" : 
 			[
 				"int32*",
-				"func #355*"
+				"func #356*"
 			],
 			"return_type" : "int32",
 			"size" : 0
@@ -22502,7 +21938,7 @@
 				"void*",
 				"unsigned int32",
 				"unsigned int32",
-				"func #347*"
+				"func #348*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -22517,7 +21953,7 @@
 				"void*",
 				"unsigned int32",
 				"unsigned int32",
-				"func #365*",
+				"func #366*",
 				"void*"
 			],
 			"return_type" : "void",
@@ -22532,15 +21968,6 @@
 			[
 				"int32"
 			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func quotactl" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -22600,15 +22027,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func readahead" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func readdir" : 
 		{
 			"has_variadic_args" : false,
@@ -22662,15 +22080,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func readv" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func realloc" : 
@@ -22856,15 +22265,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func removexattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func remque" : 
 		{
 			"has_variadic_args" : false,
@@ -22903,15 +22303,6 @@
 				"unsigned char8 const*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func renameat2" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func res_init" : 
@@ -23066,24 +22457,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func sched_get_priority_max" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_get_priority_min" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func sched_getaffinity" : 
 		{
 			"has_variadic_args" : false,
@@ -23098,15 +22471,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func sched_getattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func sched_getcpu" : 
 		{
 			"has_variadic_args" : false,
@@ -23114,69 +22478,6 @@
 			"kind" : "function",
 			"params" : [],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func sched_getparam" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_getscheduler" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_rr_get_interval" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_setaffinity" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_setattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_setparam" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sched_setscheduler" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func sched_yield" : 
@@ -23453,24 +22754,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func sendfile" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sendfile64" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func sendmmsg" : 
 		{
 			"has_variadic_args" : false,
@@ -23544,15 +22827,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func setdomainname" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func setegid" : 
 		{
 			"has_variadic_args" : false,
@@ -23591,43 +22865,7 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func setfsgid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setfsuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setgid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func setgrent" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setgroups" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -23645,33 +22883,6 @@
 			[
 				"int32"
 			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func sethostname" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setitimer" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setjmp" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -23737,15 +22948,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func setns" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func setpgid" : 
 		{
 			"has_variadic_args" : false,
@@ -23766,15 +22968,6 @@
 			"kind" : "function",
 			"params" : [],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func setpriority" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func setprogname" : 
@@ -23802,15 +22995,6 @@
 			"size" : 0
 		},
 		"func setpwent" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setregid" : 
 		{
 			"has_variadic_args" : false,
 			"is_virtual_method" : false,
@@ -23847,24 +23031,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func setreuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setrlimit" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func setrlimit64" : 
 		{
 			"has_variadic_args" : false,
@@ -23890,24 +23056,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func setsid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setsockopt" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func setstate" : 
 		{
 			"has_variadic_args" : false,
@@ -23918,24 +23066,6 @@
 				"unsigned char8*"
 			],
 			"return_type" : "unsigned char8*",
-			"size" : 0
-		},
-		"func settimeofday" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func setuid" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func setutent" : 
@@ -23960,15 +23090,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func setxattr" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func shmat" : 
@@ -24023,15 +23144,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func shutdown" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func sig2str" : 
@@ -24099,15 +23211,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func sigaltstack" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func sigblock" : 
@@ -24259,15 +23362,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func siglongjmp" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func signal" : 
 		{
 			"has_variadic_args" : false,
@@ -24276,9 +23370,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #366*"
+				"func #367*"
 			],
-			"return_type" : "func #366*",
+			"return_type" : "func #367*",
 			"size" : 0
 		},
 		"func signalfd" : 
@@ -24407,18 +23501,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #360*"
+				"func #361*"
 			],
-			"return_type" : "func #360*",
-			"size" : 0
-		},
-		"func sigsetjmp" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
+			"return_type" : "func #361*",
 			"size" : 0
 		},
 		"func sigsetmask" : 
@@ -24592,15 +23677,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func splice" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func sprintf" : 
 		{
 			"has_variadic_args" : true,
@@ -24702,15 +23778,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func statx" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func stpncpy" : 
 		{
 			"has_variadic_args" : false,
@@ -24788,6 +23855,19 @@
 				"int32"
 			],
 			"return_type" : "unsigned char8*",
+			"size" : 0
+		},
+		"func strcmp" : 
+		{
+			"has_variadic_args" : false,
+			"is_virtual_method" : false,
+			"kind" : "function",
+			"params" : 
+			[
+				"unsigned char8 const*",
+				"unsigned char8 const*"
+			],
+			"return_type" : "int32",
 			"size" : 0
 		},
 		"func strcoll" : 
@@ -25347,24 +24427,6 @@
 			"return_type" : "void",
 			"size" : 0
 		},
-		"func swapoff" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func swapon" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func swprintf" : 
 		{
 			"has_variadic_args" : true,
@@ -25419,15 +24481,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func sync" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func sync_file_range" : 
 		{
 			"has_variadic_args" : false,
@@ -25441,15 +24494,6 @@
 				"unsigned int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func syncfs" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func syscall" : 
@@ -25474,15 +24518,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func sysinfo" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func syslog" : 
@@ -25518,9 +24553,9 @@
 			"params" : 
 			[
 				"int32",
-				"func #366*"
+				"func #367*"
 			],
-			"return_type" : "func #366*",
+			"return_type" : "func #367*",
 			"size" : 0
 		},
 		"func tcdrain" : 
@@ -25673,7 +24708,7 @@
 			[
 				"void const*",
 				"void**",
-				"func #363*"
+				"func #364*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -25686,17 +24721,8 @@
 			"params" : 
 			[
 				"void*",
-				"func #345*"
+				"func #346*"
 			],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func tee" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
 			"return_type" : "void",
 			"size" : 0
 		},
@@ -25739,15 +24765,6 @@
 			"return_type" : "void*",
 			"size" : 0
 		},
-		"func tgkill" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func thrd_create" : 
 		{
 			"has_variadic_args" : false,
@@ -25756,7 +24773,7 @@
 			"params" : 
 			[
 				"int32*",
-				"func #402*",
+				"func #403*",
 				"void*"
 			],
 			"return_type" : "int32",
@@ -25969,42 +24986,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func timerfd_create" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func timerfd_gettime" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func timerfd_settime" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func times" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func timespec_get" : 
 		{
 			"has_variadic_args" : false,
@@ -26164,24 +25145,6 @@
 			"return_type" : "unsigned int32",
 			"size" : 0
 		},
-		"func truncate" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
-		"func truncate64" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func tsearch" : 
 		{
 			"has_variadic_args" : false,
@@ -26191,7 +25154,7 @@
 			[
 				"void const*",
 				"void**",
-				"func #363*"
+				"func #364*"
 			],
 			"return_type" : "void*",
 			"size" : 0
@@ -26280,7 +25243,7 @@
 			"params" : 
 			[
 				"void const*",
-				"func #368*"
+				"func #369*"
 			],
 			"return_type" : "void",
 			"size" : 0
@@ -26353,15 +25316,6 @@
 				"int32"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func uname" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func ungetc" : 
@@ -26438,15 +25392,6 @@
 				"unsigned char8 const*"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func unshare" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func uselocale" : 
@@ -26608,15 +25553,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func vfork" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func vfprintf" : 
 		{
 			"has_variadic_args" : false,
@@ -26671,15 +25607,6 @@
 				"struct std::__va_list"
 			],
 			"return_type" : "int32",
-			"size" : 0
-		},
-		"func vmsplice" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
 			"size" : 0
 		},
 		"func vprintf" : 
@@ -26947,8 +25874,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict"
+				"unsigned int32*",
+				"unsigned int32 const*"
 			],
 			"return_type" : "unsigned int32*",
 			"size" : 0
@@ -26960,8 +25887,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int32"
 			],
 			"return_type" : "unsigned int32*",
@@ -27001,8 +25928,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict"
+				"unsigned int32*",
+				"unsigned int32 const*"
 			],
 			"return_type" : "unsigned int32*",
 			"size" : 0
@@ -27017,7 +25944,7 @@
 				"unsigned int32 const*",
 				"unsigned int32"
 			],
-			"return_type" : "unsigned int32 const*",
+			"return_type" : "unsigned int32*",
 			"size" : 0
 		},
 		"func wcscmp" : 
@@ -27053,8 +25980,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict"
+				"unsigned int32*",
+				"unsigned int32 const*"
 			],
 			"return_type" : "unsigned int32*",
 			"size" : 0
@@ -27122,8 +26049,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int32"
 			],
 			"return_type" : "unsigned int32",
@@ -27136,8 +26063,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int32"
 			],
 			"return_type" : "unsigned int32",
@@ -27176,8 +26103,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int32"
 			],
 			"return_type" : "unsigned int32*",
@@ -27204,8 +26131,8 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
+				"unsigned int32*",
+				"unsigned int32 const*",
 				"unsigned int32"
 			],
 			"return_type" : "unsigned int32*",
@@ -27250,7 +26177,7 @@
 				"unsigned int32 const*",
 				"unsigned int32 const*"
 			],
-			"return_type" : "unsigned int32 const*",
+			"return_type" : "unsigned int32*",
 			"size" : 0
 		},
 		"func wcsrchr" : 
@@ -27263,7 +26190,7 @@
 				"unsigned int32 const*",
 				"unsigned int32"
 			],
-			"return_type" : "unsigned int32 const*",
+			"return_type" : "unsigned int32*",
 			"size" : 0
 		},
 		"func wcsrtombs" : 
@@ -27354,9 +26281,9 @@
 			"kind" : "function",
 			"params" : 
 			[
-				"unsigned int32* restrict",
-				"unsigned int32 const* restrict",
-				"unsigned int32** restrict"
+				"unsigned int32*",
+				"unsigned int32 const*",
+				"unsigned int32**"
 			],
 			"return_type" : "unsigned int32*",
 			"size" : 0
@@ -27655,15 +26582,6 @@
 			"return_type" : "int32",
 			"size" : 0
 		},
-		"func writev" : 
-		{
-			"has_variadic_args" : false,
-			"is_virtual_method" : false,
-			"kind" : "function",
-			"params" : [],
-			"return_type" : "void",
-			"size" : 0
-		},
 		"func wscanf" : 
 		{
 			"has_variadic_args" : true,
@@ -27813,6 +26731,550 @@
 			"kind" : "pointer",
 			"pointee_type" : "int64",
 			"size" : 32
+		},
+		"label _exit" : 
+		{
+			"kind" : "label"
+		},
+		"label acct" : 
+		{
+			"kind" : "label"
+		},
+		"label adjtimex" : 
+		{
+			"kind" : "label"
+		},
+		"label bind" : 
+		{
+			"kind" : "label"
+		},
+		"label cacheflush" : 
+		{
+			"kind" : "label"
+		},
+		"label capget" : 
+		{
+			"kind" : "label"
+		},
+		"label capset" : 
+		{
+			"kind" : "label"
+		},
+		"label chdir" : 
+		{
+			"kind" : "label"
+		},
+		"label chroot" : 
+		{
+			"kind" : "label"
+		},
+		"label clock_adjtime" : 
+		{
+			"kind" : "label"
+		},
+		"label clock_settime" : 
+		{
+			"kind" : "label"
+		},
+		"label close_range" : 
+		{
+			"kind" : "label"
+		},
+		"label copy_file_range" : 
+		{
+			"kind" : "label"
+		},
+		"label delete_module" : 
+		{
+			"kind" : "label"
+		},
+		"label epoll_ctl" : 
+		{
+			"kind" : "label"
+		},
+		"label fallocate64" : 
+		{
+			"kind" : "label"
+		},
+		"label fchdir" : 
+		{
+			"kind" : "label"
+		},
+		"label fchown" : 
+		{
+			"kind" : "label"
+		},
+		"label fchownat" : 
+		{
+			"kind" : "label"
+		},
+		"label fdatasync" : 
+		{
+			"kind" : "label"
+		},
+		"label flock" : 
+		{
+			"kind" : "label"
+		},
+		"label fremovexattr" : 
+		{
+			"kind" : "label"
+		},
+		"label fstat64" : 
+		{
+			"kind" : "label"
+		},
+		"label fstatat64" : 
+		{
+			"kind" : "label"
+		},
+		"label fsync" : 
+		{
+			"kind" : "label"
+		},
+		"label getegid" : 
+		{
+			"kind" : "label"
+		},
+		"label geteuid" : 
+		{
+			"kind" : "label"
+		},
+		"label getgid" : 
+		{
+			"kind" : "label"
+		},
+		"label getgroups" : 
+		{
+			"kind" : "label"
+		},
+		"label getitimer" : 
+		{
+			"kind" : "label"
+		},
+		"label getpeername" : 
+		{
+			"kind" : "label"
+		},
+		"label getppid" : 
+		{
+			"kind" : "label"
+		},
+		"label getrandom" : 
+		{
+			"kind" : "label"
+		},
+		"label getresgid" : 
+		{
+			"kind" : "label"
+		},
+		"label getresuid" : 
+		{
+			"kind" : "label"
+		},
+		"label getrlimit" : 
+		{
+			"kind" : "label"
+		},
+		"label getrusage" : 
+		{
+			"kind" : "label"
+		},
+		"label getsid" : 
+		{
+			"kind" : "label"
+		},
+		"label getsockname" : 
+		{
+			"kind" : "label"
+		},
+		"label getsockopt" : 
+		{
+			"kind" : "label"
+		},
+		"label getuid" : 
+		{
+			"kind" : "label"
+		},
+		"label getxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label init_module" : 
+		{
+			"kind" : "label"
+		},
+		"label inotify_add_watch" : 
+		{
+			"kind" : "label"
+		},
+		"label inotify_rm_watch" : 
+		{
+			"kind" : "label"
+		},
+		"label klogctl" : 
+		{
+			"kind" : "label"
+		},
+		"label lgetxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label linkat" : 
+		{
+			"kind" : "label"
+		},
+		"label listen" : 
+		{
+			"kind" : "label"
+		},
+		"label listxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label llistxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label lremovexattr" : 
+		{
+			"kind" : "label"
+		},
+		"label lseek" : 
+		{
+			"kind" : "label"
+		},
+		"label lsetxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label madvise" : 
+		{
+			"kind" : "label"
+		},
+		"label memcmp" : 
+		{
+			"kind" : "label"
+		},
+		"label memfd_create" : 
+		{
+			"kind" : "label"
+		},
+		"label mincore" : 
+		{
+			"kind" : "label"
+		},
+		"label mlock" : 
+		{
+			"kind" : "label"
+		},
+		"label mlock2" : 
+		{
+			"kind" : "label"
+		},
+		"label mlockall" : 
+		{
+			"kind" : "label"
+		},
+		"label mount" : 
+		{
+			"kind" : "label"
+		},
+		"label mprotect" : 
+		{
+			"kind" : "label"
+		},
+		"label msync" : 
+		{
+			"kind" : "label"
+		},
+		"label munlock" : 
+		{
+			"kind" : "label"
+		},
+		"label munlockall" : 
+		{
+			"kind" : "label"
+		},
+		"label nanosleep" : 
+		{
+			"kind" : "label"
+		},
+		"label personality" : 
+		{
+			"kind" : "label"
+		},
+		"label pidfd_send_signal" : 
+		{
+			"kind" : "label"
+		},
+		"label prctl" : 
+		{
+			"kind" : "label"
+		},
+		"label process_madvise" : 
+		{
+			"kind" : "label"
+		},
+		"label process_vm_readv" : 
+		{
+			"kind" : "label"
+		},
+		"label process_vm_writev" : 
+		{
+			"kind" : "label"
+		},
+		"label quotactl" : 
+		{
+			"kind" : "label"
+		},
+		"label readahead" : 
+		{
+			"kind" : "label"
+		},
+		"label readv" : 
+		{
+			"kind" : "label"
+		},
+		"label removexattr" : 
+		{
+			"kind" : "label"
+		},
+		"label renameat2" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_get_priority_max" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_get_priority_min" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_getattr" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_getparam" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_getscheduler" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_rr_get_interval" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_setaffinity" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_setattr" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_setparam" : 
+		{
+			"kind" : "label"
+		},
+		"label sched_setscheduler" : 
+		{
+			"kind" : "label"
+		},
+		"label sendfile" : 
+		{
+			"kind" : "label"
+		},
+		"label sendfile64" : 
+		{
+			"kind" : "label"
+		},
+		"label setdomainname" : 
+		{
+			"kind" : "label"
+		},
+		"label setfsgid" : 
+		{
+			"kind" : "label"
+		},
+		"label setfsuid" : 
+		{
+			"kind" : "label"
+		},
+		"label setgid" : 
+		{
+			"kind" : "label"
+		},
+		"label setgroups" : 
+		{
+			"kind" : "label"
+		},
+		"label sethostname" : 
+		{
+			"kind" : "label"
+		},
+		"label setitimer" : 
+		{
+			"kind" : "label"
+		},
+		"label setjmp" : 
+		{
+			"kind" : "label"
+		},
+		"label setns" : 
+		{
+			"kind" : "label"
+		},
+		"label setpriority" : 
+		{
+			"kind" : "label"
+		},
+		"label setregid" : 
+		{
+			"kind" : "label"
+		},
+		"label setreuid" : 
+		{
+			"kind" : "label"
+		},
+		"label setrlimit" : 
+		{
+			"kind" : "label"
+		},
+		"label setsid" : 
+		{
+			"kind" : "label"
+		},
+		"label setsockopt" : 
+		{
+			"kind" : "label"
+		},
+		"label settimeofday" : 
+		{
+			"kind" : "label"
+		},
+		"label setuid" : 
+		{
+			"kind" : "label"
+		},
+		"label setxattr" : 
+		{
+			"kind" : "label"
+		},
+		"label shutdown" : 
+		{
+			"kind" : "label"
+		},
+		"label sigaltstack" : 
+		{
+			"kind" : "label"
+		},
+		"label siglongjmp" : 
+		{
+			"kind" : "label"
+		},
+		"label sigsetjmp" : 
+		{
+			"kind" : "label"
+		},
+		"label splice" : 
+		{
+			"kind" : "label"
+		},
+		"label statx" : 
+		{
+			"kind" : "label"
+		},
+		"label stpcpy" : 
+		{
+			"kind" : "label"
+		},
+		"label strcat" : 
+		{
+			"kind" : "label"
+		},
+		"label strcpy" : 
+		{
+			"kind" : "label"
+		},
+		"label strlen" : 
+		{
+			"kind" : "label"
+		},
+		"label swapoff" : 
+		{
+			"kind" : "label"
+		},
+		"label swapon" : 
+		{
+			"kind" : "label"
+		},
+		"label sync" : 
+		{
+			"kind" : "label"
+		},
+		"label syncfs" : 
+		{
+			"kind" : "label"
+		},
+		"label sysinfo" : 
+		{
+			"kind" : "label"
+		},
+		"label tee" : 
+		{
+			"kind" : "label"
+		},
+		"label tgkill" : 
+		{
+			"kind" : "label"
+		},
+		"label timerfd_create" : 
+		{
+			"kind" : "label"
+		},
+		"label timerfd_gettime" : 
+		{
+			"kind" : "label"
+		},
+		"label timerfd_settime" : 
+		{
+			"kind" : "label"
+		},
+		"label times" : 
+		{
+			"kind" : "label"
+		},
+		"label truncate" : 
+		{
+			"kind" : "label"
+		},
+		"label truncate64" : 
+		{
+			"kind" : "label"
+		},
+		"label uname" : 
+		{
+			"kind" : "label"
+		},
+		"label unshare" : 
+		{
+			"kind" : "label"
+		},
+		"label vfork" : 
+		{
+			"kind" : "label"
+		},
+		"label vmsplice" : 
+		{
+			"kind" : "label"
+		},
+		"label writev" : 
+		{
+			"kind" : "label"
 		},
 		"struct DIR" : 
 		{
@@ -28111,17 +27573,10 @@
 		},
 		"struct __locale_t" : 
 		{
-			"fields" : 
-			[
-				{
-					"name" : "mb_cur_max",
-					"offset" : 0,
-					"type" : "unsigned int32"
-				}
-			],
+			"fields" : [],
 			"inheritance" : [],
 			"kind" : "struct",
-			"size" : 32
+			"size" : 8
 		},
 		"struct __locale_t*" : 
 		{
@@ -28598,17 +28053,17 @@
 				{
 					"name" : "sort_list",
 					"offset" : 3040,
-					"type" : "struct __res_state::#348[10]"
+					"type" : "struct __res_state::#349[10]"
 				},
 				{
 					"name" : "qhook",
 					"offset" : 3680,
-					"type" : "func #349*"
+					"type" : "func #350*"
 				},
 				{
 					"name" : "rhook",
 					"offset" : 3712,
-					"type" : "func #350*"
+					"type" : "func #351*"
 				},
 				{
 					"name" : "res_h_errno",
@@ -28638,7 +28093,7 @@
 				{
 					"name" : "_u",
 					"offset" : 3904,
-					"type" : "union __res_state::#351"
+					"type" : "union __res_state::#352"
 				},
 				{
 					"name" : "rstatic",
@@ -28687,7 +28142,7 @@
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#335" : 
+		"struct __res_state::#336" : 
 		{
 			"fields" : 
 			[
@@ -28706,13 +28161,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#335[10]" : 
+		"struct __res_state::#336[10]" : 
 		{
-			"element_type" : "struct __res_state::#335",
+			"element_type" : "struct __res_state::#336",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#338::#339" : 
+		"struct __res_state::#339::#340" : 
 		{
 			"fields" : 
 			[
@@ -28741,7 +28196,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __res_state::#340" : 
+		"struct __res_state::#341" : 
 		{
 			"fields" : 
 			[
@@ -28760,13 +28215,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#340[10]" : 
+		"struct __res_state::#341[10]" : 
 		{
-			"element_type" : "struct __res_state::#340",
+			"element_type" : "struct __res_state::#341",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#343::#344" : 
+		"struct __res_state::#344::#345" : 
 		{
 			"fields" : 
 			[
@@ -28795,7 +28250,7 @@
 			"kind" : "struct",
 			"size" : 256
 		},
-		"struct __res_state::#348" : 
+		"struct __res_state::#349" : 
 		{
 			"fields" : 
 			[
@@ -28814,13 +28269,13 @@
 			"kind" : "struct",
 			"size" : 64
 		},
-		"struct __res_state::#348[10]" : 
+		"struct __res_state::#349[10]" : 
 		{
-			"element_type" : "struct __res_state::#348",
+			"element_type" : "struct __res_state::#349",
 			"kind" : "array",
 			"size" : 640
 		},
-		"struct __res_state::#351::#352" : 
+		"struct __res_state::#352::#353" : 
 		{
 			"fields" : 
 			[
@@ -28990,22 +28445,22 @@
 				{
 					"name" : "_close",
 					"offset" : 256,
-					"type" : "func #60*"
+					"type" : "func #32*"
 				},
 				{
 					"name" : "_read",
 					"offset" : 288,
-					"type" : "func #61*"
+					"type" : "func #33*"
 				},
 				{
 					"name" : "_seek",
 					"offset" : 320,
-					"type" : "func #62*"
+					"type" : "func #34*"
 				},
 				{
 					"name" : "_write",
 					"offset" : 352,
-					"type" : "func #63*"
+					"type" : "func #35*"
 				},
 				{
 					"name" : "_ext",
@@ -33327,7 +32782,7 @@
 				{
 					"name" : "data",
 					"offset" : 64,
-					"type" : "union android_fdtrack_event::#377"
+					"type" : "union android_fdtrack_event::#390"
 				}
 			],
 			"inheritance" : [],
@@ -33340,7 +32795,7 @@
 			"pointee_type" : "struct android_fdtrack_event",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#375::#376" : 
+		"struct android_fdtrack_event::#376::#377" : 
 		{
 			"fields" : 
 			[
@@ -33354,7 +32809,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#377::#378" : 
+		"struct android_fdtrack_event::#378::#379" : 
 		{
 			"fields" : 
 			[
@@ -33368,7 +32823,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#379::#380" : 
+		"struct android_fdtrack_event::#380::#381" : 
 		{
 			"fields" : 
 			[
@@ -33382,7 +32837,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#381::#382" : 
+		"struct android_fdtrack_event::#382::#383" : 
 		{
 			"fields" : 
 			[
@@ -33396,7 +32851,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#383::#384" : 
+		"struct android_fdtrack_event::#384::#385" : 
 		{
 			"fields" : 
 			[
@@ -33410,7 +32865,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#385::#386" : 
+		"struct android_fdtrack_event::#386::#387" : 
 		{
 			"fields" : 
 			[
@@ -33424,7 +32879,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#387::#388" : 
+		"struct android_fdtrack_event::#388::#389" : 
 		{
 			"fields" : 
 			[
@@ -33438,7 +32893,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#389::#390" : 
+		"struct android_fdtrack_event::#390::#391" : 
 		{
 			"fields" : 
 			[
@@ -33452,7 +32907,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#391::#392" : 
+		"struct android_fdtrack_event::#392::#393" : 
 		{
 			"fields" : 
 			[
@@ -33466,7 +32921,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#393::#394" : 
+		"struct android_fdtrack_event::#394::#395" : 
 		{
 			"fields" : 
 			[
@@ -33480,7 +32935,7 @@
 			"kind" : "struct",
 			"size" : 32
 		},
-		"struct android_fdtrack_event::#395::#396" : 
+		"struct android_fdtrack_event::#396::#397" : 
 		{
 			"fields" : 
 			[
@@ -33531,7 +32986,7 @@
 				{
 					"name" : "qhook",
 					"offset" : 192,
-					"type" : "func #346*"
+					"type" : "func #347*"
 				}
 			],
 			"inheritance" : [],
@@ -33653,6 +33108,76 @@
 		{
 			"kind" : "pointer",
 			"pointee_type" : "struct bionic_tls",
+			"size" : 32
+		},
+		"struct clone_args" : 
+		{
+			"fields" : 
+			[
+				{
+					"name" : "flags",
+					"offset" : 0,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "pidfd",
+					"offset" : 64,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "child_tid",
+					"offset" : 128,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "parent_tid",
+					"offset" : 192,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "exit_signal",
+					"offset" : 256,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "stack",
+					"offset" : 320,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "stack_size",
+					"offset" : 384,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "tls",
+					"offset" : 448,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "set_tid",
+					"offset" : 512,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "set_tid_size",
+					"offset" : 576,
+					"type" : "unsigned int64"
+				},
+				{
+					"name" : "cgroup",
+					"offset" : 640,
+					"type" : "unsigned int64"
+				}
+			],
+			"inheritance" : [],
+			"kind" : "struct",
+			"size" : 704
+		},
+		"struct clone_args*" : 
+		{
+			"kind" : "pointer",
+			"pointee_type" : "struct clone_args",
 			"size" : 32
 		},
 		"struct cmsghdr" : 
@@ -34074,32 +33599,32 @@
 				{
 					"name" : "gl_errfunc",
 					"offset" : 160,
-					"type" : "func #369*"
+					"type" : "func #370*"
 				},
 				{
 					"name" : "gl_closedir",
 					"offset" : 192,
-					"type" : "func #370*"
+					"type" : "func #371*"
 				},
 				{
 					"name" : "gl_readdir",
 					"offset" : 224,
-					"type" : "func #371*"
+					"type" : "func #372*"
 				},
 				{
 					"name" : "gl_opendir",
 					"offset" : 256,
-					"type" : "func #372*"
+					"type" : "func #373*"
 				},
 				{
 					"name" : "gl_lstat",
 					"offset" : 288,
-					"type" : "func #373*"
+					"type" : "func #374*"
 				},
 				{
 					"name" : "gl_stat",
 					"offset" : 320,
-					"type" : "func #373*"
+					"type" : "func #374*"
 				}
 			],
 			"inheritance" : [],
@@ -34341,7 +33866,7 @@
 				{
 					"name" : "ifa_ifu",
 					"offset" : 160,
-					"type" : "union ifaddrs::#361"
+					"type" : "union ifaddrs::#362"
 				},
 				{
 					"name" : "ifa_data",
@@ -34391,7 +33916,7 @@
 				{
 					"name" : "in6_u",
 					"offset" : 0,
-					"type" : "union in6_addr::#409"
+					"type" : "union in6_addr::#410"
 				}
 			],
 			"inheritance" : [],
@@ -34991,7 +34516,7 @@
 				{
 					"name" : "callback",
 					"offset" : 32,
-					"type" : "func #413*"
+					"type" : "func #414*"
 				},
 				{
 					"name" : "cb_data",
@@ -36045,7 +35570,7 @@
 				{
 					"name" : "_sigev_un",
 					"offset" : 96,
-					"type" : "union sigevent::#357"
+					"type" : "union sigevent::#358"
 				}
 			],
 			"inheritance" : [],
@@ -36058,14 +35583,14 @@
 			"pointee_type" : "struct sigevent",
 			"size" : 32
 		},
-		"struct sigevent::#357::#358" : 
+		"struct sigevent::#358::#359" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "_function",
 					"offset" : 0,
-					"type" : "func #359*"
+					"type" : "func #360*"
 				},
 				{
 					"name" : "_attribute",
@@ -36084,7 +35609,7 @@
 				{
 					"name" : "",
 					"offset" : 0,
-					"type" : "union siginfo::#197"
+					"type" : "union siginfo::#106"
 				}
 			],
 			"inheritance" : [],
@@ -36821,12 +36346,12 @@
 				{
 					"name" : "addr",
 					"offset" : 32,
-					"type" : "union sort_list::#9"
+					"type" : "union sort_list::#7"
 				},
 				{
 					"name" : "mask",
 					"offset" : 160,
-					"type" : "union sort_list::#9"
+					"type" : "union sort_list::#7"
 				}
 			],
 			"inheritance" : [],
@@ -37678,7 +37203,7 @@
 			"kind" : "union",
 			"size" : 64
 		},
-		"union __res_state::#338" : 
+		"union __res_state::#339" : 
 		{
 			"fields" : 
 			[
@@ -37690,14 +37215,14 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#338::#339"
+					"type" : "struct __res_state::#339::#340"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 384
 		},
-		"union __res_state::#343" : 
+		"union __res_state::#344" : 
 		{
 			"fields" : 
 			[
@@ -37709,14 +37234,14 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#343::#344"
+					"type" : "struct __res_state::#344::#345"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 384
 		},
-		"union __res_state::#351" : 
+		"union __res_state::#352" : 
 		{
 			"fields" : 
 			[
@@ -37728,7 +37253,7 @@
 				{
 					"name" : "_ext",
 					"offset" : 0,
-					"type" : "struct __res_state::#351::#352"
+					"type" : "struct __res_state::#352::#353"
 				}
 			],
 			"inheritance" : [],
@@ -37761,37 +37286,37 @@
 				{
 					"name" : "_kill",
 					"offset" : 0,
-					"type" : "struct __sifields::#290"
+					"type" : "struct __sifields::#147"
 				},
 				{
 					"name" : "_timer",
 					"offset" : 0,
-					"type" : "struct __sifields::#291"
+					"type" : "struct __sifields::#148"
 				},
 				{
 					"name" : "_rt",
 					"offset" : 0,
-					"type" : "struct __sifields::#292"
+					"type" : "struct __sifields::#149"
 				},
 				{
 					"name" : "_sigchld",
 					"offset" : 0,
-					"type" : "struct __sifields::#293"
+					"type" : "struct __sifields::#150"
 				},
 				{
 					"name" : "_sigfault",
 					"offset" : 0,
-					"type" : "struct __sifields::#294"
+					"type" : "struct __sifields::#151"
 				},
 				{
 					"name" : "_sigpoll",
 					"offset" : 0,
-					"type" : "struct __sifields::#299"
+					"type" : "struct __sifields::#156"
 				},
 				{
 					"name" : "_sigsys",
 					"offset" : 0,
-					"type" : "struct __sifields::#300"
+					"type" : "struct __sifields::#157"
 				}
 			],
 			"inheritance" : [],
@@ -38376,161 +37901,161 @@
 			"kind" : "union",
 			"size" : 96
 		},
-		"union android_fdtrack_event::#375" : 
+		"union android_fdtrack_event::#376" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#375::#376"
+					"type" : "struct android_fdtrack_event::#376::#377"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#377" : 
+		"union android_fdtrack_event::#378" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#377::#378"
+					"type" : "struct android_fdtrack_event::#378::#379"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#379" : 
+		"union android_fdtrack_event::#380" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#379::#380"
+					"type" : "struct android_fdtrack_event::#380::#381"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#381" : 
+		"union android_fdtrack_event::#382" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#381::#382"
+					"type" : "struct android_fdtrack_event::#382::#383"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#383" : 
+		"union android_fdtrack_event::#384" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#383::#384"
+					"type" : "struct android_fdtrack_event::#384::#385"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#385" : 
+		"union android_fdtrack_event::#386" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#385::#386"
+					"type" : "struct android_fdtrack_event::#386::#387"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#387" : 
+		"union android_fdtrack_event::#388" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#387::#388"
+					"type" : "struct android_fdtrack_event::#388::#389"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#389" : 
+		"union android_fdtrack_event::#390" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#389::#390"
+					"type" : "struct android_fdtrack_event::#390::#391"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#391" : 
+		"union android_fdtrack_event::#392" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#391::#392"
+					"type" : "struct android_fdtrack_event::#392::#393"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#393" : 
+		"union android_fdtrack_event::#394" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#393::#394"
+					"type" : "struct android_fdtrack_event::#394::#395"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union android_fdtrack_event::#395" : 
+		"union android_fdtrack_event::#396" : 
 		{
 			"fields" : 
 			[
 				{
 					"name" : "create",
 					"offset" : 0,
-					"type" : "struct android_fdtrack_event::#395::#396"
+					"type" : "struct android_fdtrack_event::#396::#397"
 				}
 			],
 			"inheritance" : [],
 			"kind" : "union",
 			"size" : 32
 		},
-		"union ifaddrs::#361" : 
+		"union ifaddrs::#362" : 
 		{
 			"fields" : 
 			[
@@ -38573,7 +38098,7 @@
 			"kind" : "union",
 			"size" : 128
 		},
-		"union in6_addr::#409" : 
+		"union in6_addr::#410" : 
 		{
 			"fields" : 
 			[
@@ -38737,7 +38262,7 @@
 			"kind" : "union",
 			"size" : 32
 		},
-		"union sigevent::#357" : 
+		"union sigevent::#358" : 
 		{
 			"fields" : 
 			[
@@ -38754,7 +38279,7 @@
 				{
 					"name" : "_sigev_thread",
 					"offset" : 0,
-					"type" : "struct sigevent::#357::#358"
+					"type" : "struct sigevent::#358::#359"
 				}
 			],
 			"inheritance" : [],
@@ -39549,12 +39074,6 @@
 		{
 			"kind" : "pointer",
 			"pointee_type" : "unsigned int32*",
-			"size" : 32
-		},
-		"unsigned int32** restrict" : 
-		{
-			"base_type" : "unsigned int32**",
-			"kind" : "restrict",
 			"size" : 32
 		},
 		"unsigned int32[1]" : 

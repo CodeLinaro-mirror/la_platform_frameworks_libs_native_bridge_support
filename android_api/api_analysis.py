@@ -21,7 +21,7 @@ import warnings
 
 
 def _is_size_required(atype):
-  if atype['kind'] in ['incomplete', 'const', 'volatile', 'restrict', 'function']:
+  if atype['kind'] in ['incomplete', 'const', 'volatile', 'restrict', 'function', 'label']:
     return False
   return atype['kind'] != 'array' or not bool(atype.get('incomplete', 'false'))
 
@@ -294,6 +294,8 @@ class APIComparator(object):
     elif (kind == 'array'):
       self._compare_array_type_attrs(
           guest_type, host_type, name_pair)
+    elif (kind == 'label'):
+      self._add_incompatible(name_pair, "Labels have unknown signatures")
 
     # If more checks are added here, check return values of the
     # functions in previous if-elif block and return in case of
@@ -308,6 +310,7 @@ class APIComparator(object):
                     'const',
                     'incomplete',
                     'int',
+                    'label',
                     'float',
                     'fp', # TODO: remove - this not used by new json generator.
                     'function',
