@@ -81,10 +81,10 @@ type typeInfo struct {
 		RawXML  string `xml:",innerxml"`
 		Comment string `xml:"comment,attr"`
 	} `xml:"proto"`
-	Params        []structuralMemberInfo `xml:"param"`
-	RawXML        string                 `xml:",innerxml"`
-	Comment       string                 `xml:"comment,attr"`
-	Api           string                 `xml:"api,attr"`
+	Params  []structuralMemberInfo `xml:"param"`
+	RawXML  string                 `xml:",innerxml"`
+	Comment string                 `xml:"comment,attr"`
+	Api     string                 `xml:"api,attr"`
 }
 
 type enumInfo struct {
@@ -342,7 +342,7 @@ var known_defines = map[string]string{
 	"VK_API_VERSION_PATCH":   "#define <name>VK_API_VERSION_PATCH</name>(version) ((uint32_t)(version) &amp; 0xFFFU)",
 
 	"VKSC_API_VARIANT": "// Vulkan SC variant number\n#define <name>VKSC_API_VARIANT</name> 1",
-	"VK_API_VERSION": "\n//#define <name>VK_API_VERSION</name> <type>VK_MAKE_API_VERSION</type>(0, 1, 0, 0) // Patch version should always be set to 0",
+	"VK_API_VERSION":   "\n//#define <name>VK_API_VERSION</name> <type>VK_MAKE_API_VERSION</type>(0, 1, 0, 0) // Patch version should always be set to 0",
 	"VK_API_VERSION_1_0": "// Vulkan 1.0 version number\n" +
 		"#define <name>VK_API_VERSION_1_0</name> <type>VK_MAKE_API_VERSION</type>(0, 1, 0, 0)// Patch version should always be set to 0",
 	"VK_API_VERSION_1_1": "// Vulkan 1.1 version number\n" +
@@ -985,7 +985,13 @@ func vulkanDefineTypeFromXML(typе *typeInfo) error {
 	if define, ok := known_defines[typе.Name]; ok {
 		// Most defines are stable and since we don't parse them we just ensure they match our expectations.
 		if typе.Name != "VK_HEADER_VERSION" && typе.Name != "VK_HEADER_VERSION_COMPLETE" {
-			if define != typе.RawXML {
+			expectedDefine := define
+			actualDefine := typе.RawXML
+			if typе.Name == "VK_NULL_HANDLE" {
+				actualDefine = strings.ReplaceAll(actualDefine, "&gt;", ">")
+				expectedDefine = strings.ReplaceAll(expectedDefine, "&gt;", ">")
+			}
+			if expectedDefine != actualDefine {
 				if obsolete_define, ok := known_defines_obsoleted[typе.Name]; ok {
 					if obsolete_define == typе.RawXML {
 						return nil
