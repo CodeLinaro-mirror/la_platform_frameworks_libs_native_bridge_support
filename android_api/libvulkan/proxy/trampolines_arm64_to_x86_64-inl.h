@@ -1,12 +1,13 @@
 // clang-format off
 const KnownTrampoline kKnownTrampolines[] = {
+{"_ZN3com7android8graphics9libvulkan5flags38get_flag_provider_for_internal_testingERKNSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEE", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"_ZN7android7sysprop16VulkanProperties10oem_layersEv", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"_ZN7android7sysprop16VulkanProperties15platform_layersEv", DoBadTrampoline, reinterpret_cast<void*>(DoBadThunk)},
 {"android_convertGralloc0To1Usage", GetTrampolineFunc<auto(int32_t, void*, void*) -> void>(), reinterpret_cast<void*>(NULL)},
 {"android_convertGralloc1To0Usage", GetTrampolineFunc<auto(uint64_t, uint64_t) -> int32_t>(), reinterpret_cast<void*>(NULL)},
 {"com_android_graphics_libvulkan_flags_ext_private_data_swapchain", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
 {"com_android_graphics_libvulkan_flags_khr_swapchain_maintenance1", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
-{"com_android_graphics_libvulkan_flags_oem_and_platform_layers", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
+{"com_android_graphics_libvulkan_flags_next_gen_vulkan_layers", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
 {"com_android_graphics_libvulkan_flags_present_id2_khr", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
 {"com_android_graphics_libvulkan_flags_present_mode_fifo_latest_ready_ext", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
 {"com_android_graphics_libvulkan_flags_present_mode_fifo_latest_ready_ext2", GetTrampolineFunc<auto(void) -> uint8_t>(), reinterpret_cast<void*>(NULL)},
