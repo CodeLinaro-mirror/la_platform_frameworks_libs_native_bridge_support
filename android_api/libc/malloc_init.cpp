@@ -44,19 +44,26 @@ extern "C" void* native_bridge_pvalloc(size_t);
 extern "C" void* native_bridge_valloc(size_t);
 #endif
 
-extern "C" int native_bridge_malloc_info_helper(int options, int fd);
+extern "C" ssize_t native_bridge_malloc_info_helper(int options, char** buf_out);
 
 static int native_bridge_malloc_info(int options, FILE* fp) {
   // FILE objects cannot cross architecture boundary!
-  // HACK: extract underlying file descriptor and use it instead.
-  // TODO(b/146494184): at the moment malloc_info succeeds but writes nothing to memory streams!
-  fflush(fp);
-  int fd = fileno(fp);
-  if (fd == -1) {
-    return 0;
+  // We capture XML on the host via open_memstream() and write the returned buffer
+  // directly to the guest FILE object here on the guest side.
+  char* buf = nullptr;
+  ssize_t size = native_bridge_malloc_info_helper(options, &buf);
+  if (size < 0) {
+    errno = -size;
+    return -1;
   }
-
-  return native_bridge_malloc_info_helper(options, fd);
+  int result = 0;
+  if (buf != nullptr) {
+    if (fwrite(buf, 1, size, fp) < static_cast<size_t>(size)) {
+      result = -1;
+    }
+    free(buf);
+  }
+  return result;
 }
 
 static void malloc_init_impl(libc_globals* globals) {
