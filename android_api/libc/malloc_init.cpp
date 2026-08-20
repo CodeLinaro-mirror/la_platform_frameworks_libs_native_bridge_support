@@ -19,6 +19,7 @@
 
 #include <stdio.h>
 
+#include <async_safe/CHECK.h>
 #include <async_safe/log.h>
 
 #if !defined(LIBC_STATIC)
@@ -44,16 +45,18 @@ extern "C" void* native_bridge_pvalloc(size_t);
 extern "C" void* native_bridge_valloc(size_t);
 #endif
 
-extern "C" ssize_t native_bridge_malloc_info_helper(int options, char** buf_out);
+extern "C" ssize_t native_bridge_malloc_info_helper(int options, char** buf_out, int* error);
 
 static int native_bridge_malloc_info(int options, FILE* fp) {
   // FILE objects cannot cross architecture boundary!
   // We capture XML on the host via open_memstream() and write the returned buffer
   // directly to the guest FILE object here on the guest side.
   char* buf = nullptr;
-  ssize_t size = native_bridge_malloc_info_helper(options, &buf);
+  int error = 0;
+  ssize_t size = native_bridge_malloc_info_helper(options, &buf, &error);
   if (size < 0) {
-    errno = -size;
+    CHECK(error != 0);
+    errno = error;
     return -1;
   }
   int result = 0;
