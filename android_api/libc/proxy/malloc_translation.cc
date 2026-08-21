@@ -32,7 +32,7 @@ extern "C" int malloc_iterate(uintptr_t base, size_t size,
 
 namespace berberis {
 
-// ssize_t native_bridge_malloc_info_helper(int options, char** buf_out);
+// ssize_t native_bridge_malloc_info_helper(int options, char** buf_out, int* error);
 void DoCustomTrampoline_native_bridge_malloc_info_helper(HostCode /*callee*/,
                                                          ProcessState* state) {
   // Note: we couldn't handle malloc_info here.  It has the following prototype:
@@ -40,26 +40,30 @@ void DoCustomTrampoline_native_bridge_malloc_info_helper(HostCode /*callee*/,
   // And it's really hard to deal with Guest type FILE on host.
   // Instead we capture the XML on the host side using open_memstream and return
   // the allocated buffer directly to the guest.
-  using NativeBridgeMallocInfoHelper = ssize_t (*)(int options, char** buf_out);
-  auto [options, guest_buf_out] = GuestParamsValues<NativeBridgeMallocInfoHelper>(state);
+  using NativeBridgeMallocInfoHelper = ssize_t (*)(int options, char** buf_out, int* error);
+  auto [options, guest_buf_out, guest_error] =
+      GuestParamsValues<NativeBridgeMallocInfoHelper>(state);
+  CHECK(guest_buf_out);
+  CHECK(guest_error);
   char* host_buf = nullptr;
   size_t host_size = 0;
   FILE* fp = open_memstream(&host_buf, &host_size);
   if (fp == nullptr) {
+    *guest_error = errno;
     auto&& [ret] = GuestReturnReference<NativeBridgeMallocInfoHelper>(state);
-    ret = (errno != 0) ? -errno : -ENOMEM;
+    ret = -1;
     return;
   }
   int res = malloc_info(options, fp);
-  int err = errno;
+  *guest_error = errno;
   fclose(fp);
-  if (res == 0 && host_buf != nullptr && guest_buf_out != nullptr) {
+  if (res == 0 && host_buf != nullptr) {
     *guest_buf_out = host_buf;
   } else {
     free(host_buf);
   }
   auto&& [ret] = GuestReturnReference<NativeBridgeMallocInfoHelper>(state);
-  ret = (res == 0) ? static_cast<ssize_t>(host_size) : (err != 0 ? -err : -EINVAL);
+  ret = (res == 0) ? static_cast<ssize_t>(host_size) : -1;
 }
 
 // struct mallinfo mallinfo(void);
