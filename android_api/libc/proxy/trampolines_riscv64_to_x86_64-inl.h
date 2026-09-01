@@ -41,10 +41,10 @@ const KnownTrampoline kKnownTrampolines[] = {
 {"getnameinfo", GetTrampolineFunc<auto(void*, uint32_t, void*, uint64_t, void*, uint64_t, int32_t) -> int32_t>(), reinterpret_cast<void*>(NULL)},
 {"gettimeofday", GetTrampolineFunc<auto(void*, void*) -> int32_t>(), reinterpret_cast<void*>(NULL)},
 {"longjmp", GetTrampolineFunc<auto(void*, int32_t) -> void>(), reinterpret_cast<void*>(DoThunk_longjmp)},
-{"memchr", GetTrampolineFunc<auto(void*, int32_t, size_t) -> void*>(), reinterpret_cast<void*>(NULL)},
-{"memcmp", GetTrampolineFunc<auto(void*, void*, int32_t) -> int32_t>(), reinterpret_cast<void*>(NULL)},
-{"memcpy", GetTrampolineFunc<auto(void*, void*, size_t) -> void*>(), reinterpret_cast<void*>(NULL)},
-{"memset", GetTrampolineFunc<auto(void*, int32_t, size_t) -> void*>(), reinterpret_cast<void*>(NULL)},
+{"memchr", GetTrampolineFunc<auto(void*, int32_t, uint64_t) -> void*>(), reinterpret_cast<void*>(NULL)},
+{"memcmp", GetTrampolineFunc<auto(void*, void*, uint64_t) -> int32_t>(), reinterpret_cast<void*>(NULL)},
+{"memcpy", GetTrampolineFunc<auto(void*, void*, uint64_t) -> void*>(), reinterpret_cast<void*>(NULL)},
+{"memset", GetTrampolineFunc<auto(void*, int32_t, uint64_t) -> void*>(), reinterpret_cast<void*>(NULL)},
 {"native_bridge___cxa_thread_atexit_impl", DoCustomTrampoline_native_bridge___cxa_thread_atexit_impl, reinterpret_cast<void*>(DoBadThunk)},
 {"native_bridge_aligned_alloc", GetTrampolineFunc<auto(uint64_t, uint64_t) -> void*>(), reinterpret_cast<void*>(aligned_alloc)},
 {"native_bridge_calloc", GetTrampolineFunc<auto(uint64_t, uint64_t) -> void*>(), reinterpret_cast<void*>(calloc)},
@@ -103,7 +103,7 @@ const KnownTrampoline kKnownTrampolines[] = {
 {"setjmp", GetTrampolineFunc<auto(void*) -> int32_t>(), reinterpret_cast<void*>(DoThunk_setjmp)},
 {"siglongjmp", GetTrampolineFunc<auto(void*, int32_t) -> void>(), reinterpret_cast<void*>(DoThunk_siglongjmp)},
 {"sigsetjmp", GetTrampolineFunc<auto(void*, int32_t) -> int32_t>(), reinterpret_cast<void*>(DoThunk_sigsetjmp)},
-{"strlen", GetTrampolineFunc<auto(void*) -> size_t>(), reinterpret_cast<void*>(NULL)},
+{"strlen", GetTrampolineFunc<auto(void*) -> uint64_t>(), reinterpret_cast<void*>(NULL)},
 {"time", GetTrampolineFunc<auto(void*) -> int64_t>(), reinterpret_cast<void*>(NULL)},
 };  // kKnownTrampolines
 const KnownVariable kKnownVariables[] = {
